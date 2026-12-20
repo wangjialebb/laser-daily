@@ -92,8 +92,8 @@ def check_one(url):
 
 def check():
     repo=os.environ["GITHUB_REPOSITORY"]
-    if not check_one("https://nbviewer.org/urls/raw.githubusercontent.com/"+repo+"/main/daily.ipynb"):
-        check_one("https://nbviewer.org/github/"+repo+"/blob/main/daily.ipynb")
+    # Read the project's public notebook via the CDN's branch URL. It may cache an earlier issue.
+    check_one("https://nbviewer.org/urls/cdn.jsdelivr.net/gh/"+repo+"@main/daily.ipynb")
 
 if __name__=="__main__":
     check() if "--check" in sys.argv else build()
