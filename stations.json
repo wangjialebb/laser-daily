@@ -1,0 +1,253 @@
+[
+  {
+    "name": "上海佘山站",
+    "code": "SHA2",
+    "lat": 31.1,
+    "lon": 121.2,
+    "region": "中国",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/SHA2_station_info.html",
+    "keys": [
+      "https://www.cas.cn/syky/202605/t20260526_5110890.shtml"
+    ]
+  },
+  {
+    "name": "长春站",
+    "code": "CHAL",
+    "lat": 43.8,
+    "lon": 125.4,
+    "region": "中国",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/CHAL_station_info.html",
+    "keys": [
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=38",
+      "https://www.cho.cas.cn/dtxw/kydt_01/202605/t20260506_8195883.html",
+      "https://www.cho.cas.cn/dtxw/kydt_01/202603/t20260331_8179720.html",
+      "https://cho.cas.cn/dtxw/kydt_01/202603/t20260320_8166965.html",
+      "https://www.cho.cas.cn/dtxw/kydt_01/202603/t20260320_8166893.html",
+      "https://www.cho.cas.cn/dtxw/kydt_01/202603/t20260320_8166870.html",
+      "https://doi.org/10.3390/aerospace13020186"
+    ]
+  },
+  {
+    "name": "武汉九峰站",
+    "code": "JFNL",
+    "lat": 30.5,
+    "lon": 114.5,
+    "region": "中国",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/JFNL_station_info.html",
+    "keys": [
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=40"
+    ]
+  },
+  {
+    "name": "昆明站",
+    "code": "KUN2",
+    "lat": 25,
+    "lon": 102.8,
+    "region": "中国",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/KUN2_station_info.html",
+    "keys": [
+      "https://doi.org/10.1364/OE.617986",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=65",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=76",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=77",
+      "https://doi.org/10.1016/j.asr.2026.09.011",
+      "https://shao.cas.cn/2020Ver/xwdt/kyjz/202609/t20260917_8283944.html",
+      "https://www.cas.cn/xzfc/202606/t20260630_5113993.shtml"
+    ]
+  },
+  {
+    "name": "丽江站",
+    "code": "LJ",
+    "lat": 26.7,
+    "lon": 100,
+    "region": "中国",
+    "link": "https://doi.org/10.1364/OE.617986",
+    "keys": [
+      "https://doi.org/10.1364/OE.617986",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=76",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=77"
+    ]
+  },
+  {
+    "name": "珠海天琴站",
+    "code": "TQ",
+    "lat": 22.3,
+    "lon": 113.6,
+    "region": "中国",
+    "link": "https://tianqin.sysu.edu.cn/pt/02",
+    "keys": [
+      "https://doi.org/10.1016/j.measurement.2026.122094"
+    ]
+  },
+  {
+    "name": "石冈站",
+    "code": "Omni-SLR",
+    "lat": 36.2,
+    "lon": 140.2,
+    "region": "日本",
+    "link": "https://www.gsi.go.jp/uchusokuchi/vlbi-facility_english.html",
+    "keys": [
+      "https://doi.org/10.1186/s40623-026-02560-2",
+      "https://doi.org/10.1007/s00190-026-02066-5"
+    ]
+  },
+  {
+    "name": "亚拉加迪站",
+    "code": "YARL",
+    "lat": -29,
+    "lon": 115.3,
+    "region": "澳大利亚",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/YARL_station_info.html",
+    "keys": [
+      "https://www.ga.gov.au/about/annual-highlights/world-leading-geodesy-from-the-australian-outback"
+    ]
+  },
+  {
+    "name": "韦策尔站",
+    "code": "WETL",
+    "lat": 49.1,
+    "lon": 12.9,
+    "region": "德国",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/WETL_station_info.html",
+    "keys": [
+      "https://www.mdpi.com/2072-4292/18/23/4027",
+      "https://arxiv.org/abs/2611.23393",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=65",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=63",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=95",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=55",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=86",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=57",
+      "https://bkg.bund.de/mediacenter/magazin/nicht-nur-text-kontext-1-1-1",
+      "https://doi.org/10.1016/j.measurement.2026.122094"
+    ]
+  },
+  {
+    "name": "波茨坦站",
+    "code": "POT3",
+    "lat": 52.4,
+    "lon": 13.1,
+    "region": "德国",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/POT3_station_info.html",
+    "keys": [
+      "https://www.mdpi.com/2072-4292/18/23/4027",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=58"
+    ]
+  },
+  {
+    "name": "格拉茨站",
+    "code": "GRZL",
+    "lat": 47.1,
+    "lon": 15.5,
+    "region": "奥地利",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/GRZL_station_info.html",
+    "keys": [
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=47"
+    ]
+  },
+  {
+    "name": "格拉斯站",
+    "code": "GRSM",
+    "lat": 43.8,
+    "lon": 6.9,
+    "region": "法国",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/GRSM_station_info.html",
+    "keys": [
+      "https://arxiv.org/abs/2611.23393",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=35"
+    ]
+  },
+  {
+    "name": "马泰拉站",
+    "code": "MATM",
+    "lat": 40.6,
+    "lon": 16.7,
+    "region": "意大利",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/MATM_station_info.html",
+    "keys": [
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=36",
+      "https://www.asi.it/2026/10/una-nuova-stazione-laser-per-il-centro-spaziale-asi-di-matera/",
+      "https://trasparenza.asi.it/page/106/details/8769/servizi-professionali-di-direzione-lavori-e-coordinamento-sicurezza-in-fase-diesecuzione-per-la-realizzazione-della-stazione-di-space-debris-laser-ranging-sdlr-pressola-base-nazionale-di-matera-centro-spaziale-g-colombo-istruttoria-n-1392026-cupf83c22002460005-cig-bc71cb322fpnrr-fc-attivit-finanziate-dal-pnrr-fc-in-attuazione-del-piano-operativo-del-subinvestimentom1c2i44-relativo-a-in-orbit-economy-sst-flyeye.html"
+    ]
+  },
+  {
+    "name": "伊萨尼亚站",
+    "code": "IZ1L",
+    "lat": 28.3,
+    "lon": -16.5,
+    "region": "西班牙",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/IZ1L_station_info.html",
+    "keys": [
+      "https://digos.eu/izn-1-upgrade-successfully-completed/",
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=73",
+      "https://amostech.space/year/2026/characterizing-tumbling-space-debris-using-unresolved-light-curve-and-space-debris-laser-ranging-measurements/"
+    ]
+  },
+  {
+    "name": "梅察霍维站",
+    "code": "METN",
+    "lat": 60.2,
+    "lon": 24.4,
+    "region": "芬兰",
+    "link": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=39",
+    "keys": [
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=39"
+    ]
+  },
+  {
+    "name": "新奥勒松站",
+    "code": "SGSLR",
+    "lat": 78.9,
+    "lon": 11.9,
+    "region": "挪威",
+    "link": "https://earth.gsfc.nasa.gov/geo/networks/sgp/sites/ny-alesund",
+    "keys": [
+      "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/"
+    ]
+  },
+  {
+    "name": "赫斯特蒙苏站",
+    "code": "HERL",
+    "lat": 50.9,
+    "lon": 0.3,
+    "region": "英国",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/HERL_station_info.html",
+    "keys": [
+      "https://www.mdpi.com/2072-4292/18/23/4027"
+    ]
+  },
+  {
+    "name": "博罗维茨站",
+    "code": "BORL",
+    "lat": 52.3,
+    "lon": 17.1,
+    "region": "波兰",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/BORL_station_info.html",
+    "keys": [
+      "https://www.mdpi.com/2072-4292/18/23/4027"
+    ]
+  },
+  {
+    "name": "阿帕奇点站",
+    "code": "APOL",
+    "lat": 32.8,
+    "lon": -105.8,
+    "region": "美国",
+    "link": "https://ilrs.gsfc.nasa.gov/network/stations/active/APOL_station_info.html",
+    "keys": [
+      "https://arxiv.org/abs/2611.23393",
+      "https://doi.org/10.1016/j.measurement.2026.122094"
+    ]
+  },
+  {
+    "name": "拉普拉塔站",
+    "code": "AGGO",
+    "lat": -34.9,
+    "lon": -58.1,
+    "region": "阿根廷",
+    "link": "https://www.aggo-conicet.gob.ar/contacto.php",
+    "keys": [
+      "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=72"
+    ]
+  }
+]

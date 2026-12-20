@@ -1,133 +1,242 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#071936">
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>空间激光研究日报</title>
+<meta name="description" content="按日期、任务和全球测站查阅卫星激光测距、空间碎片激光测距和激光时频传递研究。">
+<meta name="theme-color" content="#f9f8f3"><link rel="icon" href="data:,">
 <style>
-:root{--ink:#102441;--dim:#50627b;--cut:#dbe3ed;--blue:#1258ae;--sky:#f3f6fa}
-*{box-sizing:border-box}body{margin:0;background:var(--sky);font:16px/1.68 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);-webkit-text-size-adjust:100%}
-.wrap{width:min(calc(100% - 34px),920px);margin:auto}header{position:relative;overflow:hidden;background:#081831;color:white}header .wrap{padding:32px 0 35px;position:relative}
-.night{position:absolute;height:100%;width:max(100%,1115px);top:0;left:50%;transform:translateX(-50%)}
-header::after{position:absolute;inset:0;background:linear-gradient(90deg,#071a39a6,transparent 80%);content:""}header .wrap{z-index:1}header small{display:flex;align-items:center;gap:10px;letter-spacing:.16em;font-size:.78rem;color:#c0daff;font-weight:650}
-small i{display:inline-block;width:26px;height:2px;background:#66f7de}h1{font-family:ui-serif,"Songti SC",STSong,"SimSun",serif;letter-spacing:.045em;font-size:clamp(1.72rem,5vw,2.6rem);line-height:1.32;margin:10px 0}
-#issue{font-size:.94rem;color:#ebf5ff;font-variant-numeric:tabular-nums}
-nav{background:white;border-bottom:1px solid var(--cut);position:sticky;top:0;z-index:5}
-nav .wrap{display:flex;justify-content:space-between;gap:8px}
-button,input{font:inherit;color:inherit}button{border:none;background:transparent;padding:0;cursor:pointer;touch-action:manipulation}
-nav button{height:54px;font-size:1rem;color:var(--dim);border-bottom:3px solid transparent;white-space:nowrap}
-nav button[aria-pressed=true]{border-color:var(--blue);color:var(--blue);font-weight:700}
-.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:18px 0 5px}
-.filters button{background:white;color:#364f71;border:1px solid var(--cut);padding:6px 14px;border-radius:25px;font-size:.91rem;min-height:37px}
-.filters button[aria-pressed=true]{background:#133960;color:white;border-color:#133960}
-.filters input{margin-left:auto;max-width:240px;min-width:0;padding:7px 14px;background:#fff;border-radius:9px;border:1px solid var(--cut);appearance:none}
-h2{font-size:1.24rem;margin:20px 0 12px;display:flex;align-items:center;gap:9px;letter-spacing:.02em}h2 span{font-size:.875rem;font-weight:400;color:var(--dim)}
-article{padding:18px 22px 17px;background:#fff;border-radius:13px;border:1px solid #dfe6ee;margin:0 0 12px;box-shadow:0 3px 9px #1c447105;overflow-wrap:anywhere}
-.meta,.tail{display:flex;align-items:center;gap:9px;color:var(--dim);font-size:.875rem;line-height:1.55}
-.meta b{display:inline-flex;align-items:center;gap:6px;color:var(--signal);font-weight:600}
-.meta b:before{content:"";display:inline-block;background:currentColor;height:8px;width:8px;border-radius:50%}
-.meta time{margin-left:auto;font-variant-numeric:tabular-nums}
-.SLR{--signal:#145ea6}.SDLR{--signal:#a04d18}.LTT{--signal:#08766a}
-h3{margin:8px 0 6px;line-height:1.47;font-size:1.21rem;color:#0d2444;letter-spacing:.012em}
-a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}article p{margin:0 0 13px;line-height:1.76;color:#364961}article details{margin-bottom:10px}
-.tail a{font-weight:650;color:var(--blue);white-space:nowrap;margin-left:auto;padding:5px 0}
-.tail span{overflow-wrap:anywhere}
-summary{cursor:pointer}article details,details p,footer,.note{color:var(--dim);font-size:.89rem}
-.note{margin:10px 0;line-height:1.65}.alert{background:#fff1d6;color:#674509;border-radius:9px;padding:8px 14px;margin-top:16px;font-size:.9rem}
-#more{border:1px solid #c8d6e7;color:var(--blue);padding:9px 16px;background:white;border-radius:10px;width:100%;margin:4px 0 14px}
-footer{border-top:1px solid var(--cut);margin-top:24px;padding:14px 0 34px;line-height:1.8}
-footer summary{font-weight:600;color:#314e70}footer p{margin:.55em 0}
-:focus-visible{outline:3px solid #2281cf;outline-offset:3px}
-@media(max-width:820px){.filters input{max-width:100%;width:100%;margin:3px 0 0}.night{width:1060px;left:auto;right:-140px;transform:none}}
-@media(max-width:550px){
-.night{width:855px;right:-112px;left:auto;transform:none}header .wrap{padding:21px 0 25px}header small{font-size:.75rem}h1{font-size:clamp(1.47rem,6.6vw,1.95rem);margin:8px 0 6px}
-#issue{font-size:.875rem}header::after{background:linear-gradient(90deg,#061835ef,#071f4ac2 49%,transparent 86%)}
-nav button{font-size:.94rem;height:48px}nav .wrap{gap:5px}article{padding:15px}h3{font-size:1.13rem}
-.filters{padding-top:14px;gap:6px}.filters button{font-size:.88rem;flex:1;white-space:nowrap;padding:5px 4px}
-.meta,.tail{font-size:.825rem;gap:7px}.meta time{white-space:nowrap}h2{margin:14px 0 9px;font-size:1.13rem}
-}
-@media(max-width:370px){.wrap{width:calc(100% - 24px)}.night{right:-130px}.filters button{font-size:.82rem}.meta{gap:5px}.meta b:before{display:none}nav button{font-size:.875rem}article{padding:12px}}
-.refine{display:grid;grid-template-columns:minmax(95px,1fr) minmax(110px,2fr) auto;gap:8px;margin:0 0 16px}
-.refine select{min-width:0;max-width:100%;border:1px solid var(--cut);background:#fff;border-radius:8px;padding:8px 5px;color:#163858;font:inherit;font-size:.95rem}
-.refine button{font-size:.9rem;color:var(--blue);padding:4px}.meta{flex-wrap:wrap}
-article details div{margin-top:5px;line-height:1.55;overflow-wrap:anywhere}
-.photo{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 48%}header{min-height:clamp(182px,29vw,320px);display:flex;align-items:flex-end}header .wrap{z-index:2}header::after{background:linear-gradient(90deg,#061129db,#071f4a73 44%,transparent 90%)}header small{font-size:.72rem}
-.screenpic{margin:10px 0 18px}.screenpic img{width:100%;max-height:410px;object-fit:contain;display:block;border-radius:10px}figcaption{color:#466074;font-size:.86rem;line-height:1.6;padding:7px 0}figcaption a{color:#15557f}nav .wrap{overflow-x:auto;gap:17px;justify-content:flex-start}
-</style>
-</head>
-<body>
-<header><img class="photo" alt="激光测距站夜景，AI 生成示意图" src="observatory.jpg"><div class="wrap"><small><i></i> 空间测量　/　研究进展</small><h1>空间激光研究日报</h1><div id="issue"></div></div></header>
-<nav aria-label="资讯类别"><div id="categories" class="wrap"></div></nav>
-<main class="wrap">
-<div id="status"></div>
-<section class="filters" aria-label="研究方向" id="topics"><input type="search" id="query" placeholder="搜关键词、作者或 DOI" aria-label="在近一年内搜索"></section>
-<section class="refine" aria-label="筛选日期和机构">
-<select id="range" aria-label="发布日期"><option value="365">近一年</option><option value="1">本期发布</option><option value="7">近 7 天</option><option value="30">近 30 天</option><option value="90">近 90 天</option></select>
-<select id="org" aria-label="研究机构"><option value="">全部机构与测站</option></select>
-<button id="reset">重置</button></section>
-<section id="content" aria-live="polite"></section>
-<button id="more" hidden>查看更多</button>
-<footer><details><summary>来源与收录说明</summary><p id="sources"></p><p>封面为 AI 生成的测距站示意图。论文配图仅等比缩放与压缩，均标有来源。优先展示本期发布的资料。此前发表、当日检索到的研究列作补录。例行观测报告按公开日期归档，实际观测时段以原文为准。每条资料可属于多个栏目。</p><p>近一年按 365 天计。自动条目依据标题和摘要筛选，英文资料保留原题及原始链接。机器翻译仅供速读。预印本与会议报告单独标注。数据库收录可能有延迟，网页不保证收全。</p></details></footer>
-</main>
-<script id="data" type="application/json">@@DATA@@</script>
+:root{--bg:#f9f8f3;--ink:#102c41;--sub:#566972;--teal:#006961;--line:#d9dfdb;--warm:#97602a;--serif:"Songti SC","Noto Serif SC","Source Han Serif SC",STSong,SimSun,serif;--edge:clamp(16px,4vw,56px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}a:hover,button:hover{color:var(--teal)}button,select,input{font:inherit;color:inherit;max-width:100%}button,a,select{touch-action:manipulation;cursor:pointer}button{background:none;border:none;padding:0}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #c47d30;outline-offset:3px}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.38;letter-spacing:.02em}h2{font-size:clamp(23px,3vw,36px)}small,.muted,.small{font-size:14px;color:var(--sub)}.over,.no{font:600 11px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.14em;color:var(--teal);text-transform:uppercase}.no{font-size:13px;color:var(--warm);letter-spacing:.06em}.wrap{max-width:1260px;padding:0 var(--edge);margin:auto}.row,nav,header,.choices,.top,.tools,.meta,.brand,.actions,.ico,.by{display:flex;align-items:center;gap:12px}.row,.top,.by{justify-content:space-between}.choices,.meta,.actions{flex-wrap:wrap;gap:9px}.ico{gap:6px;justify-content:center}.ico svg,button svg{vertical-align:middle;flex:none}a.brand{text-decoration:none;font-size:20px;font-weight:700;line-height:1.3;gap:10px;letter-spacing:.05em}.brand small{display:block;font-size:10px;letter-spacing:.15em;font-weight:500;margin-top:3px}.brand svg{width:44px;height:44px}header{height:85px;justify-content:space-between;gap:22px}nav{margin-left:auto;gap:clamp(15px,3vw,40px)}nav a{text-decoration:none;font-size:15px;white-space:nowrap;display:flex;gap:6px;align-items:center;font-weight:500}nav a[aria-current]{color:var(--teal);font-weight:700;text-decoration:underline;text-underline-offset:9px}nav svg{display:none}.util{display:flex;gap:6px}.round{width:42px;height:42px;border:1px solid var(--line);border-radius:100%;display:inline-grid;place-items:center;background:var(--bg)}.round:hover{border-color:var(--teal)}
+.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:5px;color:white;min-height:clamp(315px,33vw,427px);display:flex;flex-direction:column;justify-content:end;align-items:start;padding:clamp(25px,5vw,70px);background:#102943}.hero:before,.hero:after{position:absolute;inset:0;content:"";z-index:-1}.hero:before{background:url(figures/cover.jpg) center 59% / cover}.hero:after{background:linear-gradient(75deg,#071729ed,#101e3955 56%,transparent 76%)}.hero .over{color:#b0f0db;letter-spacing:.2em}.hero h1{font-size:clamp(32px,5vw,61px);margin:12px 0}.hero p{font-size:clamp(14px,1.45vw,18px);color:#f6f7fd}.hero small{position:absolute;bottom:9px;right:14px;color:#edf4ff;font-size:11px}.hero .actions{margin-top:28px}.hero button{color:white;border:1px solid #ffffff78;padding:8px 16px;border-radius:30px;font-size:14px;background:#111c3177}.hero button:first-child{background:var(--bg);color:var(--ink)}.hero button:hover{background:#bcf8e6;color:var(--ink)}
+.digest{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:28px;border-bottom:1px solid var(--line)}.digest button{display:flex;align-items:center;gap:15px;padding:24px 8%;text-align:left;position:relative;line-height:1.3}.digest button+button:before{content:"";height:40%;width:1px;background:var(--line);position:absolute;left:0;top:30%}.digest b{font:normal clamp(28px,3.3vw,44px) Georgia,serif;color:var(--teal)}.digest small{display:block;color:var(--sub);font-size:11px;letter-spacing:.05em;padding-top:4px}.digest span{font-size:15px}
+.top{align-items:end;margin-top:36px;margin-bottom:19px}.top .over{display:block;margin-bottom:6px}.tools{padding:17px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);flex-wrap:wrap;gap:10px}.search{display:flex;align-items:center;flex:1;min-width:min(225px,100%);border-radius:4px;border:1px solid #c9d3ce;background:#fff;padding:0 12px;color:var(--sub);gap:9px}.search input{width:100%;min-width:0;background:none;border:none;height:44px;outline:none;font-size:16px;color:var(--ink)}.search:focus-within{border-color:var(--teal)}select{padding:7px 10px;border:1px solid #c9d3ce;border-radius:4px;background:white;min-height:46px;font-size:14px;min-width:0}.chips{display:flex;gap:8px;overflow:auto;scrollbar-width:none;white-space:nowrap;max-width:100%;padding:15px 0 7px}.pill,.chips button,.primary{border:1px solid #cbd4d0;border-radius:24px;padding:7px 15px;min-height:39px;font-size:14px}.chips button.active,.pill.active,.primary{background:var(--teal);border-color:var(--teal);color:white}.chips button:hover,.pill:hover{border-color:var(--teal)}.primary:hover{background:#104c50;color:white}.link{color:var(--teal);text-underline-offset:5px;text-decoration:underline;cursor:pointer;font-size:14px}.line{border-top:1px solid var(--line);padding-top:18px}.by{margin:15px 0;font-size:14px;color:var(--sub);flex-wrap:wrap}.by b{color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px}.card{border-top:1px solid var(--line);padding-top:13px;position:relative;min-width:0}.card a{text-decoration:none;display:block}.thumb{aspect-ratio:1.73;position:relative;background:#edece4;overflow:hidden;border-radius:4px}.thumb img{object-fit:cover;width:100%;height:100%;display:block;transition:transform .25s ease}.thumb.source,.thumb.chart,.thumb.timeline{background:white;border:1px solid #e7e8e4}.thumb.chart,.thumb.timeline{background:#fbf8f0}.thumb:not(.art) img{object-fit:contain}.thumb span{position:absolute;bottom:0;left:0;background:#102c41d9;color:#fff;font-size:11px;padding:2px 9px;border-radius:0 4px 0 0}.card a:hover .thumb img{transform:scale(1.03)}.meta{font-size:13px;line-height:1.5;color:var(--sub)}.meta b{font-weight:600;color:var(--teal)}.meta i{font-style:normal;color:var(--warm)}.card .meta{margin:16px 0 8px;gap:7px}.card h3{font-size:21px;line-height:1.5}.snippet{font-size:14px;color:var(--sub);margin:9px 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.75}.sourceRow{display:flex;align-items:center;justify-content:space-between;padding-top:5px;gap:9px;color:var(--sub);font-size:13px}.sourceRow span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.save{color:var(--sub);min-width:37px;min-height:37px}.save.selected{color:var(--warm)}.more{text-align:center;margin:36px auto}.empty{padding:40px 16px;text-align:center;background:#eeeFE8;margin:18px 0}.empty p{margin-bottom:18px}
+.group{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin:22px 0}.entry{display:flex;align-items:center;text-align:left;gap:17px;border-top:1px solid var(--line);padding:18px 0}.entry .thumb{width:23%;min-width:86px;flex:none;aspect-ratio:1.45}.entry h3{font-size:20px;margin-bottom:4px}.entry>span:last-child{margin-left:auto}.list{display:flex;align-items:baseline;gap:16px;padding:17px 0;border-bottom:1px solid var(--line)}.list a{font-size:18px;font-weight:600;line-height:1.55;text-decoration:none;flex:1}.list .meta{margin-top:5px;font-weight:400}.list time{font:17px Georgia,serif;color:var(--warm);white-space:nowrap}.month{margin-top:26px;padding:12px 0;border-top:1px solid var(--ink);display:flex;justify-content:space-between;align-items:center}.stationMap{background:#102e46;color:#f9f8f3;overflow:hidden;border-radius:4px;position:relative}.stationMap svg{display:block;width:100%;max-height:496px}.stationMap button{color:white;border-color:#73949c}.mapmenu{display:flex;gap:6px;flex-wrap:wrap;padding:14px}.stationMap g[data-station]{cursor:pointer}.stationMap g[data-station]:hover circle{fill:white}.place{display:flex;flex-wrap:wrap;gap:9px;align-items:center;background:#e9eeea;padding:15px;margin:20px 0}.place h3{font-size:22px}.mapinfo{margin:10px 0 20px}.sheet{max-width:800px;margin:0 auto;padding:18px 0 28px}.sheet h1{margin:17px 0;font-size:clamp(26px,3.8vw,41px);letter-spacing:.01em;line-height:1.48}.sheet .meta{font-size:15px}.sheet figure{margin:24px 0}.sheet figure button{width:100%;display:block;border:1px solid var(--line);background:#fff}.sheet figure button.art{background:#102e46}.sheet img{display:block;max-width:100%;width:100%;object-fit:contain;max-height:64vh}.sheet img.art{max-height:420px}.sheet figcaption{font-size:14px;color:var(--sub);margin-top:10px}.sheet .body{font-size:19px;line-height:1.94;margin:16px 0 20px}.sheet h3{margin:24px 0 10px;font-size:22px}.sheet .actions{margin:20px 0}.sheet details{margin:25px 0}.sheet summary,footer summary{cursor:pointer}.sheet details p{margin-top:10px}.sheet table{width:100%;border-collapse:collapse;font-size:15px}.sheet td,.sheet th{padding:10px;border-bottom:1px solid var(--line);text-align:left}.sheet td:last-child{text-align:right}.sheet th:last-child{text-align:right}.dialog{background:#081e31f5;border:none;max-height:100dvh;max-width:100vw;width:100vw;height:100dvh;padding:14px;color:white}.dialog::backdrop{background:#102e46}.dialog img{display:block;width:100%;height:auto;object-fit:contain;max-height:80vh}.dialog .round{color:var(--ink)}.zoompane{max-height:85vh;overflow:auto;margin-top:10px}.zoompane.large img{width:190%;max-height:none}.dialog .pill{color:white}.dialog .row{justify-content:flex-end}.toast{position:fixed;bottom:100px;left:50%;transform:translateX(-50%);padding:9px 16px;background:#102e46;color:white;z-index:12;border-radius:6px;font-size:14px;max-width:90%;width:max-content}footer{padding:24px 0 50px;border-top:1px solid var(--line);color:var(--sub);font-size:14px;margin-top:50px}footer .row{flex-wrap:wrap;gap:10px}footer p{margin:10px 0}footer details{margin-top:16px}.footnote{font-size:13px;color:var(--sub);margin-top:8px}.rotate{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:950px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.brand small{display:none}header{gap:13px}nav{gap:16px}.brand svg{width:35px}a.brand{font-size:17px}.digest button{gap:10px;padding:16px 6%}.group{gap:0 17px}.tools .search{flex-basis:100%}.tools select{flex:1}}
+@media(max-width:760px){body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}header{height:65px}nav{position:fixed;bottom:0;left:0;right:0;z-index:10;display:flex;gap:0;padding:9px 0 calc(7px + env(safe-area-inset-bottom));background:#faf9f5fc;box-shadow:0 -1px 8px #112c410a;border-top:1px solid var(--line)}nav a{width:20%;font-size:12px;gap:3px;flex-direction:column}nav a[aria-current]{text-decoration:none}nav svg{display:block}.brand small{display:block;font-size:9px}.brand svg{width:36px}.round{width:38px;height:38px}.hero{min-height:300px;padding:25px 18px;margin:0 calc(-1 * var(--edge));border-radius:0}.hero:after{background:linear-gradient(0deg,#081b32f5,#09192b7a 56%,transparent)}.hero:before{background-position:66% center}.hero h1{font-size:clamp(28px,8vw,42px);margin:6px 0}.hero p{font-size:13px;line-height:1.8;max-width:90%}.hero .over{font-size:10px}.hero .actions{margin-top:15px}.hero button{padding:7px 13px}.hero small{font-size:10px;right:9px;bottom:7px}.digest{margin:0 0 22px}.digest button{padding:14px 0;display:block;text-align:center}.digest b{font-size:28px;display:block}.digest span{font-size:12px}.digest small{display:none}.digest button+button:before{height:32%;top:34%}.top{margin:22px 0 14px}.top .over{margin-bottom:2px}.top .small{font-size:12px}.tools{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:7px;padding:12px 0}.search{grid-column:1/-1;min-width:0}.tools select{padding:7px 4px;font-size:13px;min-height:41px}.chips{gap:6px;padding:12px 0 5px}.chips button,.pill{font-size:13px;padding:7px 13px}.by{font-size:13px;margin:11px 0}.group{display:block}.entry{width:100%;gap:12px}.entry h3{font-size:18px}.entry .thumb{width:26%}.sheet{padding-top:0}.sheet figure{margin:18px 0}.sheet .body{font-size:17px}.sheet figcaption{font-size:13px}.sheet .meta{font-size:13px}.list{gap:10px}.list a{font-size:16px}.list time{font-size:15px}.stationMap{margin:0 calc(-1 * var(--edge));border-radius:0}.mapmenu{padding:11px}.mapmenu button{padding:6px 12px}footer{margin-top:28px}.card h3{font-size:19px}}
+@media(max-width:580px){.cards{display:block}.card{padding:16px 0 10px}.card a{display:grid;grid-template-columns:minmax(0,1fr) 32%;gap:6px 13px;align-items:start}.thumb{grid-column:2;grid-row:1/3;aspect-ratio:1.12}.thumb span{font-size:10px}.card .meta{grid-column:1;margin:0;font-size:12px;gap:6px}.card h3{grid-column:1;font-size:17px}.card .snippet{grid-column:1/-1;-webkit-line-clamp:2;margin:2px 0;line-height:1.7;font-size:14px}.card .sourceRow{padding:0;font-size:12px}.card:first-child a{display:block}.card:first-child .thumb{aspect-ratio:1.95;margin-bottom:12px}.card:first-child h3{font-size:21px;margin:7px 0}.card:first-child .snippet{-webkit-line-clamp:3}.card:first-child{padding-top:5px;border-top:none}.entry .thumb{aspect-ratio:1.35}.entry small{font-size:12px}}
+</style></head><body>
+<div class="wrap"><header>
+<a class="brand" href="#home"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="24" cy="24" r="15"/><ellipse cx="24" cy="24" rx="25" ry="8" transform="rotate(-38 24 24)" stroke="#006961"/><circle cx="39" cy="8" r="3.2" fill="#b57531" stroke="none"/><path d="M17 33 30 15M14 33h6"/></svg><span>空间激光研究日报<small>SPACE LASER DAILY</small></span></a>
+<nav aria-label="主导航"></nav><div class="util"><button class="round" id="find" aria-label="搜索"></button><button class="round" id="refresh" aria-label="检查更新"></button></div>
+</header><main id="main"></main><footer id="foot"></footer></div>
+<dialog class="dialog" id="zoom"><div class="row"><button id="magnify" class="pill">放大两倍</button><button class="round" id="close" aria-label="关闭大图">✕</button></div><div class="zoompane"></div></dialog>
+<div class="toast" hidden role="status"></div>
+<noscript>请打开 <a href="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/atlas.ipynb">图文阅读版</a>。</noscript>
+<script type="application/json" id="edition">@@DATA@@</script>
 <script>
-const $=s=>document.getElementById(s),db=JSON.parse($('data').textContent);
-const labels={SLR:'卫星激光测距',SDLR:'碎片激光测距',LTT:'激光时频传递'};
-const now=new Date(Date.now()+28800000).toISOString().slice(0,10);
-const d=new Date(db.day+'T00:00:00Z'),today=db.day===now?'今日':'本期';
-$('issue').textContent=db.day.replaceAll('-','.')+'　周'+'日一二三四五六'[d.getUTCDay()]+'　'+db.stamp;
-$('sources').textContent='检索来源包括 '+db.sources.join('、')+'。另收录部分手动核对的公开资料。';
-const note=db.preview?'资料预览 · 尚未启用定时采集':db.day!==now?'当前显示 '+db.day+' 的日报，今天的版本尚未发布。':db.pending.length?db.quality+'。待更新的来源有 '+db.pending.join('、')+'。':'';
-if(note){$('status').className='alert';$('status').textContent=note}
-let mode='日报',topic='',count=10;
-function elem(tag,txt,cls){const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}
-function menu(id,entries){
-const box=$(id);
-for(const [key,name] of entries){const a=elem('button',name);a.value=key;
-a.onclick=()=>{if(id==='categories')mode=key;else topic=key;count=10;render();if(box.getBoundingClientRect().top<54)window.scrollTo(0,document.querySelector('header').offsetHeight)};
-box.insertBefore(a,box.querySelector('input'))}}
-menu('categories',['日报','图文','新闻','论文','实验','项目','观测报告'].map(s=>[s,s]));
-menu('topics',[['','全部'],['SLR','卫星测距'],['SDLR','碎片测距'],['LTT','时频传递']]);
-function link(t,url){const a=elem('a',t);a.href=url;a.target='_blank';a.rel='noreferrer noopener';return a}
-function card(x){
-const a=elem('article','',x.topic),m=elem('div','','meta'),h=elem('h3'),tail=elem('div','','tail');
-m.append(elem('b',labels[x.topic]),elem('span',x.kind),elem('time',x.date));h.append(link(x.title,x.url));
-a.append(m,h);
-if(x.picture){
-const p=x.picture,figure=elem('figure','','screenpic'),img=elem('img'),cap=elem('figcaption'),open=link('',p.image);
-img.alt=p.caption;img.src=p.preview;img.loading='lazy';open.append(img);
-cap.append(document.createTextNode(p.caption+' '),link(p.credit,p.source));
-if(p.license==='CC BY 4.0')cap.append(document.createTextNode(' · '),link(p.license,'https://creativecommons.org/licenses/by/4.0/'));
-figure.append(open,cap);a.append(figure)}
-if(x.summary)a.append(elem('p',x.summary));
-const facts=[x.title!==x.original&&x.original,x.authors,x.institutions.join('、'),x.doi&&'DOI '+x.doi].filter(Boolean);
-if(facts.length){const info=elem('details');info.append(elem('summary','原题与出处'),...facts.map(t=>elem('div',t)));a.append(info)}
-tail.append(elem('span',[x.source,x.evidence==='自动收录'?x.status_zh:x.evidence].filter(Boolean).join(' · ')),link('查看原文',x.url));a.append(tail);return a}
-const out=$('content');
-const orgs=Array.from(new Set(db.items.flatMap(x=>x.institutions))).sort((a,b)=>a.localeCompare(b,'zh-CN'));
-orgs.forEach(name=>$('org').append(new Option(name,name)));
-$('org').onchange=$('range').onchange=()=>{count=10;render()};
-$('reset').onclick=()=>{mode='日报';topic='';count=10;$('org').value='';$('query').value='';$('range').value='365';render()};
-function group(name,arr,show=false){if(!arr.length)return;const h=elem('h2',name);if(show)h.append(elem('span',arr.length+' 条'));out.append(h,...arr.map(card))}
-function render(){
-for(const x of document.querySelectorAll('button[value]'))x.setAttribute('aria-pressed',x.value===(x.parentElement.id==='categories'?mode:topic));
-let q=$('query').value.trim().toLowerCase();
-let org=$('org').value,period=Number($('range').value),from=new Date(d.getTime()-(period-1)*86400000).toISOString().slice(0,10);
-let rows=db.items.filter(x=>x.date>=from&&(!org||x.institutions.includes(org))&&(!topic||topic===x.topic)&&(mode==='日报'||(mode==='图文'&&x.picture)||x.cats.includes(mode))&&(!q||[x.title,x.original,x.source,x.summary,x.authors,x.doi,x.institutions.join(' '),x.topic,labels[x.topic],x.tags.join(' ')].join(' ').toLowerCase().includes(q)));
-out.replaceChildren();$('more').hidden=true;
-if(!rows.length){out.append(elem('p','当前筛选条件下没有记录，可缩短关键词或重置筛选。','note'));return}
-let archive=rows;
-if(mode==='日报'&&!q&&!org&&period===365){
-const isReport=x=>x.kind==='观测报告',current=rows.filter(x=>x.date===db.day),recent=rows.filter(x=>x.date<db.day&&!isReport(x)),news=current.filter(x=>!isReport(x));
-group(today+'发布',news,true);
-if(!news.length)out.append(elem('p',today+'暂未收录新发布的新闻、论文或实验项目。','note'));
-group(today+'观测报告',current.filter(isReport),true);
-group(today+'补录',recent.filter(x=>x.added===db.day),true);
-archive=recent.filter(x=>x.added!==db.day);
+'use strict';
+const $=s=>document.querySelector(s), m=$('#main'),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),url=v=>/^https?:\/\//i.test(v)?esc(v):'#';
+const paths={home:'M3 5h8v15H3z M14 5h7v6h-7z M14 15h7 M14 19h7',clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 6v6l4 2',files:'M3 6h7l2 2h9v12H3z M3 6V4h8l2 2h7',map:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15',save:'M5 3h14v18l-7-5-7 5z',find:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6',refresh:'M20 10a8 8 0 1 0-1 7 M20 4v6h-6',back:'M4 12h16 M10 6l-6 6 6 6',share:'M12 15V3 M7 8l5-5 5 5 M5 11H3v10h18V11h-2',arrow:'M4 12h16 M14 6l6 6-6 6'};
+const icon=(k,fill=false)=>`<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="${fill?'currentColor':'none'}" aria-hidden="true"><path d="${paths[k]}"/></svg>`;
+const topics={SLR:'卫星激光测距',SDLR:'碎片激光测距',LTT:'激光时频传递'},labels={source:'来源配图',chart:'数据图',art:'AI 插画',timeline:'时间线'},navs={home:'日报',clock:'时间线',files:'专题档案',map:'测站地图',save:'收藏'},kinds=['新闻','论文','实验','项目','观测报告'],mirror='https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/atlas.ipynb';
+const external=(u,title)=>`<a href="${url(u)}" target="_blank" rel="noopener noreferrer">${esc(title)} ↗</a>`;
+const read=(k,f)=>{try{return JSON.parse(localStorage.getItem('laser-atlas.v1.'+k))??f}catch{return f}},write=(k,v)=>{try{localStorage.setItem('laser-atlas.v1.'+k,JSON.stringify(v));return true}catch{return false}};
+const code=x=>x.day+' '+x.stamp.slice(0,5), valid=x=>x&&Array.isArray(x.items)&&x.items.length&&x.items.every(r=>r.id&&r.picture&&r.cats&&r.institutions)&&Array.isArray(x.stations);
+let D=JSON.parse($('#edition').textContent),cached=read('cache',null);
+if(valid(cached)&&code(cached)>code(D))D=cached;
+let saved=read('bookmarks',{}),mode='home',all=[],news=[],reports=[],groups=[],orgs=[],stations=[],view=[],expand=12,pageBefore='',previousY=0,prior='',clockMonth='',zoomZone='世界',stationId='',filesTab='专题',filter,notifyTimer;
+const reset=()=>{filter={q:'',topic:'',kind:'',period:'',image:'',org:'',group:''};expand=12};
+reset();
+const isReport=x=>x.kind==='观测报告',km=x=>x.original+' '+x.title+' '+x.summary+' '+(x.tags||[]).join(' '),week=x=>(Date.parse(D.day)-Date.parse(x.date))<604800000;
+const scopes=[
+ ['地月测距与深空定轨','DRO · LRO · NGLR',/月球|地月|测月|月面|月轨|绕月|深空|cislunar|lunar|\bDRO[- ]?A\b|\bLRO\b/i],
+ ['单程激光与星地钟差','ONE-WAY · CLOCK OFFSET',/单程|one.way|星地钟差|星地时间|clock offset/i],
+ ['空间站激光时频比对','ACES · ELT · CSS',/\bACES\b|\bELT\b|空间站|天宫|引力红移|T2L2|redshift|OpSTAR/i],
+ ['碎片测距与姿态反演','SDLR · ATTITUDE',/空间碎片|非合作|翻滚|失控|太空碎片|space debris|rocket body|姿态反演/i],
+ ['导航卫星轨道检核','GNSS · BDS · GALILEO',/卫星导航|导航卫星|北斗|伽利略|GPS|GNSS|BeiDou|GALILEO|GLONASS|IRNSS/i],
+ ['球形卫星与参考框架','LAGEOS · LARES · ITRF',/LAGEOS|LARES|ITRF|参考架|参考框架|地心运动/i],
+ ['光钟与自由空间链路','OPTICAL CLOCKS',/自由空间|光钟|光频梳|free.space|optical clock/i],
+ ['测站升级与大气改正','STATIONS · DELAY',/校准|标定|探测器|台站|测站|大气|对流层|望远镜|calibration|tropospher/i],
+ ['重力场与星间测距','GRACE · INTERSATELLITE',/重力场|地球重力|星间激光|GRACE|formation flying|inter.satellite/i],
+ ['白天测距与多站观测','DAYLIGHT · MULTISTATIC',/白天测距|昼间|多基地|多站|双站|分布式|daylight|bi.static|multi.static/i]
+];
+function prepare(){
+ all=D.items;news=all.filter(x=>!isReport(x));reports=all.filter(isReport);
+ groups=scopes.map(([name,sub,re])=>({name,sub,items:news.filter(x=>re.test(km(x)))})).filter(g=>g.items.length);
+ orgs=[...new Set(all.flatMap(x=>x.institutions))].map(name=>({name,items:all.filter(x=>x.institutions.includes(name))})).sort((a,b)=>b.items.length-a.items.length||a.name.localeCompare(b.name,'zh'));
+ stations=D.stations.map(s=>({...s,items:all.filter(x=>s.ids.includes(x.id)||s.keys.includes(x.url))}));
+ 
+ for(const x of all){x._search=[km(x),x.source,x.authors,x.doi,x.topic,topics[x.topic],x.institutions.join(' '),x.date,x.metrics?.label].join(' ').toLowerCase()}
+ $('#foot').innerHTML=`<div class="row"><b>空间激光研究日报</b><span>${esc(D.day)}　${esc(D.stamp)}</span></div><p>${esc(D.quality)} · 约在北京时间 07:17 和 22:37 自动检索。收录时间可能晚于原文发表时间。</p><details><summary>数据来源与配图说明</summary><p>收录近一年公开资料，新闻、论文、实验和项目可以交叉归类。自动收录的中文译文和摘要供检索，请以原文为准。例行观测报告单独列出。</p><p>来源配图保留署名与链接。数据图依据文献或报告绘制。AI 主题插画仅作示意。缺少配图时，展示同方向资料的发布时间线。</p><p>${D.sources.map(s=>esc(s)).join(' · ')}</p>${D.pending.length?'<p>本日尚未成功更新的来源　'+esc(D.pending.join('、'))+'</p>':''}</details><p>${external(mirror,'图文阅读版')}　 <button data-action="top" class="link">回到页首 ↑</button></p>`;
 }
-group((q||org||period!==365)?'检索结果（'+rows.length+' 条）':mode==='日报'?'近期研究进展':'近一年 · '+mode,archive.slice(0,count));
-$('more').hidden=archive.length<=count;$('more').textContent='查看更多（剩余 '+Math.max(0,archive.length-count)+' 条）'
+function tip(str){const el=$('.toast');el.textContent=str;el.hidden=false;clearTimeout(notifyTimer);notifyTimer=setTimeout(()=>el.hidden=true,3000)}
+function imgSrc(p){let v=p.preview;return /^(?:figures\/[a-z0-9-]+\.jpg$|data:image\/svg\+xml;base64,[a-zA-Z0-9+/=]+$)/.test(v)?v:''}
+function thumb(p,tag=true){return `<div class="thumb ${esc(p.kind)}"><img loading="lazy" decoding="async" src="${imgSrc(p)}" alt="${esc(p.caption)}">${tag?'<span>'+labels[p.kind]+'</span>':''}</div>`}
+function meta(x){return `<div class="meta"><b>${topics[x.topic]}</b><time>${esc(x.date)}</time>${x.date===D.day?'<i>今日发布</i>':x.added===D.day?'<i>今日补录</i>':''}</div>`}
+function bookmark(x,full=false){let ok=!!saved[x.id];return `<button data-save="${x.id}" class="${full?'ico pill':'save'} ${ok?'selected':''}" aria-label="${ok?'取消收藏':'收藏'}" aria-pressed="${ok}">${icon('save',ok)}${full?(ok?'已收藏':'收藏'):''}</button>`}
+const title=x=>isReport(x)&&x.metrics?x.metrics.label:x.title;
+function card(x){return `<article class="card"><a href="#read/${x.id}">${thumb(x.picture)}${meta(x)}<h3>${esc(title(x))}</h3><p class="snippet">${esc(isReport(x)?x.picture.caption:x.summary)}</p></a><div class="sourceRow"><span>${esc(x.kind)}　·　${esc(x.source)}</span>${bookmark(x)}</div></article>`}
+const heading=(en,cn,aside='')=>`<div class="top"><div><span class="over">${en}</span><h2>${esc(cn)}</h2></div><div class="small">${aside}</div></div>`;
+const none=(msg,act='clear',btn='查看全部研究')=>`<div class="empty"><p>${esc(msg)}</p><button class="pill" data-action="${act}">${btn} ${icon('arrow')}</button></div>`;
+const chips=(opt,active,key)=>`<div class="chips">${opt.map(([k,v])=>`<button data-${key}="${esc(k)}" class="${k===active?'active':''}">${esc(v)}</button>`).join('')}</div>`;
+function select(key,label,opt){return `<select data-select="${key}" aria-label="${label}"><option value="">${label}</option>${opt.map(([k,v])=>`<option value="${esc(k)}" ${filter[key]===k?'selected':''}>${esc(v)}</option>`).join('')}</select>`}
+function search(hint){return `<label class="search">${icon('find')}<input id="query" type="search" value="${esc(filter.q)}" placeholder="${hint}" aria-label="${hint}"></label>`}
+function home(){
+ const stats=[['today','当日发布','PUBLISHED',news.filter(x=>x.date===D.day).length],['added','当日补录','DISCOVERED',news.filter(x=>x.added===D.day&&x.date!==D.day).length],['week','近七天','THIS WEEK',news.filter(week).length],['report','观测报告','REPORTS',reports.length]];
+ m.innerHTML=`<section class="hero"><div class="over">${esc(D.day.replaceAll('-',' / '))} &nbsp; · &nbsp; ${esc(D.stamp)}</div><h1>空间激光研究日报</h1><p>卫星激光测距　·　碎片激光测距　·　激光时频传递</p><div class="actions"><button data-action="jump">阅读本期 ↓</button><button data-go="files">浏览专题 ↗</button></div><small>测距站 · AI 示意</small></section>
+ <div class="digest">${stats.map(([id,n,en,v])=>`<button data-range="${id}"><b>v1.</b><span>${n}<small>${en}</small></span></button>`).join('')}</div>
+ <section id="feed">${heading('01　/　Research feed','研究动态','近一年 · '+news.length+' 条')}
+ <div class="tools">${search('搜索题名、机构、作者或 DOI')}${select('topic','全部方向',Object.entries(topics))}${select('period','近一年',[['today','当日发布'],['added','当日补录'],['week','近七天'],['30','近 30 天'],['90','近 90 天']])}${select('image','全部图类',[['source','来源配图'],['chart','有数据图'],['art','AI 插画'],['timeline','时间线图']])}</div>
+ ${chips([['','全部研究'],...kinds.map(k=>[k,k])],filter.kind,'kind')}<div id="results"></div></section>`;
+ results()
 }
-$('more').onclick=()=>{count+=10;render()};$('query').oninput=()=>{count=10;render()};render();
+function results(){
+ let f=filter,tokens=f.q.trim().toLowerCase().split(/\s+/).filter(Boolean),g=groups.find(v=>v.name===f.group);
+ let base=f.kind==='观测报告'?reports:f.org||tokens.length?all:news;
+ view=base.filter(x=>(!f.topic||x.topic===f.topic)&&(!f.kind||x.cats.includes(f.kind))&&(!f.org||x.institutions.includes(f.org))&&(!g||g.items.includes(x))&&(!f.image||x.picture.kind===f.image||x.extraPicture?.kind===f.image)&&tokens.every(t=>x._search.includes(t))&&(!f.period||(f.period==='today'?x.date===D.day:f.period==='added'?x.added===D.day&&x.date!==D.day:f.period==='week'?week(x):Date.parse(D.day)-Date.parse(x.date)<Number(f.period)*86400000)));
+ const active=Object.values(f).some(Boolean);
+ $('#results').innerHTML=`<div class="by"><span>${f.org||f.group?'<b>'+esc(f.org||f.group)+'</b>　':''}共 ${view.length} 条　·　按发表日期</span>${active?'<button class="link" data-action="clear">清除筛选</button>':'<a class="link" href="#clock">按月浏览 ↗</a>'}</div>`+(view.length?grid(view):none(f.period==='today'?'这一天暂无符合条件的新发表内容，可以查看近七天的进展。':'没有匹配的条目。',f.period==='today'?'week':'clear',f.period==='today'?'查看近七天':'清除筛选'));
+}
+function grid(list){return `<div class="cards">${list.slice(0,expand).map(card).join('')}</div>${list.length>expand?'<div class="more"><button class="pill" data-action="more">继续阅读　↓　还剩 '+(list.length-expand)+' 条</button></div>':''}`}
+const line=x=>`<div class="list"><time>${esc(x.date.slice(5).replace('-','.'))}</time><a href="#read/${x.id}">${esc(title(x))}<div class="meta"><b>${topics[x.topic]}</b>${esc(x.kind)} · ${esc(x.source)}</div></a>${bookmark(x)}</div>`;
+function timeline(){
+ const months=[...new Set(news.map(x=>x.date.slice(0,7)))];
+ m.innerHTML=heading('02　/　Chronology','研究时间线',news.length+' 条研究')+chips([['','全部月份'],...months.map(k=>[k,k.slice(2,4)+' 年 '+Number(k.slice(5))+' 月'])],clockMonth,'month')+
+ months.filter(k=>!clockMonth||k===clockMonth).map(k=>{let rows=news.filter(x=>x.date.startsWith(k));return `<div class="month"><h3>${k.slice(0,4)} 年 ${Number(k.slice(5))} 月</h3><span class="no">${rows.length} 条</span></div>${rows.map(line).join('')}`}).join('');
+ $('.chips .active')?.scrollIntoView({inline:'nearest',block:'nearest'});
+}
+function files(){
+ const isOrg=filesTab==='机构';
+ m.innerHTML=heading('03　/　Collections','专题档案',groups.length+' 个专题 · '+orgs.length+' 家机构')+chips([['专题','研究专题'],['机构','机构目录'],['报告','观测报告']],filesTab,'tab')+(isOrg?search('查找机构'):'')+'<div id="directory"></div>';directory()
+}
+function directory(){
+ let isOrg=filesTab==='机构',l=(isOrg?orgs:groups).filter(g=>!isOrg||g.name.toLowerCase().includes(filter.q.toLowerCase()));
+ if(filesTab==='报告'){$('#directory').innerHTML='<p class="mapinfo muted">按报告发布日期排列。图中显示原报告选取的观测弧段，完整统计见原文。</p>'+reports.map(line).join('');return}
+ $('#directory').innerHTML=`<div class="group">${l.map((g,i)=>`<button class="entry" data-${isOrg?'org':'group'}="${esc(g.name)}">${isOrg?'<span class="no">'+String(i+1).padStart(2,'0')+'</span>':thumb((g.items.find(x=>x.picture.kind==='art')||g.items[0]).picture,false)}<div><h3>${esc(g.name)}</h3><small>${isOrg?'':esc(g.sub)+' · '}${g.items.length} 条</small></div><span>${icon('arrow')}</span></button>`).join('')}</div>`+(l.length?'':'未找到机构。');
+}
+
+const zones={'世界':[0,0,720,360],'东亚':[543,65,126,96],'欧洲':[325,10,119,100],'美洲':[52,40,251,255],'澳洲':[546,170,160,112]};
+function mapPage(){
+ let [a,b,w,h]=zones[zoomZone],st=stations.find(s=>s.code===stationId);
+ let pts=stations.map(s=>({...s,x:(s.lon+180)*2,y:(90-s.lat)*2})).filter(s=>s.x>a&&s.x<a+w&&s.y>b&&s.y<b+h);
+ if(!pts.some(s=>s.code===stationId))st=null;
+ const rad=w/103;
+ m.innerHTML=heading('04　/　Station atlas','测站地图',stations.length+' 个观测站')+
+ `<div class="stationMap"><div class="mapmenu">${Object.keys(zones).map(k=>`<button class="pill ${k===zoomZone?'active':''}" data-zone="${k}">${k}</button>`).join('')}</div>
+ <svg viewBox="${a} ${b} ${w} ${h}" aria-label="测站分布" xmlns="http://www.w3.org/2000/svg">
+ <path d="@@LAND@@" fill="#416575" fill-rule="evenodd"/>
+ ${Array.from({length:12},(_,i)=>`<path d="M${i*60} 0V360 M0 ${i*30}H720" stroke="#9dc0c4" stroke-opacity=".2" stroke-width="${w/1500}"/>`).join('')}
+ ${pts.map(s=>`<g data-station="${esc(s.code)}" tabindex="0" role="button" aria-label="${esc(s.name)}" transform="translate(${s.x} ${s.y})"><title>${esc(s.name)}</title><circle r="${rad*1.7}" fill="#f4cf83" opacity=".25"/><circle r="${s.code===st?.code?rad*1.1:rad*.68}" fill="${s.code===st?.code?'#fff':'#ffd078'}" stroke="#263d42" stroke-width="${rad/6}"/></g>`).join('')}
+ </svg></div>
+ <p class="footnote">点选站点或下方站名。站址约至 0.1°，关联资料含实测、项目与仿真。底图来自 Natural Earth。</p>
+ <div class="choices mapinfo">${pts.map(s=>`<button class="pill ${s.code===st?.code?'active':''}" data-station="${esc(s.code)}">${esc(s.name)} · ${s.items.length}</button>`).join('')}</div>
+ <div id="station">${st?`<div class="place"><h3>${esc(st.name)}</h3>${esc(st.region)} · ${esc(st.code)}　${external(st.link,'测站资料')}</div>${st.items.length?st.items.map(line).join(''):'近一年尚无关联资料。'}`:''}</div>`
+}
+function picture(p,idx){
+ let license=p.licenseUrl||(p.license==='CC BY 4.0'?'https://creativecommons.org/licenses/by/4.0/':'');
+ return `<figure><button aria-label="放大查看配图" data-zoom="${idx}" class="${p.kind}"><img class="${p.kind}" src="${imgSrc(p)}" alt="${esc(p.caption)}"></button>
+ <figcaption><b>${labels[p.kind]}</b>　${esc(p.caption)}<br>${p.source?external(p.source,p.credit):esc(p.credit)}${p.license?' · '+(license?external(license,p.license):esc(p.license)):''}${p.image?'　'+external(p.image,'查看原图'):''}　<button class="link" data-zoom="${idx}">放大</button></figcaption></figure>`
+}
+const getItem=id=>all.find(x=>x.id===id)||(Object.hasOwn(saved,id)?saved[id]:undefined);
+function story(id){
+ let x=getItem(id);
+ if(!x){m.innerHTML=none('这条资料已不在近一年索引中。');return}
+ document.title=title(x)+' · 空间激光研究日报';
+ let related=all.filter(y=>y.id!==id&&y.topic===x.topic&&isReport(y)===isReport(x)).map(y=>[y,y.tags.filter(t=>x.tags.includes(t)).length*2+y.institutions.filter(t=>x.institutions.includes(t)).length]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(t=>t[0]);
+ const sites=stations.filter(s=>s.ids.includes(id)),metric=x.metrics;
+ m.innerHTML=`<article class="sheet"><div class="row line"><button class="ico" data-action="back">${icon('back')} 返回</button><div class="choices">${bookmark(x,true)}<button data-action="share" class="ico pill">${icon('share')} 分享</button></div></div>
+ ${meta(x)}<h1>${esc(x.title)}</h1><div class="muted">${esc([x.kind,x.source,x.evidence==='自动收录'?(x.status_zh||'自动收录'):x.evidence].filter(Boolean).join('　·　'))}</div>
+ ${picture(x.picture,0)}
+ <h3>中文摘要</h3><p class="body">${esc(x.summary||'本条目前仅有题录，研究细节请查阅原文。')}</p>
+ ${x.extraPicture?picture(x.extraPicture,1):''}
+ ${metric?`<details><summary>查看图中数值</summary><table><thead><tr><th>${esc(metric.label)}</th><th>${esc(metric.unit)}</th></tr></thead><tbody>${metric.values.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</tbody></table></details>`:''}
+ <div class="choices">${x.tags.map(t=>`<button class="pill" data-query="${esc(t)}"># ${esc(t)}</button>`).join('')}</div>
+ <h3 class="line">原文与出处</h3><p>${esc(x.original)}</p><p class="small">${esc(x.authors)}</p>${x.doi?`<p>DOI　${external('https://doi.org/'+x.doi,x.doi)}</p>`:''}
+ <div class="actions"><a class="primary" style="text-decoration:none" href="${url(x.url)}" target="_blank" rel="noopener noreferrer">阅读原文 ↗</a>${x.institutions.map(o=>`<button class="pill" data-org="${esc(o)}">${esc(o)}</button>`).join('')}</div>
+ ${sites.length?`<h3>相关测站</h3><div class="choices">${sites.map(s=>`<button class="pill" data-site="${esc(s.code)}">${esc(s.name)} ↗</button>`).join('')}</div>`:''}
+ ${related.length?'<h3 class="line">相关阅读</h3>'+related.map(line).join(''):''}
+ </article>`
+}
+function favorites(){
+ const l=Object.keys(saved).reverse().map(getItem).filter(Boolean);
+ m.innerHTML=heading('05　/　Reading list','我的收藏',l.length+' 条')+'<p class="mapinfo muted">收藏保存在这台设备的当前浏览器中。</p>'+(l.length?grid(l):none('点文章旁的书签图标，即可在这里再次阅读。'));
+}
+const route=()=>location.hash.slice(1).split('/'),move=page=>{if(location.hash==='#'+page)render();else location.hash=page};
+function render(keep=false){
+ const [path,id]=route(),name=path==='read'?'read':Object.hasOwn(navs,path)?path:'home';
+ if(mode!=='read'&&name==='read'){pageBefore=mode;previousY=window.scrollY}
+ let restore=mode==='read'&&name===pageBefore;
+ mode=name;
+ document.title='空间激光研究日报';
+ $('nav').innerHTML=Object.entries(navs).map(([k,v])=>`<a href="#${k}" ${(mode==='read'?pageBefore:mode)===k?'aria-current="page"':''}>${icon(k)}v1.</a>`).join('');
+ ({home,clock:timeline,files,map:mapPage,read:()=>story(id),save:favorites})[mode]();
+ if(!keep)window.scrollTo(0,restore?previousY:0);
+ if($('#zoom').open)$('#zoom').close();
+}
+function feed(f={},focus=false){
+ reset();Object.assign(filter,f);
+ if(mode!=='home'){history.pushState(null,'','#home');mode='home';render(true)}else home();
+ $('#feed').scrollIntoView({block:'start'});if(focus)$('#query').focus({preventScroll:true})
+}
+function mark(id){
+ let removing=!!saved[id];
+ if(removing)delete saved[id];else saved[id]={...getItem(id),_search:undefined};
+ const ok=write('bookmarks',saved);
+ if(mode==='save'||(mode==='read'&&!getItem(id)))render(true);else document.querySelectorAll('[data-save]').forEach(b=>{if(b.dataset.save===id)b.outerHTML=bookmark(getItem(id),b.classList.contains('pill'))});
+ tip(!ok?'浏览器存储不可用，仅本次打开有效':removing?'已取消收藏':'已保存到本机收藏')
+}
+async function share(){
+ const link=location.href;
+ try{if(navigator.share){await navigator.share({title:document.title,url:link});return}await navigator.clipboard.writeText(link);tip('文章链接已复制')}catch(e){if(e.name!=='AbortError')prompt('复制文章链接',link)}
+}
+$('#find').innerHTML=icon('find');$('#refresh').innerHTML=icon('refresh');
+$('#find').onclick=()=>feed({},true);$('#refresh').onclick=()=>refresh(true);
+$('#close').onclick=()=>$('#zoom').close();$('#magnify').onclick=()=>$('#magnify').textContent=$('.zoompane').classList.toggle('large')?'适应屏幕':'放大两倍';
+m.addEventListener('input',e=>{if(e.target.id==='query'){filter.q=e.target.value;expand=12;if(mode==='files')directory();else results()}});
+m.addEventListener('change',e=>{if(e.target.dataset.select){filter[e.target.dataset.select]=e.target.value;expand=12;results()}});
+m.addEventListener('keydown',e=>{if(e.target.tagName.toLowerCase()==='g'&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button,g[data-station],nav a,a.brand');if(!b)return;const d=b.dataset;
+ if(b.matches('nav a,a.brand')){reset();filesTab='专题';clockMonth='';if(b.hash===location.hash)render();return}
+ if(d.go)move(d.go);
+ if(d.range)feed(d.range==='report'?{kind:'观测报告'}:{period:d.range});
+ if(d.kind!==undefined){filter.kind=d.kind;expand=12;document.querySelectorAll('[data-kind]').forEach(n=>n.classList.toggle('active',n.dataset.kind===d.kind));results()}
+ if(d.month!==undefined){clockMonth=d.month;timeline()}
+ if(d.tab){filesTab=d.tab;filter.q='';files()}
+ if(d.group)feed({group:d.group});
+ if(d.org)feed({org:d.org});
+ if(d.query)feed({q:d.query});
+ if(d.zone){zoomZone=d.zone;stationId='';mapPage()}
+ if(d.station){stationId=d.station;mapPage();$('#station').scrollIntoView({block:'nearest'})}
+ if(d.site){stationId=d.site;zoomZone='世界';move('map');setTimeout(()=>$('#station')?.scrollIntoView({block:'nearest'}),80)}
+ if(d.save)mark(d.save);
+ if(d.zoom!==undefined){
+  const x=getItem(route()[1]),p=d.zoom==='1'?x.extraPicture:x.picture;
+  $('.zoompane').innerHTML=`<img src="${imgSrc(p)}" alt="${esc(p.caption)}">`;$('.zoompane').classList.remove('large');$('#magnify').textContent='放大两倍';$('#zoom').showModal()
+ }
+ if(d.action==='back')pageBefore?history.back():move('home');
+ if(d.action==='share')share();
+ if(d.action==='clear')feed();
+ if(d.action==='week')feed({period:'week'});
+ if(d.action==='jump')$('#feed').scrollIntoView();
+ if(d.action==='top')window.scrollTo(0,0);
+ if(d.action==='more'){expand+=12;mode==='save'?favorites():results()}
+});
+window.addEventListener('hashchange',()=>render());history.scrollRestoration='manual';
+document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||!im.getAttribute('src').startsWith('figures/'))return;
+ im.src='https://cdn.jsdelivr.net/gh/wangjialebb/laser-daily@main/docs/'+im.getAttribute('src')},true);
+let checking=false;
+async function refresh(manual=false){
+ if(checking)return;checking=true;$('#refresh svg').classList.add('rotate');
+ let found=false,changed=false;
+ const sources=['https://cdn.jsdelivr.net/gh/wangjialebb/laser-daily@main/docs/latest.json','https://raw.githack.com/wangjialebb/laser-daily/main/docs/latest.json','https://raw.githubusercontent.com/wangjialebb/laser-daily/main/docs/latest.json'];
+ for(const src of sources){
+  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),6500);
+  try{
+   const resp=await fetch(src,{cache:'no-cache',credentials:'omit',signal:ctl.signal});if(!resp.ok)continue;
+   const x=await resp.json();if(!valid(x))continue;found=true;
+   if(code(x)>code(D)){
+    D=x;write('cache',D);prepare();changed=true;
+    if(mode==='home'&&document.activeElement?.id==='query'){results();document.querySelector('.hero .over').textContent=D.day+' · '+D.stamp}
+    else render(true);
+   }
+   if(changed||(!manual&&code(x)===code(D)&&Date.now()-Date.parse(code(x).replace(' ','T')+':00+08:00')<3600000))break
+  }catch{}finally{clearTimeout(timer)}
+ }
+ checking=false;$('#refresh svg').classList.remove('rotate');
+ if(changed)tip('已更新至 '+code(D));else if(!found)tip('无法连接更新源，正在显示 '+code(D)+' 存档');else if(manual)tip('已核对最新可用期次 '+code(D))
+}
+prepare();render();refresh();let inactive=0;
+document.addEventListener('visibilitychange',()=>{if(document.hidden)inactive=Date.now();else if(Date.now()-inactive>1800000)refresh()});
 </script></body></html>

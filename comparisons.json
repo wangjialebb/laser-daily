@@ -1,0 +1,450 @@
+[
+  {
+    "key": "https://arxiv.org/abs/2612.26534",
+    "label": "两地间距与光纤长度",
+    "unit": "km",
+    "values": [
+      [
+        "两地间距（约）",
+        400
+      ],
+      [
+        "稳相光纤",
+        574
+      ]
+    ],
+    "note": "两对锶光钟通过稳相光纤连接。"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29691/",
+    "label": "LAGEOS-2 测距残差加权均方根",
+    "unit": "cm",
+    "values": [
+      [
+        "首个三天弧段",
+        0.9
+      ],
+      [
+        "末个三天弧段",
+        0.3
+      ]
+    ],
+    "note": "11 月 3 日至 18 日共五个弧段，中间三段依次为 0.5、0.9、0.7 cm。"
+  },
+  {
+    "key": "https://doi.org/10.3390/aerospace13111077",
+    "label": "北斗三号测距残差均值范围",
+    "unit": "cm",
+    "values": [
+      [
+        "CAST 下限",
+        3.58
+      ],
+      [
+        "CAST 上限",
+        5.61
+      ],
+      [
+        "SECM 下限",
+        -3
+      ],
+      [
+        "SECM 上限",
+        -0.64
+      ]
+    ],
+    "note": "四家分析中心的 2025 年轨道产品，保留残差正负号。"
+  },
+  {
+    "key": "https://www.satellitetoday.com/technology/2026/11/17/uk-startup-foundational-space-launches-laser-retroreflector-for-space-domain-awareness/",
+    "label": "Retro-2 在轨试验测距范围",
+    "unit": "km",
+    "values": [
+      [
+        "最近距离",
+        609
+      ],
+      [
+        "最远距离",
+        866
+      ]
+    ],
+    "note": "5 次过站共获得 6,111 次回波。"
+  },
+  {
+    "key": "https://opg.optica.org/ol/abstract.cfm?uri=ol-51-22-6411",
+    "label": "平均时间 10 s 时的时间偏差",
+    "unit": "ps",
+    "values": [
+      [
+        "补偿前",
+        4.1
+      ],
+      [
+        "硬件补偿",
+        2.14
+      ],
+      [
+        "算法补偿",
+        1.65
+      ]
+    ],
+    "note": "50 km 光纤双向时间传递试验。"
+  },
+  {
+    "key": "https://doi.org/10.1016/j.geog.2026.10.016",
+    "label": "Swarm 轨道检核精度提升幅度",
+    "unit": "%",
+    "values": [
+      [
+        "最小提升",
+        1
+      ],
+      [
+        "最大提升",
+        13.1
+      ]
+    ],
+    "note": "对 50 个测站分级后，选用一级站进行独立检核。"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=39",
+    "label": "METN 站望远镜口径",
+    "unit": "cm",
+    "values": [
+      [
+        "发射望远镜",
+        10
+      ],
+      [
+        "接收望远镜",
+        50
+      ]
+    ],
+    "note": "配合波长 532 nm 的千赫兹激光器开展昼夜观测。"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=36",
+    "label": "马泰拉两套系统的激光重复频率",
+    "unit": "Hz",
+    "values": [
+      [
+        "单光子系统",
+        1000
+      ],
+      [
+        "多光子系统",
+        10
+      ]
+    ],
+    "note": "单光子系统的 1 kHz 换算为 1,000 Hz。"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=58",
+    "label": "ACES 地面时频链路长度",
+    "unit": "km",
+    "values": [
+      [
+        "两地间距（约）",
+        170
+      ],
+      [
+        "实际光纤长度",
+        266
+      ]
+    ],
+    "note": "连接德国联邦物理技术研究院与德国地学研究中心。"
+  },
+  {
+    "key": "https://www.mdpi.com/2304-6732/13/11/992",
+    "label": "不同光强闪烁指数下的测距标准差",
+    "unit": "mm",
+    "values": [
+      [
+        "指数 0.063",
+        1.353
+      ],
+      [
+        "指数 0.168",
+        2.221
+      ]
+    ],
+    "note": "约 1 km 的近地自由空间光链路，观测时长 12 小时。"
+  },
+  {
+    "key": "https://www.asi.it/2026/10/una-nuova-stazione-laser-per-il-centro-spaziale-asi-di-matera/",
+    "label": "马泰拉测距新站的两种工作波长",
+    "unit": "nm",
+    "values": [
+      [
+        "短波长",
+        532
+      ],
+      [
+        "长波长",
+        1064
+      ]
+    ],
+    "note": "新站使用双波长激光测量卫星距离。"
+  },
+  {
+    "key": "https://doi.org/10.1016/j.asr.2026.09.011",
+    "label": "DRO-A 轨道重叠位置均方根",
+    "unit": "m",
+    "values": [
+      [
+        "加入单程观测前",
+        336.56
+      ],
+      [
+        "加入单程观测后",
+        319.28
+      ]
+    ],
+    "note": "加入约一小时单程激光观测，比较重叠轨道解。"
+  },
+  {
+    "key": "https://shao.cas.cn/2020Ver/xwdt/kyjz/202609/t20260917_8283944.html",
+    "label": "重叠弧段三维位置差异",
+    "unit": "m",
+    "values": [
+      [
+        "DRO-A 无线电",
+        854
+      ],
+      [
+        "DRO-A 联合",
+        266
+      ],
+      [
+        "天都一号无线电",
+        656
+      ],
+      [
+        "天都一号联合",
+        179
+      ]
+    ],
+    "note": "联合解加入双程激光测距。该指标反映轨道解之间的一致性。"
+  },
+  {
+    "key": "https://doi.org/10.1007/s00190-026-02059-4",
+    "label": "浮点解绝对位置一维均方根误差",
+    "unit": "cm",
+    "values": [
+      [
+        "三颗组网（约）",
+        4
+      ],
+      [
+        "八颗组网下限",
+        2
+      ],
+      [
+        "八颗组网上限",
+        2.5
+      ]
+    ],
+    "note": "通过激光测距独立检核低轨卫星双差解。"
+  },
+  {
+    "key": "https://doi.org/10.1016/j.asr.2026.07.104",
+    "label": "一天预报弧测距检核残差标准差",
+    "unit": "cm",
+    "values": [
+      [
+        "联合前",
+        8.3
+      ],
+      [
+        "GNSS 与 SLR 联合",
+        7.54
+      ]
+    ],
+    "note": "基于两年北斗三号观测数据。"
+  },
+  {
+    "key": "https://www.mdpi.com/2072-4292/18/14/2410",
+    "label": "测距回波识别 F1 值",
+    "unit": "",
+    "values": [
+      [
+        "卫星（88 组）",
+        0.73
+      ],
+      [
+        "碎片（24 组）",
+        0.93
+      ]
+    ],
+    "note": "F1 为无量纲识别指标，取值范围为 0 至 1。"
+  },
+  {
+    "key": "https://doi.org/10.1093/gji/ggag218",
+    "label": "周年振幅减小比例",
+    "unit": "%",
+    "values": [
+      [
+        "测站高程",
+        14.4
+      ],
+      [
+        "地心 Z 分量",
+        21.4
+      ]
+    ],
+    "note": "用 ERA5 气象廓线垂直积分替代 Mendes–Pavlis 模型。"
+  },
+  {
+    "key": "https://www.mdpi.com/1424-8220/26/11/3524",
+    "label": "秒脉冲时差标准差",
+    "unit": "ps",
+    "values": [
+      [
+        "滤波前",
+        78.32
+      ],
+      [
+        "滤波后",
+        45.64
+      ]
+    ],
+    "note": "等效距离约 321 m 的地面激光链路。"
+  },
+  {
+    "key": "https://www.cas.cn/syky/202605/t20260526_5110890.shtml",
+    "label": "卫星整体测距精度的报告范围",
+    "unit": "mm",
+    "values": [
+      [
+        "升级前下限",
+        6
+      ],
+      [
+        "升级前上限",
+        10
+      ],
+      [
+        "升级后下限",
+        2
+      ],
+      [
+        "升级后上限",
+        4
+      ]
+    ],
+    "note": "上海天文台 60 cm 望远镜，测距误差越小表示精度越高。"
+  },
+  {
+    "key": "https://www.sciengine.com/ATI/doi/10.3724/ati2026018",
+    "label": "碎片轨道误差传播模拟高度",
+    "unit": "km",
+    "values": [
+      [
+        "较低轨道",
+        340
+      ],
+      [
+        "较高轨道",
+        1450
+      ]
+    ],
+    "note": "两种仿真轨道高度均为约值。"
+  },
+  {
+    "key": "https://www.cho.cas.cn/dtxw/kydt_01/202605/t20260506_8195883.html",
+    "label": "长春站启用新激光器后的测距精度",
+    "unit": "mm",
+    "values": [
+      [
+        "地面靶标",
+        5.6
+      ],
+      [
+        "卫星单次测距",
+        10
+      ]
+    ],
+    "note": "首日观测结果，均为约值。两种测量的目标和条件不同。"
+  },
+  {
+    "key": "https://castjournals.cast.org.cn/joweb/ddcl/CN/1322567028251148575",
+    "label": "低轨卫星定轨单弧段计算时间",
+    "unit": "分钟",
+    "values": [
+      [
+        "复用轨道前",
+        10
+      ],
+      [
+        "复用轨道后",
+        5
+      ]
+    ],
+    "note": "滑动窗口解算中复用前一弧段轨道。"
+  },
+  {
+    "key": "https://doi.org/10.1007/s10712-026-09942-x",
+    "label": "Jason-3 激光测距残差均方根",
+    "unit": "cm",
+    "values": [
+      [
+        "GRIM5-C1",
+        2.56
+      ],
+      [
+        "CNES RL05MF",
+        1.48
+      ]
+    ],
+    "note": "比较两套重力场模型，数据覆盖 2016—2023 年。"
+  },
+  {
+    "key": "https://doi.org/10.3390/aerospace13020186",
+    "label": "TOPEX 初始捕获耗时范围",
+    "unit": "s",
+    "values": [
+      [
+        "校正前下限",
+        30
+      ],
+      [
+        "校正前上限",
+        60
+      ],
+      [
+        "校正后下限",
+        10
+      ],
+      [
+        "校正后上限",
+        20
+      ]
+    ],
+    "note": "长春站用前一圈的时间偏差校正下一圈预报。"
+  },
+  {
+    "key": "https://doi.org/10.1007/s12567-026-00699-y",
+    "label": "共面编队弱约束方向的定轨误差",
+    "unit": "m",
+    "values": [
+      [
+        "加入前下限",
+        1
+      ],
+      [
+        "加入前上限",
+        3
+      ],
+      [
+        "加入后下限",
+        0.1
+      ],
+      [
+        "加入后上限",
+        0.3
+      ]
+    ],
+    "note": "模拟绕阿波菲斯飞行的双星，比较加入星间激光测距前后。"
+  }
+]

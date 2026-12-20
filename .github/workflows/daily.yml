@@ -10,6 +10,12 @@ on:
       - 'initial.json'
       - 'scripts/figures.mjs'
       - 'figures.json'
+      - 'artwork.json'
+      - 'comparisons.json'
+      - 'stations.json'
+      - 'reports_data.json'
+      - 'app.txt'
+      - 'art/*.jpg'
       - 'docs/observatory.jpg'
       - 'template.html'
       - 'night.svg'
@@ -54,21 +60,31 @@ jobs:
         run: node scripts/figures.mjs
       - name: 检索、去重并生成网页
         run: |
-          python3 publish.py
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ -s archive.json ]; then
+            python3 publish.py --render
+          else
+            python3 publish.py
+          fi
           python3 scripts/reading.py
       - name: 保存日报与观测档案
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -d docs/figures ]; then git add docs/figures; fi
-          git add archive.json README.md docs/index.html daily.ipynb zh.ipynb illustrated.ipynb
+          git add archive.json README.md docs/index.html docs/latest.json atlas.ipynb daily.ipynb zh.ipynb illustrated.ipynb
           if ! git diff --cached --quiet; then
             git commit -m "更新空间激光研究日报 $(TZ=Asia/Shanghai date +'%F %R')"
             git push
           fi
       - name: 检查公开网页与跨域读取
         continue-on-error: true
-        run: python3 scripts/check_edition.py
+        run: |
+          release=$(cut -d/ -f6 app.txt)
+          if [[ "$release" =~ ^atlas-[0-9]+$ ]] && [ -z "$(git ls-remote --tags origin "refs/tags/$release")" ]; then
+            git tag "$release"
+            git push origin "refs/tags/$release"
+          fi
+          python3 scripts/check_edition.py
       - name: 核对公开阅读页
         continue-on-error: true
         run: python3 scripts/reading.py --check

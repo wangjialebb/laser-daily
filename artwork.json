@@ -1,0 +1,447 @@
+[
+  {
+    "key": "https://doi.org/10.5281/zenodo.20365467",
+    "name": "art-a0",
+    "caption": "球形大地测量卫星表面的角反射器"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2961/",
+    "name": "art-a1",
+    "caption": "测地观测数据归档"
+  },
+  {
+    "key": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/esa-s-navigation-and-connectivity-programmes-one-year-after-the-ministerial-council",
+    "name": "art-a2",
+    "caption": "光钟卫星的地面集成"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/news/",
+    "name": "art-a3",
+    "caption": "印度区域导航卫星"
+  },
+  {
+    "key": "https://doi.org/10.5281/zenodo.25125474",
+    "name": "art-a4",
+    "caption": "轨道分析工作台"
+  },
+  {
+    "key": "https://doi.org/10.1360/sspma-2026-0415",
+    "name": "art-a5",
+    "caption": "两颗球形大地测量卫星"
+  },
+  {
+    "key": "https://ntrs.nasa.gov/citations/20260011386",
+    "name": "art-a6",
+    "caption": "测距望远镜的跟踪与计时设备"
+  },
+  {
+    "key": "https://indico.global/event/16926/contributions/165740/",
+    "name": "art-a7",
+    "caption": "山谷上空的直升机"
+  },
+  {
+    "key": "https://dhdwxb.cbpt.cnki.net/portal/journal/portal/client/paper/26f4ce190d7e932d262b19fac5e97650",
+    "name": "art-a8",
+    "caption": "地球内部与地心"
+  },
+  {
+    "key": "https://doi.org/10.1007/1345_2026_440",
+    "name": "art-a9",
+    "caption": "月面坐标网"
+  },
+  {
+    "key": "https://www.asi.it/2026/12/lares-2-conferma-einstein-su-nature-i-risultati-di-uno-studio-realizzato-nellambito-di-un-accordo-asi-sapienza/",
+    "name": "art-a10",
+    "caption": "沿岸潮汐"
+  },
+  {
+    "key": "https://arxiv.org/abs/2612.00204",
+    "name": "art-a11",
+    "caption": "双黑洞与时空扰动"
+  },
+  {
+    "key": "https://datacenter.iers.org/products/reference-systems/terrestrial/itrf/itrf2020-u2025/",
+    "name": "art-a12",
+    "caption": "欧洲大地测量参考网"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2960/",
+    "name": "art-a13",
+    "caption": "失控小卫星翻滚"
+  },
+  {
+    "key": "https://www.sysu.edu.cn/news/info/2161/1469971.htm",
+    "name": "art-a14",
+    "caption": "三航天器编队"
+  },
+  {
+    "key": "https://doi.org/10.1360/sspma-2026-0280",
+    "name": "art-a15",
+    "caption": "地月空间光学链路"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2957/",
+    "name": "art-b0",
+    "caption": "准天顶卫星"
+  },
+  {
+    "key": "https://doi.org/10.1007/1345_2026_427",
+    "name": "art-b1",
+    "caption": "低轨卫星星座"
+  },
+  {
+    "key": "https://arxiv.org/abs/2611.23393",
+    "name": "art-b2",
+    "caption": "月面角反射器"
+  },
+  {
+    "key": "https://bidfix.ai/tender/space-debris-laser-ranging-system-in-support-of-eu-space-904d18f0-f30e-4a29-9fe9-ff177ef6d28e",
+    "name": "art-b3",
+    "caption": "山顶测站的碎片观测"
+  },
+  {
+    "key": "https://arxiv.org/abs/2611.19263",
+    "name": "art-b4",
+    "caption": "跨山谷激光链路"
+  },
+  {
+    "key": "https://arxiv.org/abs/2611.15763",
+    "name": "art-b5",
+    "caption": "光学频率梳"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2954/",
+    "name": "art-b6",
+    "caption": "球形激光测距卫星群"
+  },
+  {
+    "key": "https://pmo.cas.cn/xwdt2019/jzyg2019/202611/t20261105_8303743.html",
+    "name": "art-b7",
+    "caption": "望远镜视场中的轨道碎片"
+  },
+  {
+    "key": "https://doi.org/10.1364/OE.617986",
+    "name": "art-b8",
+    "caption": "超导单光子探测器"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=65",
+    "name": "art-b9",
+    "caption": "绕月轨迹分析"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=60",
+    "name": "art-b10",
+    "caption": "飞向木星的深空探测器"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=45",
+    "name": "art-b11",
+    "caption": "星载角反射器阵列"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=46",
+    "name": "art-b12",
+    "caption": "观测缝中的导航卫星"
+  },
+  {
+    "key": "https://doi.org/10.1109/lpt.2026.3708454",
+    "name": "art-b13",
+    "caption": "移动式野外光学接收站"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=55",
+    "name": "art-b14",
+    "caption": "空间站外部时频载荷"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=77",
+    "name": "art-b15",
+    "caption": "多站联合跟踪"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=86",
+    "name": "art-c0",
+    "caption": "激光脉冲与光栅对"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=93",
+    "name": "art-c1",
+    "caption": "地月空间晕轨道"
+  },
+  {
+    "key": "https://ngl.hust.edu.cn/info/1614/7318.htm",
+    "name": "art-c2",
+    "caption": "重力卫星编队"
+  },
+  {
+    "key": "https://www.colorado.edu/2026/10/22/quantum-technology-elevated",
+    "name": "art-c3",
+    "caption": "光钟实验室"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2952/",
+    "name": "art-c4",
+    "caption": "球形卫星上的反射棱镜"
+  },
+  {
+    "key": "https://trasparenza.asi.it/page/106/details/8769/servizi-professionali-di-direzione-lavori-e-coordinamento-sicurezza-in-fase-diesecuzione-per-la-realizzazione-della-stazione-di-space-debris-laser-ranging-sdlr-pressola-base-nazionale-di-matera-centro-spaziale-g-colombo-istruttoria-n-1392026-cupf83c22002460005-cig-bc71cb322fpnrr-fc-attivit-finanziate-dal-pnrr-fc-in-attuazione-del-piano-operativo-del-subinvestimentom1c2i44-relativo-a-in-orbit-economy-sst-flyeye.html",
+    "name": "art-c5",
+    "caption": "地中海沿岸观测设施建设"
+  },
+  {
+    "key": "https://doi.org/10.1016/j.asr.2026.07.110",
+    "name": "art-c6",
+    "caption": "在轨火箭末级"
+  },
+  {
+    "key": "https://www.avaruustilanne.fi/index.php/2026/09/16/eu-sst-hakee-laseretaisyysmittauskyvykkyytta-avaruusromun-seurantaan/",
+    "name": "art-c7",
+    "caption": "测站跟踪轨道目标"
+  },
+  {
+    "key": "https://amostech.space/year/2026/characterizing-tumbling-space-debris-using-unresolved-light-curve-and-space-debris-laser-ranging-measurements/",
+    "name": "art-c8",
+    "caption": "旋转箭体"
+  },
+  {
+    "key": "https://ntsc.cas.cn/xwzx_/kyjz/202609/t20260911_8280718.html",
+    "name": "art-c9",
+    "caption": "光纤电光调制器"
+  },
+  {
+    "key": "https://shao.cas.cn/2020Ver/xwdt/kyjz/202609/t20260908_8279613.html",
+    "name": "art-c10",
+    "caption": "空间站实验舱"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2947/",
+    "name": "art-c11",
+    "caption": "新一代导航卫星"
+  },
+  {
+    "key": "https://doi.org/10.1016/j.asr.2026.06.038",
+    "name": "art-c12",
+    "caption": "失控卫星姿态变化"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2939/",
+    "name": "art-c13",
+    "caption": "立方星编队"
+  },
+  {
+    "key": "https://doi.org/10.1140/epjc/s10052-026-15885-9",
+    "name": "art-c14",
+    "caption": "空间站外部光钟"
+  },
+  {
+    "key": "https://www.nature.com/articles/s41586-026-10715-0",
+    "name": "art-c15",
+    "caption": "大地测量卫星与地球边缘"
+  },
+  {
+    "key": "https://ynao.cas.cn/xwzx/xshy/202612/t20261201_8318416.html",
+    "name": "art-d0",
+    "caption": "白天工作的激光测距站"
+  },
+  {
+    "key": "https://www.hf.cas.cn/xww/yxdt/202611/t20261127_8317244.html",
+    "name": "art-d1",
+    "caption": "地面站对月观测"
+  },
+  {
+    "key": "https://ntrs.nasa.gov/citations/20260010467",
+    "name": "art-d2",
+    "caption": "月面反射器和地球"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=63",
+    "name": "art-d3",
+    "caption": "月球地形与轨道观测"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=38",
+    "name": "art-d4",
+    "caption": "城市空域的卫星跟踪"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=40",
+    "name": "art-d5",
+    "caption": "野外标定靶"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=35",
+    "name": "art-d6",
+    "caption": "法国南部测站"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=95",
+    "name": "art-d7",
+    "caption": "德国测地观测设施"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=47",
+    "name": "art-d8",
+    "caption": "并置光学望远镜"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=57",
+    "name": "art-d9",
+    "caption": "光学时间基准"
+  },
+  {
+    "key": "https://doi.org/10.1093/gji/ggag314",
+    "name": "art-d10",
+    "caption": "地球内部与弹性形变"
+  },
+  {
+    "key": "https://www.nasa.gov/blogs/smallsatellites/2026/07/09/nasa-small-satellite-could-make-global-positioning-more-precise/",
+    "name": "art-d11",
+    "caption": "小型立方卫星"
+  },
+  {
+    "key": "https://doi.org/10.1007/s00190-026-02076-3",
+    "name": "art-d12",
+    "caption": "大气中的激光传播"
+  },
+  {
+    "key": "https://doi.org/10.1140/epjc/s10052-026-15897-5",
+    "name": "art-d13",
+    "caption": "海洋测高卫星"
+  },
+  {
+    "key": "https://www.sciengine.com/doi/10.3788/gzxb20265505.0555207",
+    "name": "art-d14",
+    "caption": "半导体光子探测器"
+  },
+  {
+    "key": "https://meetings-archive.aps.org/damop/2026/g07/7/",
+    "name": "art-d15",
+    "caption": "高山测站间的光链路"
+  },
+  {
+    "key": "https://www.imech.cas.cn/research/kyjz/202605/t20260515_8202644.html",
+    "name": "art-e0",
+    "caption": "精密光学平台"
+  },
+  {
+    "key": "https://doi.org/10.1007/1345_2026_330",
+    "name": "art-e1",
+    "caption": "国际空间站与地面站"
+  },
+  {
+    "key": "https://doi.org/10.1364/CLEO_AT.2026.JW1.178",
+    "name": "art-e2",
+    "caption": "光机稳像装置"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2926/",
+    "name": "art-e3",
+    "caption": "双星技术验证"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2925/",
+    "name": "art-e4",
+    "caption": "星载角反射器阵列"
+  },
+  {
+    "key": "https://kmb.cas.cn/yxdt/202604/t20260426_8191476.html",
+    "name": "art-e5",
+    "caption": "山地台站激光观测"
+  },
+  {
+    "key": "https://chxy.hpu.edu.cn/info/1055/7297.htm",
+    "name": "art-e6",
+    "caption": "可移动测距望远镜"
+  },
+  {
+    "key": "https://www.cho.cas.cn/dtxw/kydt_01/202603/t20260331_8179720.html",
+    "name": "art-e7",
+    "caption": "欧洲导航卫星与轨道"
+  },
+  {
+    "key": "https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2922/",
+    "name": "art-e8",
+    "caption": "日本货运飞船"
+  },
+  {
+    "key": "https://science.nasa.gov/centers-and-facilities/goddard/nasa-laser-reflecting-instrument-makes-gps-satellite-more-accurate/",
+    "name": "art-e9",
+    "caption": "GPS 卫星"
+  },
+  {
+    "key": "https://ngl.hust.edu.cn/info/1494/7157.htm",
+    "name": "art-e10",
+    "caption": "双星重力测量"
+  },
+  {
+    "key": "https://oeffentlichevergabe.de/api/notices/2d0d3070-2e53-4c15-908b-9c1852c4fc56?format=pdf#page=1",
+    "name": "art-e11",
+    "caption": "分布式测站"
+  },
+  {
+    "key": "https://www.dlr.de/de/gk/aktuelles/nachrichten/uhr-laser-iss-critical-design-review-im-projekt-compasso-erfolgreich-abgeschlossen",
+    "name": "art-e12",
+    "caption": "碘分子光学频率基准"
+  },
+  {
+    "key": "https://doi.org/10.3788/gzxb20265501.0106002",
+    "name": "art-e13",
+    "caption": "光纤束接收端面"
+  },
+  {
+    "key": "https://elib.dlr.de/223486/",
+    "name": "art-e14",
+    "caption": "空间激光终端"
+  },
+  {
+    "key": "https://doi.org/10.3724/ati2025084",
+    "name": "art-e15",
+    "caption": "多站联合对月观测"
+  },
+  {
+    "key": "https://digos.eu/izn-1-upgrade-successfully-completed/",
+    "name": "art-f0",
+    "caption": "云海上的测距站"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=72",
+    "name": "art-f1",
+    "caption": "阿根廷大地测量站"
+  },
+  {
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=76",
+    "name": "art-f2",
+    "caption": "两地望远镜联合观测箭体"
+  },
+  {
+    "key": "https://doi.org/10.1016/j.measurement.2026.122094",
+    "name": "art-f3",
+    "caption": "月面反射器与地球"
+  },
+  {
+    "key": "https://www.cas.cn/xzfc/202606/t20260630_5113993.shtml",
+    "name": "art-f4",
+    "caption": "杂散光背景下的目标观测"
+  },
+  {
+    "key": "https://cho.cas.cn/dtxw/kydt_01/202603/t20260320_8166965.html",
+    "name": "art-f5",
+    "caption": "冬季地面测站"
+  },
+  {
+    "key": "https://www.cho.cas.cn/dtxw/kydt_01/202603/t20260320_8166893.html",
+    "name": "art-f6",
+    "caption": "导航卫星的激光回波"
+  },
+  {
+    "key": "https://www.cho.cas.cn/dtxw/kydt_01/202603/t20260320_8166870.html",
+    "name": "art-f7",
+    "caption": "过境货运飞船"
+  },
+  {
+    "key": "https://doi.org/10.1088/2515-7647/ae2daa",
+    "name": "art-f8",
+    "caption": "实验室多普勒模拟装置"
+  }
+]

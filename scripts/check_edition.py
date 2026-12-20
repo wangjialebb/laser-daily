@@ -1,15 +1,27 @@
-"""Check the public, cookie-free mobile reader from outside the repository."""
-import os, subprocess, concurrent.futures
+"""Anonymous checks of the release and its rolling data feed."""
+import os, subprocess, concurrent.futures, json
+from pathlib import Path
 from urllib.request import urlopen, Request
 repo=os.environ['GITHUB_REPOSITORY']
 head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
-urls=[f'https://rawcdn.githack.com/{repo}/{head}/docs/index.html',f'https://raw.githack.com/{repo}/main/docs/index.html',f'https://cdn.jsdelivr.net/gh/{repo}@main/docs/index.html']
+app=Path("app.txt").read_text().strip()
+cdn=f'https://cdn.jsdelivr.net/gh/{repo}@main/docs/latest.json'
+urls=[app,app.replace('index.html','figures/cover.jpg'),app.replace('index.html','figures/art-f1.jpg'),f'https://rawcdn.githack.com/{repo}/{head}/docs/index.html',f'https://raw.githack.com/{repo}/main/docs/latest.json',cdn,f'https://raw.githubusercontent.com/{repo}/main/docs/latest.json']
 def check(url):
     try:
         with urlopen(Request(url,headers={'User-Agent':'LaserDaily/1.0 public edition verification','Origin':'https://rawcdn.githack.com'}),timeout=20) as r:
             data=r.read()
-            print("Public app",r.status,url,r.headers.get('Content-Type'),len(data),r.headers.get('Access-Control-Allow-Origin'),r.headers.get('Content-Security-Policy'),r.headers.get('Content-Disposition'),'空间激光'.encode() in data)
+            mime=r.headers.get_content_type()
+            status=''
+            if url.endswith('json'):
+                edition=json.loads(data)
+                status=f"{edition['day']} {edition['stamp']} {len(edition['items'])} articles"
+            if url.endswith('html'):
+                status=f"interactive={b'function mapPage' in data and b'function story' in data} CSP={r.headers.get('Content-Security-Policy')}"
+            print("Public app",r.status,url,mime,len(data),r.headers.get('Access-Control-Allow-Origin'),status)
     except Exception as e: print('Public app',url,str(e)[:160])
-with concurrent.futures.ThreadPoolExecutor(5) as p:
-    list(p.map(check,urls))
+try:
+    with urlopen(cdn.replace('cdn.jsdelivr.net','purge.jsdelivr.net'),timeout=10) as r: print("Refresh feed",r.status)
+except OSError: pass
+with concurrent.futures.ThreadPoolExecutor(5) as p: list(p.map(check,urls))
 

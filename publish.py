@@ -1,7 +1,8 @@
 """Generate an independent mobile edition and a GitHub-readable mirror."""
+import visuals
 import argparse
 import json
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 import re
 from html import escape
@@ -61,6 +62,7 @@ def brief(records,day,stamp,quality):
     lines=["![空间激光研究日报 · 激光测距站示意图（AI 生成）](docs/observatory.jpg)","",f"**{day}**　{stamp}　{quality}","",
            "[新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)",""]
     url="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/illustrated.ipynb"
+    if (ROOT/"app.txt").exists(): lines+=["[打开互动图册]("+(ROOT/"app.txt").read_text().strip()+")",""]
     if url: lines+=["[打开中文图文版]("+url+")",""]
     used=set()
     def section(label,subset,empty=""):
@@ -105,18 +107,15 @@ def build(data,dt,preview=False):
        ("部分来源待更新" if ok else "本次未能更新，保留已有资料"))
     if not preview:
         quality=f"今日已检查 {len(ok)}/{len(c.SOURCES)} 个来源" if ok else quality
-    figures=json.loads((ROOT/"figures.json").read_text(encoding="utf-8"))
-    for x in records:
-        for fig in figures:
-            if fig["key"].lower() in (x["doi"].lower(),x["url"].lower(),x["url"].lower().removeprefix("https://doi.org/")):
-                file="figures/"+fig["name"]+".jpg"
-                if (ROOT/"docs"/file).exists():
-                    x["picture"]=dict(fig,preview=file)
-                break
-    context=dict(items=records,day=day,stamp=stamp,preview=preview,quality=quality,sources=list(c.SOURCES),pending=pending,stats={k:data["state"].get(k,{}).get("last","") for k in c.SOURCES})
+    stations=visuals.decorate(records,data)
+    app=(ROOT/'app.txt').read_text('utf-8').strip() if (ROOT/'app.txt').exists() else ''
+    context=dict(stations=stations,app=app,items=records,day=day,stamp=stamp,preview=preview,quality=quality,sources=list(c.SOURCES),pending=pending,stats={k:data["state"].get(k,{}).get("last","") for k in c.SOURCES})
     safe=json.dumps(context,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c")
-    html=(ROOT/"template.html").read_text(encoding="utf-8").replace("@@SKY@@",(ROOT/"night.svg").read_text(encoding="utf-8")).replace("@@DATA@@",safe)
+    geo=ROOT/'docs'/'figures'/'land.txt'
+    land=geo.read_text("utf-8") if geo.exists() else ""
+    html=(ROOT/"template.html").read_text(encoding="utf-8").replace("@@LAND@@",land).replace("@@DATA@@",safe)
     (ROOT/"docs").mkdir(exist_ok=True)
+    (ROOT/"docs"/"latest.json").write_text(safe,encoding="utf-8")
     (ROOT/"docs"/"index.html").write_text(html,encoding="utf-8")
     (ROOT/"README.md").write_text(brief(records,day,stamp,quality),encoding="utf-8")
 
@@ -182,9 +181,11 @@ def reader_url():
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--preview",action="store_true")
+    parser.add_argument("--render", action="store_true", help="Reuse the latest checked edition for a layout update")
     args=parser.parse_args()
     dt=c.now()
     data=c.read(FEED)
+    if args.render and data.get("checks"): dt=datetime.fromisoformat(data["checks"][0]["updated"])
     known={k:r for r in data["items"] for k in c.identifiers(r)}
     for r in json.loads((ROOT/"initial.json").read_text("utf-8"))["items"]:
         ids=c.identifiers(r)
@@ -201,7 +202,7 @@ def main():
             r["added"]=""
             data["items"].append(r)
             known.update({key:r for key in ids})
-    if not args.preview:
+    if not args.preview and not args.render:
         first=not FEED.exists()
         record=c.harvest(data,c.SOURCES,dt=dt)
         print(record["note"])
@@ -209,8 +210,9 @@ def main():
             for r in data["items"]:
                 if r["date"]<dt.date().isoformat(): r["added"]=""
     review(data)
-    if not args.preview:
+    if not args.preview and not args.render:
         chinese.localize(data)
+        visuals.enrich_reports(data,c.get)
         record["new_count"]=sum(r.get("added")==record["day"] and c.identifiers(r).isdisjoint(known) for r in data["items"])
         c.atomic(FEED,data)
     build(data,dt,args.preview)

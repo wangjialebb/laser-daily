@@ -288,9 +288,9 @@
     "license": "CC BY 4.0"
   },
   {
-    "name": "other-nyalesund",
+    "name": "other-nyalesund-wide",
     "key": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbard_oli2_20260730_lrg.jpg?fit=clip&h=150&w=150",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbard_oli2_20260730_lrg.jpg?fit=clip&h=960&w=960",
     "caption": "新奥勒松大地测量站所在的斯瓦尔巴群岛。影像由 Landsat 9 于 2026 年 7 月 30 日获取。",
     "credit": "NASA Earth Observatory / Lauren Dauphin，Landsat 数据由美国地质调查局提供",
     "source": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
@@ -303,7 +303,8 @@
     "caption": "欧空局的 OpSTAR 光学授时与测距任务概念图。",
     "credit": "©ESA，2025",
     "source": "https://www.esa.int/ESA_Multimedia/Images/2025/11/OpSTAR",
-    "license": "ESA Standard Licence"
+    "license": "ESA Standard Licence",
+    "licenseUrl": "https://www.esa.int/pl/terms-and-conditions/terms-and-conditions-for-images-and-videos"
   },
   {
     "name": "other-genesis",
@@ -312,7 +313,8 @@
     "caption": "Genesis 的早期方案图，展示如何在一颗卫星上集成四种大地测量载荷。",
     "credit": "©ESA，2022",
     "source": "https://www.esa.int/ESA_Multimedia/Images/2022/10/Geodetic_payloads_on_GENESIS_satellite",
-    "license": "ESA Standard Licence"
+    "license": "ESA Standard Licence",
+    "licenseUrl": "https://www.esa.int/pl/terms-and-conditions/terms-and-conditions-for-images-and-videos"
   },
   {
     "name": "other-aces",
@@ -321,7 +323,8 @@
     "caption": "ACES 的主要组成，包括 PHARAO 铯原子钟与空间氢钟。",
     "credit": "©ESA – K. Lochtenberg，2024",
     "source": "https://www.esa.int/ESA_Multimedia/Images/2024/11/The_parts_of_ACES",
-    "license": "ESA Standard Licence"
+    "license": "ESA Standard Licence",
+    "licenseUrl": "https://www.esa.int/pl/terms-and-conditions/terms-and-conditions-for-images-and-videos"
   },
   {
     "name": "other-columbus",
@@ -330,7 +333,8 @@
     "caption": "ACES 在国际空间站哥伦布实验舱外部的安装位置示意图。",
     "credit": "©ESA – D. Ducros，2024",
     "source": "https://www.esa.int/ESA_Multimedia/Images/2024/11/ACES_on_Columbus",
-    "license": "ESA Standard Licence"
+    "license": "ESA Standard Licence",
+    "licenseUrl": "https://www.esa.int/pl/terms-and-conditions/terms-and-conditions-for-images-and-videos"
   },
   {
     "name": "other-izana",
@@ -339,6 +343,7 @@
     "caption": "西班牙特内里费岛的 IZN-1 激光测距站。照片摄于扩建前。",
     "credit": "©ESA，2022",
     "source": "https://www.esa.int/ESA_Multimedia/Images/2022/02/The_IZN-1_laser_ranging_station_in_Tenerife_is_the_first_of_its_kind",
-    "license": "ESA Standard Licence"
+    "license": "ESA Standard Licence",
+    "licenseUrl": "https://www.esa.int/pl/terms-and-conditions/terms-and-conditions-for-images-and-videos"
   }
 ]
