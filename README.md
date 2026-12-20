@@ -4,6 +4,8 @@
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
+[打开互动图册](https://rawcdn.githack.com/wangjialebb/laser-daily/atlas-1/docs/index.html)
+
 [打开中文图文版](https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/illustrated.ipynb)
 
 ## 当日发布
