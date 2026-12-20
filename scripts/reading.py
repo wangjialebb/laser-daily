@@ -81,7 +81,8 @@ def check_one(url):
             body=response.read().decode("utf-8","replace")
             print("Public reader",response.status,response.geturl(),response.headers.get_content_type())
             valid = all(t in body for t in ["空间激光研究日报","近期新闻","近期实验进展","近期项目进展","近一年索引"])
-            print("Read-only digest",valid, "source links",body.count("阅读原文"))
+            import re
+            print("Read-only digest",valid, "source links",body.count("阅读原文"),"date",re.findall(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}.{1,6}:[0-9]{2} 北京时间",body)[:1])
             return valid
     except HTTPError as e:
         import re
@@ -92,8 +93,9 @@ def check_one(url):
 
 def check():
     repo=os.environ["GITHUB_REPOSITORY"]
-    # Read the project's public notebook via the CDN's branch URL. It may cache an earlier issue.
-    check_one("https://nbviewer.org/urls/cdn.jsdelivr.net/gh/"+repo+"@main/daily.ipynb")
+    # The notebook viewer URL-encodes @ inside paths. This project uses its default branch.
+    url="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/"+repo+"/daily.ipynb"
+    check_one(url)
 
 if __name__=="__main__":
     check() if "--check" in sys.argv else build()
