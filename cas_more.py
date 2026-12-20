@@ -4,6 +4,7 @@ from functools import partial
 from html.parser import HTMLParser
 from io import StringIO
 import re
+import applications
 from urllib.parse import urljoin, urlsplit
 
 
@@ -29,7 +30,7 @@ _RANGE = re.compile(r"激光.{0,12}(?:测距|测轨|测月|精密定轨|跟踪|�
 _TIME = re.compile(r"时频|时间频率|时间传递|时间同步|时间比对|频率传递|频率比对|授时|钟差|"
                    r"(?:时钟|光钟|光频标|原子钟).{0,8}(?:同步|比对|传递)")
 _OPTICAL = re.compile(r"激光|光链路|光学|光频|光梳|飞秒光|光钟|光脉冲|光子|光通信")
-_HINT = re.compile(r"空间碎片|太空碎片|空间垃圾|非合作目标|激光链路|激光通信|光学测距|"
+_HINT = re.compile(applications.CN + r"|空间碎片|太空碎片|空间垃圾|非合作目标|激光链路|激光通信|光学测距|"
                    r"激光反射器|星间测距|精密定轨|地月测距|自由空间光|空间光钟|DRO[- ]?[AB]|T2L2|ILRS", re.I)
 
 
@@ -115,6 +116,7 @@ def _entries(page, index):
 
 
 def _relevant(text):
+    if re.search(applications.CN,text): return True
     if _RANGE.search(text) and (_SPACE.search(text) or re.search(r"\b(?:SLR|ILRS|SDLR)\b", text, re.I)):
         return True
     if re.search(r"T2L2|欧洲激光授时|激光(?:双向|单程|双程)?(?:时间|时频|频率)(?:传递|同步|比对)", text, re.I):

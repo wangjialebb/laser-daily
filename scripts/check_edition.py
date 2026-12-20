@@ -5,8 +5,8 @@ from urllib.request import urlopen, Request
 repo=os.environ['GITHUB_REPOSITORY']
 head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
 app=Path("app.txt").read_text().strip()
-cdn=f'https://cdn.jsdelivr.net/gh/{repo}@main/docs/latest.json'
-urls=[app,app.replace('index.html','figures/cover.jpg'),app.replace('index.html','figures/art-f1.jpg'),f'https://rawcdn.githack.com/{repo}/{head}/docs/index.html',f'https://raw.githack.com/{repo}/main/docs/latest.json',cdn,f'https://raw.githubusercontent.com/{repo}/main/docs/latest.json']
+cdn=f'https://cdn.jsdelivr.net/gh/{repo}@main/docs/applications.json'
+urls=[app,app.replace('index.html','figures/cover.jpg'),app.replace('index.html','figures/art-g2.jpg'),f'https://rawcdn.githack.com/{repo}/{head}/docs/index.html',f'https://raw.githack.com/{repo}/main/docs/applications.json',cdn,f'https://raw.githubusercontent.com/{repo}/main/docs/applications.json']
 def check(url):
     try:
         with urlopen(Request(url,headers={'User-Agent':'LaserDaily/1.0 public edition verification','Origin':'https://rawcdn.githack.com'}),timeout=20) as r:
@@ -22,6 +22,9 @@ def check(url):
     except Exception as e: print('Public app',url,str(e)[:160])
 try:
     with urlopen(cdn.replace('cdn.jsdelivr.net','purge.jsdelivr.net'),timeout=10) as r: print("Refresh feed",r.status)
+except OSError: pass
+try:
+    with urlopen(cdn.replace("applications.json","latest.json").replace("cdn.jsdelivr.net","purge.jsdelivr.net"),timeout=8) as r: pass
 except OSError: pass
 with concurrent.futures.ThreadPoolExecutor(5) as p: list(p.map(check,urls))
 

@@ -10,7 +10,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from urllib.request import Request, urlopen
 
-import academic
+import academic, applications
 import observatories
 import sources_extra
 import cas_more, international, discovery
@@ -22,7 +22,7 @@ BEIJING = timezone(timedelta(hours=8))
 SOURCES = {"Crossref": academic.crossref, "arXiv": academic.arxiv,
            "NASA ILRS": observatories.ilrs, "上海天文台": observatories.shao,
            "云南天文台": observatories.ynao, **sources_extra.SOURCES, **cas_more.SOURCES,
-           **international.SOURCES, **discovery.SOURCES}
+           **international.SOURCES, **discovery.SOURCES, **applications.SOURCES}
 ROOT = Path(__file__).resolve().parent
 _last = {}
 
@@ -67,6 +67,8 @@ def topic(item):
     def norm(s):
         return re.sub(r"[-‐‑−–—_/]", " ", unicodedata.normalize("NFKC", s).lower())
     head, content = norm(title), norm(title+" "+body)
+    app=applications.classify(item,head,content)
+    if app: return app
     def has(pattern, doc=content):
         return bool(re.search(pattern, doc))
     if has(r"sea level rise|systematic literature review|slr camera|lidar odometry|lunar landing|laser induced plasma|lunar terrain navigation|laser altimetry|laser ablation|terrestrial laser scann|光纤传感",head) and not has(r"satellite laser ranging|lunar laser ranging|laser time transfer|卫星激光测距",head):
@@ -132,6 +134,9 @@ def prepare(item, day):
     item = dict(item, title=item.get("title") or item["original"], added=day, topic=category)
     corpus = item["original"]+" "+item.get("summary","")
     tags = [tag for pat,tag in TAG_MAP if re.search(pat,corpus,re.I)]
+    if category in applications.LABELS:
+        more,item["connection"]=applications.explain(category,corpus)
+        tags=list(dict.fromkeys(more+tags))
     if not tags:
         tags=[category]
     item["tags"] = tags[:5]

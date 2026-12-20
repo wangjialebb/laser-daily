@@ -8,8 +8,8 @@ from urllib.error import HTTPError
 import json, os, re, sys, time, base64
 
 ROOT=Path(__file__).resolve().parents[1]
-TOPICS={"SLR":"卫星激光测距","SDLR":"碎片激光测距","LTT":"激光时频传递"}
-COLORS={"SLR":"#195d9e","SDLR":"#99501d","LTT":"#00766c"}
+TOPICS={"SLR":"卫星激光测距","SDLR":"碎片激光测距","LTT":"激光时频传递","LIDAR":"激光雷达与测高","OPTICAL":"空间光通信与跟踪","HEL":"高能激光与激光武器"}
+COLORS={"SLR":"#195d9e","SDLR":"#99501d","LTT":"#00766c","LIDAR":"#095f6a","OPTICAL":"#3c539c","HEL":"#96511c"}
 KEYWORDS={
     "地月与深空":r"地月|月球|测月|深空|LRO\b|DRO[- ]?A|cislunar|lunar",
     "单程激光与星地钟差":r"单程|one.way|星地钟差|星地时间|星地激光时频|clock offset",
@@ -26,7 +26,7 @@ KEYWORDS={
 }
 NAMES={"NASA 新闻":"美国航天局新闻","ESA":"欧洲空间局","ESA Earth Observation":"欧空局地球观测","ESA Human Spaceflight":"欧空局载人航天","ESA NAVISP":"欧空局导航创新计划","NASA Science":"美国航天局科学任务部","NASA JPL":"美国喷气推进实验室","NASA NTRS":"美国航天局技术报告库","NASA ILRS":"国际激光测距服务组织","EUSPA":"欧盟空间计划署","NIST":"美国国家标准与技术研究院","JAXA":"日本宇宙航空研究开发机构","CSA":"加拿大航天局","EUROLAS SLR-Mail":"欧洲激光测距数据中心 · 通报","EUROLAS SLR-Report":"欧洲激光测距数据中心 · 报告"}
 DOCS=ROOT/"docs"
-EDITIONS=("atlas.ipynb","illustrated.ipynb","zh.ipynb","daily.ipynb")
+EDITIONS=("applications.ipynb","atlas.ipynb","illustrated.ipynb","zh.ipynb","daily.ipynb")
 CC="https://creativecommons.org/licenses/by/4.0/"
 
 def note(s):
@@ -94,6 +94,7 @@ def card(r,stations,opened):
     if evidence=="自动收录":evidence=r.get("status_zh")
     if evidence:labels.append(evidence)
     summary=esc(r.get("summary") or "")
+    connection=note("与 SLR 的关系　"+r["connection"]) if r.get("connection") else ""
     orig=r.get("original","")
     more=[orig if orig!=r["title"] else "",r.get("authors"),"、".join(r.get("institutions",[]))]
     if r.get("doi"):more.append("DOI "+r["doi"])
@@ -104,10 +105,10 @@ def card(r,stations,opened):
             f'<summary style="cursor:pointer;color:{color};font-size:14px">{esc(meta)}<br>'
             f'<strong style="font-size:18px;line-height:1.55;color:#143650">{title}</strong></summary>'
             f'{graphic}<div style="font-size:16px;line-height:1.85;margin:10px 0;color:#213e52">{summary}</div>'
-            f'{note(" · ".join(labels))}{notes}<p style="margin:12px 0 4px">{reference(r["url"],"阅读原文")}　{jump("timeline","时间线")}　{jump("issue","返回目录")}</p></details>')
+            f'{connection}{note(" · ".join(labels))}{notes}<p style="margin:12px 0 4px">{reference(r["url"],"阅读原文")}　{jump("timeline","时间线")}　{jump("issue","返回目录")}</p></details>')
 
 def build():
-    data=json.loads((DOCS/"latest.json").read_text(encoding="utf-8"))
+    data=json.loads((DOCS/"applications.json").read_text(encoding="utf-8"))
     rows=sorted(data["items"],key=lambda r:r["date"],reverse=True)
     for n,r in enumerate(rows):
         r["_anchor"]="r"+str(n)
@@ -131,7 +132,7 @@ def build():
     photo=f'<img alt="封面为 AI 生成的测距站示意图" src="{cover}" style="display:block;width:100%;height:auto;margin:0">' if cover else ""
     app=data.get("app") or ""
     launch=f'<div style="margin:13px 0;font-size:17px">{reference(app,"打开交互版 ↗")}</div>' if web(app) else ""
-    navs=nav([("today","速览"),("timeline","时间线"),("topics","研究方向"),("classes","分类"),("stations","测站"),("keywords","专题"),("orgs","机构"),("reports","观测报告")])
+    navs=nav([("today","速览"),("timeline","时间线"),("applications","激光应用"),("topics","研究方向"),("classes","分类"),("stations","测站"),("keywords","专题"),("orgs","机构"),("reports","观测报告")])
     cell("issue",f'<div id="issue" style="max-width:780px;margin:auto"><div style="background:#0d2841;color:#fff;border-radius:12px;overflow:hidden">'
          f'<div style="padding:17px"><div style="color:#a4d8d4;font-size:14px">{day}　{stamp}</div>'
          f'<div style="font-size:26px;font-weight:bold;letter-spacing:1px">空间激光研究日报</div></div>{photo}</div>'
@@ -142,7 +143,8 @@ def build():
     status+=compact(today or research[:3])+index("今日补录",added)+index("近 7 日",week)
     status+=note("点击标题跳转到对应条目，展开即可阅读配图、摘要和出处。")
     section("today","今日速览",status)
-    section("topics","研究方向","".join(index(name,[x for x in research if x["topic"]==key]) for key,name in TOPICS.items()))
+    section("applications","激光应用","".join(index(TOPICS[t],[x for x in research if x["topic"]==t]) for t in ("LIDAR","OPTICAL","HEL")))
+    section("topics","研究方向","".join(index(name,[x for x in research if x["topic"]==key]) for key,name in TOPICS.items() if key in ("SLR","LTT","SDLR")))
     section("classes","分类索引","".join(index(label,[x for x in research if label in x.get("cats",[])]) for label in ("新闻","论文","实验","项目")))
     stations=defaultdict(list)
     station_body=""
@@ -180,7 +182,17 @@ def build():
     section("about","来源与更新",status)
     notebook={"cells":cells,"metadata":{"title":"空间激光研究日报"},"nbformat":4,"nbformat_minor":5}
     out=json.dumps(notebook,ensure_ascii=False,separators=(",",":")).encode("utf-8")
-    for output in EDITIONS:(ROOT/output).write_bytes(out)
+    for output in EDITIONS[:2]:(ROOT/output).write_bytes(out)
+    # Keep historic links useful without storing another three photo albums.
+    slim=out
+    if app.startswith("https://"):
+        slim=out.decode("utf-8")
+        for image in DOCS.glob("figures/*.jpg"):
+            src=encoded("figures/"+image.name)
+            if src in slim:
+                slim=slim.replace(src,app.rsplit("/",1)[0]+"/figures/"+image.name)
+        slim=slim.encode("utf-8")
+    for output in EDITIONS[2:]:(ROOT/output).write_bytes(slim)
     print(day,len(rows),"records",len(orgs),"institutions",out.count(b"data:image/"),"images",len(out),"bytes")
 
 def check_one(url,expected,expected_images=None):
@@ -190,7 +202,7 @@ def check_one(url,expected,expected_images=None):
         with urlopen(req,timeout=30) as response:
             body=response.read().decode("utf-8","replace")
             print("Public reader",response.status,response.geturl(),response.headers.get_content_type())
-            if expected_images is None:expected_images=(ROOT/"atlas.ipynb").read_bytes().count(b"data:image/")
+            if expected_images is None:expected_images=(ROOT/"applications.ipynb").read_bytes().count(b"data:image/")
             images=body.count("data:image/")
             valid=images>=expected_images and all(t in body for t in ["空间激光研究日报","研究时间线","分类索引","测站档案","研究专题","按机构浏览","例行观测报告",expected])
             print("Read-only digest",valid,"images",images,"expected",expected_images,"source links",body.count("阅读原文"),"date",re.findall(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}.{1,6}:[0-9]{2} 北京时间",body)[:1])
@@ -203,8 +215,8 @@ def check_one(url,expected,expected_images=None):
 
 def check():
     repo=os.environ["GITHUB_REPOSITORY"]
-    expected_images=(ROOT/"atlas.ipynb").read_bytes().count(b"data:image/")
-    expected=re.search(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}　[0-9]{2}:[0-9]{2} 北京时间",(ROOT/"atlas.ipynb").read_text("utf-8"))[0]
+    expected_images=(ROOT/"applications.ipynb").read_bytes().count(b"data:image/")
+    expected=re.search(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}　[0-9]{2}:[0-9]{2} 北京时间",(ROOT/"applications.ipynb").read_text("utf-8"))[0]
     # Wait for the new revision to be visible before asking the public viewer to cache it.
     def fetch_stamp(path):
         try:

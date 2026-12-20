@@ -11,6 +11,7 @@ _TERMS = (
     "laser timing", "optical time transfer", "optical two-way time",
     "optical time-frequency transfer", "free-space time-frequency transfer",
     "laser time-frequency transfer", "debris laser tracking",
+    "single-photon lidar","laser altimeter","laser altimetry","spaceborne lidar","satellite laser communication",
 )
 
 

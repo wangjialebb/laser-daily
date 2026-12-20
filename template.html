@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>空间激光研究日报</title>
-<meta name="description" content="按日期、任务和全球测站查阅卫星激光测距、空间碎片激光测距和激光时频传递研究。">
+<meta name="description" content="按日期、任务和全球测站查阅卫星激光测距、空间碎片激光测距、激光时频传递、激光雷达、光通信和高能激光研究。">
 <meta name="theme-color" content="#f9f8f3"><link rel="icon" href="data:,">
 <style>
 :root{--bg:#f9f8f3;--ink:#102c41;--sub:#566972;--teal:#006961;--line:#d9dfdb;--warm:#97602a;--serif:"Songti SC","Noto Serif SC","Source Han Serif SC",STSong,SimSun,serif;--edge:clamp(16px,4vw,56px)}
@@ -15,6 +15,10 @@
 @media(max-width:950px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.brand small{display:none}header{gap:13px}nav{gap:16px}.brand svg{width:35px}a.brand{font-size:17px}.digest button{gap:10px;padding:16px 6%}.group{gap:0 17px}.tools .search{flex-basis:100%}.tools select{flex:1}}
 @media(max-width:760px){body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}header{height:65px}nav{position:fixed;bottom:0;left:0;right:0;z-index:10;display:flex;gap:0;padding:9px 0 calc(7px + env(safe-area-inset-bottom));background:#faf9f5fc;box-shadow:0 -1px 8px #112c410a;border-top:1px solid var(--line)}nav a{width:20%;font-size:12px;gap:3px;flex-direction:column}nav a[aria-current]{text-decoration:none}nav svg{display:block}.brand small{display:block;font-size:9px}.brand svg{width:36px}.round{width:38px;height:38px}.hero{min-height:300px;padding:25px 18px;margin:0 calc(-1 * var(--edge));border-radius:0}.hero:after{background:linear-gradient(0deg,#081b32f5,#09192b7a 56%,transparent)}.hero:before{background-position:66% center}.hero h1{font-size:clamp(28px,8vw,42px);margin:6px 0}.hero p{font-size:13px;line-height:1.8;max-width:90%}.hero .over{font-size:10px}.hero .actions{margin-top:15px}.hero button{padding:7px 13px}.hero small{font-size:10px;right:9px;bottom:7px}.digest{margin:0 0 22px}.digest button{padding:14px 0;display:block;text-align:center}.digest b{font-size:28px;display:block}.digest span{font-size:12px}.digest small{display:none}.digest button+button:before{height:32%;top:34%}.top{margin:22px 0 14px}.top .over{margin-bottom:2px}.top .small{font-size:12px}.tools{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:7px;padding:12px 0}.search{grid-column:1/-1;min-width:0}.tools select{padding:7px 4px;font-size:13px;min-height:41px}.chips{gap:6px;padding:12px 0 5px}.chips button,.pill{font-size:13px;padding:7px 13px}.by{font-size:13px;margin:11px 0}.group{display:block}.entry{width:100%;gap:12px}.entry h3{font-size:18px}.entry .thumb{width:26%}.sheet{padding-top:0}.sheet figure{margin:18px 0}.sheet .body{font-size:17px}.sheet figcaption{font-size:13px}.sheet .meta{font-size:13px}.list{gap:10px}.list a{font-size:16px}.list time{font-size:15px}.stationMap{margin:0 calc(-1 * var(--edge));border-radius:0}.mapmenu{padding:11px}.mapmenu button{padding:6px 12px}footer{margin-top:28px}.card h3{font-size:19px}}
 @media(max-width:580px){.cards{display:block}.card{padding:16px 0 10px}.card a{display:grid;grid-template-columns:minmax(0,1fr) 32%;gap:6px 13px;align-items:start}.thumb{grid-column:2;grid-row:1/3;aspect-ratio:1.12}.thumb span{font-size:10px}.card .meta{grid-column:1;margin:0;font-size:12px;gap:6px}.card h3{grid-column:1;font-size:17px}.card .snippet{grid-column:1/-1;-webkit-line-clamp:2;margin:2px 0;line-height:1.7;font-size:14px}.card .sourceRow{padding:0;font-size:12px}.card:first-child a{display:block}.card:first-child .thumb{aspect-ratio:1.95;margin-bottom:12px}.card:first-child h3{font-size:21px;margin:7px 0}.card:first-child .snippet{-webkit-line-clamp:3}.card:first-child{padding-top:5px;border-top:none}.entry .thumb{aspect-ratio:1.35}.entry small{font-size:12px}}
+.appBanners{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0 0}.appBanners a{min-height:185px;position:relative;display:flex;align-items:flex-end;overflow:hidden;text-decoration:none;color:white;background:#102e46;border-radius:6px}.appBanners img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.86}.appBanners a div{width:100%;position:relative;padding:40px 17px 15px;background:linear-gradient(transparent,#061e32eb 65%)}.appBanners small{color:#f8d398;font-weight:bold}.appBanners h3{font-size:21px;margin:3px 0}.appBanners span{font-size:13px;color:#e1f0ed}.appBanners .picked,.appBanners a:hover{outline:3px solid #b47d39;outline-offset:2px}.appBar{margin-top:24px;gap:10px}.appBar a{white-space:nowrap;text-decoration:none}.appBar .search{min-width:0}.meta b.amber{color:#92531f}.bridge{border-left:3px solid #08756d;padding:15px 20px;background:#e7eee9;line-height:1.8;margin:20px 0}.bridge a{display:block;color:var(--teal);font-size:15px;margin-top:8px}.bridge p{margin-top:5px}.sheet .row.line{margin-bottom:15px}
+@media(max-width:1024px){nav{gap:15px}nav a{font-size:14px}}
+@media(max-width:850px) and (min-width:761px){nav{gap:10px}header{gap:10px}.util{gap:3px}.round{width:34px;height:34px}}
+@media(max-width:760px){nav a{width:16.66%;font-size:12px}.appBanners{grid-template-columns:1fr;gap:10px;margin-top:16px}.appBanners a{min-height:90px}.appBanners img{width:38%;left:auto;opacity:1}.appBanners a div{padding:12px 14px;background:linear-gradient(90deg,#102e46 61%,transparent 82%)}.appBanners h3{font-size:18px;display:inline}.appBanners small{display:block;font-size:12px}.appBanners span{display:block;font-size:11px;max-width:69%}.bridge{padding:14px}.appBar{margin-top:15px}.appBar .search input{font-size:15px}}
 </style></head><body>
 <div class="wrap"><header>
 <a class="brand" href="#home"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="24" cy="24" r="15"/><ellipse cx="24" cy="24" rx="25" ry="8" transform="rotate(-38 24 24)" stroke="#006961"/><circle cx="39" cy="8" r="3.2" fill="#b57531" stroke="none"/><path d="M17 33 30 15M14 33h6"/></svg><span>空间激光研究日报<small>SPACE LASER DAILY</small></span></a>
@@ -22,24 +26,30 @@
 </header><main id="main"></main><footer id="foot"></footer></div>
 <dialog class="dialog" id="zoom"><div class="row"><button id="magnify" class="pill">放大两倍</button><button class="round" id="close" aria-label="关闭大图">✕</button></div><div class="zoompane"></div></dialog>
 <div class="toast" hidden role="status"></div>
-<noscript>请打开 <a href="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/atlas.ipynb">图文阅读版</a>。</noscript>
+<noscript>请打开 <a href="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/applications.ipynb">图文阅读版</a>。</noscript>
 <script type="application/json" id="edition">@@DATA@@</script>
 <script>
 'use strict';
 const $=s=>document.querySelector(s), m=$('#main'),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),url=v=>/^https?:\/\//i.test(v)?esc(v):'#';
-const paths={home:'M3 5h8v15H3z M14 5h7v6h-7z M14 15h7 M14 19h7',clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 6v6l4 2',files:'M3 6h7l2 2h9v12H3z M3 6V4h8l2 2h7',map:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15',save:'M5 3h14v18l-7-5-7 5z',find:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6',refresh:'M20 10a8 8 0 1 0-1 7 M20 4v6h-6',back:'M4 12h16 M10 6l-6 6 6 6',share:'M12 15V3 M7 8l5-5 5 5 M5 11H3v10h18V11h-2',arrow:'M4 12h16 M14 6l6 6-6 6'};
+const paths={apps:'M12 2v6 M12 16v6 M2 12h6 M16 12h6 M5 5l4 4 M15 15l4 4 M5 19l4-4 M15 9l4-4 M14 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0',home:'M3 5h8v15H3z M14 5h7v6h-7z M14 15h7 M14 19h7',clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0 M12 6v6l4 2',files:'M3 6h7l2 2h9v12H3z M3 6V4h8l2 2h7',map:'M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15',save:'M5 3h14v18l-7-5-7 5z',find:'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0 M15 15l6 6',refresh:'M20 10a8 8 0 1 0-1 7 M20 4v6h-6',back:'M4 12h16 M10 6l-6 6 6 6',share:'M12 15V3 M7 8l5-5 5 5 M5 11H3v10h18V11h-2',arrow:'M4 12h16 M14 6l6 6-6 6'};
 const icon=(k,fill=false)=>`<svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" fill="${fill?'currentColor':'none'}" aria-hidden="true"><path d="${paths[k]}"/></svg>`;
-const topics={SLR:'卫星激光测距',SDLR:'碎片激光测距',LTT:'激光时频传递'},labels={source:'来源配图',chart:'数据图',art:'AI 插画',timeline:'时间线'},navs={home:'日报',clock:'时间线',files:'专题档案',map:'测站地图',save:'收藏'},kinds=['新闻','论文','实验','项目','观测报告'],mirror='https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/atlas.ipynb';
+const topics={SLR:'卫星激光测距',SDLR:'碎片激光测距',LTT:'激光时频传递',LIDAR:'激光雷达与测高',OPTICAL:'空间光通信与跟踪',HEL:'高能激光与激光武器'},labels={source:'来源配图',chart:'数据图',art:'AI 插画',timeline:'时间线'},navs={home:'日报',apps:'激光应用',clock:'时间线',files:'专题',map:'测站地图',save:'收藏'},kinds=['新闻','论文','实验','项目','观测报告'],mirror='https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/applications.ipynb';
 const external=(u,title)=>`<a href="${url(u)}" target="_blank" rel="noopener noreferrer">${esc(title)} ↗</a>`;
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem('laser-atlas.v1.'+k))??f}catch{return f}},write=(k,v)=>{try{localStorage.setItem('laser-atlas.v1.'+k,JSON.stringify(v));return true}catch{return false}};
-const code=x=>x.day+' '+x.stamp.slice(0,5), valid=x=>x&&Array.isArray(x.items)&&x.items.length&&x.items.every(r=>r.id&&r.picture&&r.cats&&r.institutions)&&Array.isArray(x.stations);
-let D=JSON.parse($('#edition').textContent),cached=read('cache',null);
+const code=x=>x.day+' '+x.stamp.slice(0,5), valid=x=>x&&Array.isArray(x.items)&&x.items.length&&x.items.every(r=>r.id&&r.picture&&r.cats&&r.institutions&&Array.isArray(r.tags)&&Object.hasOwn(topics,r.topic))&&Array.isArray(x.stations);
+let D=JSON.parse($('#edition').textContent),cached=read('cache-v2',null);
 if(valid(cached)&&code(cached)>code(D))D=cached;
 let saved=read('bookmarks',{}),mode='home',all=[],news=[],reports=[],groups=[],orgs=[],stations=[],view=[],expand=12,pageBefore='',previousY=0,prior='',clockMonth='',zoomZone='世界',stationId='',filesTab='专题',filter,notifyTimer;
 const reset=()=>{filter={q:'',topic:'',kind:'',period:'',image:'',org:'',group:''};expand=12};
 reset();
 const isReport=x=>x.kind==='观测报告',km=x=>x.original+' '+x.title+' '+x.summary+' '+(x.tags||[]).join(' '),week=x=>(Date.parse(D.day)-Date.parse(x.date))<604800000;
+const applicationKeys=['LIDAR','OPTICAL','HEL'];
+const isApp=x=>applicationKeys.includes(x.topic);
 const scopes=[
+ ['光子计数与激光雷达','PHOTON COUNTING · LIDAR',/激光雷达|单光子|光子计数|photon counting|lidar/i],
+ ['星载测高与地形基准','ICESat-2 · GEDI',/ICESat|GEDI|激光测高|激光高度计|laser altimet/i],
+ ['星地光通信与捕获跟踪','OPTICAL LINKS',/光通信|激光通信|光学地面站|laser communication|optical communication/i],
+ ['高能激光与激光武器','HIGH-ENERGY LASERS',/激光武器|高能激光|高功率激光系统|DragonFire|Iron Beam|OMLET/i],
  ['地月测距与深空定轨','DRO · LRO · NGLR',/月球|地月|测月|月面|月轨|绕月|深空|cislunar|lunar|\bDRO[- ]?A\b|\bLRO\b/i],
  ['单程激光与星地钟差','ONE-WAY · CLOCK OFFSET',/单程|one.way|星地钟差|星地时间|clock offset/i],
  ['空间站激光时频比对','ACES · ELT · CSS',/\bACES\b|\bELT\b|空间站|天宫|引力红移|T2L2|redshift|OpSTAR/i],
@@ -57,13 +67,13 @@ function prepare(){
  orgs=[...new Set(all.flatMap(x=>x.institutions))].map(name=>({name,items:all.filter(x=>x.institutions.includes(name))})).sort((a,b)=>b.items.length-a.items.length||a.name.localeCompare(b.name,'zh'));
  stations=D.stations.map(s=>({...s,items:all.filter(x=>s.ids.includes(x.id)||s.keys.includes(x.url))}));
  
- for(const x of all){x._search=[km(x),x.source,x.authors,x.doi,x.topic,topics[x.topic],x.institutions.join(' '),x.date,x.metrics?.label].join(' ').toLowerCase()}
- $('#foot').innerHTML=`<div class="row"><b>空间激光研究日报</b><span>${esc(D.day)}　${esc(D.stamp)}</span></div><p>${esc(D.quality)} · 约在北京时间 07:17 和 22:37 自动检索。收录时间可能晚于原文发表时间。</p><details><summary>数据来源与配图说明</summary><p>收录近一年公开资料，新闻、论文、实验和项目可以交叉归类。自动收录的中文译文和摘要供检索，请以原文为准。例行观测报告单独列出。</p><p>来源配图保留署名与链接。数据图依据文献或报告绘制。AI 主题插画仅作示意。缺少配图时，展示同方向资料的发布时间线。</p><p>${D.sources.map(s=>esc(s)).join(' · ')}</p>${D.pending.length?'<p>本日尚未成功更新的来源　'+esc(D.pending.join('、'))+'</p>':''}</details><p>${external(mirror,'图文阅读版')}　 <button data-action="top" class="link">回到页首 ↑</button></p>`;
+ for(const x of all){x._search=[km(x),x.connection,x.source,x.authors,x.doi,x.topic,topics[x.topic],x.institutions.join(' '),x.date,x.metrics?.label].join(' ').toLowerCase()}
+ $('#foot').innerHTML=`<div class="row"><b>空间激光研究日报</b><span>${esc(D.day)}　${esc(D.stamp)}</span></div><p>${esc(D.quality)} · 约在北京时间 07:17 和 22:37 自动检索。收录时间可能晚于原文发表时间。</p><details><summary>数据来源与配图说明</summary><p>收录近一年公开资料。高能激光与激光武器栏目跟踪公开项目、机构报告和试验动态。文中“与 SLR 的关系”为本站归纳。新闻、论文、实验和项目可以交叉归类。自动收录的中文译文和摘要供检索，请以原文为准。例行观测报告单独列出。</p><p>来源配图保留署名与链接。数据图依据文献或报告绘制。AI 主题插画仅作示意。缺少配图时，展示同方向资料的发布时间线。</p><p>${D.sources.map(s=>esc(s)).join(' · ')}</p>${D.pending.length?'<p>本日尚未成功更新的来源　'+esc(D.pending.join('、'))+'</p>':''}</details><p>${external(mirror,'图文阅读版')}　 <button data-action="top" class="link">回到页首 ↑</button></p>`;
 }
 function tip(str){const el=$('.toast');el.textContent=str;el.hidden=false;clearTimeout(notifyTimer);notifyTimer=setTimeout(()=>el.hidden=true,3000)}
 function imgSrc(p){let v=p.preview;return /^(?:figures\/[a-z0-9-]+\.jpg$|data:image\/svg\+xml;base64,[a-zA-Z0-9+/=]+$)/.test(v)?v:''}
 function thumb(p,tag=true){return `<div class="thumb ${esc(p.kind)}"><img loading="lazy" decoding="async" src="${imgSrc(p)}" alt="${esc(p.caption)}">${tag?'<span>'+labels[p.kind]+'</span>':''}</div>`}
-function meta(x){return `<div class="meta"><b>${topics[x.topic]}</b><time>${esc(x.date)}</time>${x.date===D.day?'<i>今日发布</i>':x.added===D.day?'<i>今日补录</i>':''}</div>`}
+function meta(x){return `<div class="meta"><b class="${isApp(x)?'amber':''}">${topics[x.topic]}</b><time>${esc(x.date)}</time>${x.date===D.day?'<i>今日发布</i>':x.added===D.day?'<i>今日补录</i>':''}</div>`}
 function bookmark(x,full=false){let ok=!!saved[x.id];return `<button data-save="${x.id}" class="${full?'ico pill':'save'} ${ok?'selected':''}" aria-label="${ok?'取消收藏':'收藏'}" aria-pressed="${ok}">${icon('save',ok)}${full?(ok?'已收藏':'收藏'):''}</button>`}
 const title=x=>isReport(x)&&x.metrics?x.metrics.label:x.title;
 function card(x){return `<article class="card"><a href="#read/${x.id}">${thumb(x.picture)}${meta(x)}<h3>${esc(title(x))}</h3><p class="snippet">${esc(isReport(x)?x.picture.caption:x.summary)}</p></a><div class="sourceRow"><span>${esc(x.kind)}　·　${esc(x.source)}</span>${bookmark(x)}</div></article>`}
@@ -74,17 +84,17 @@ function select(key,label,opt){return `<select data-select="${key}" aria-label="
 function search(hint){return `<label class="search">${icon('find')}<input id="query" type="search" value="${esc(filter.q)}" placeholder="${hint}" aria-label="${hint}"></label>`}
 function home(){
  const stats=[['today','当日发布','PUBLISHED',news.filter(x=>x.date===D.day).length],['added','当日补录','DISCOVERED',news.filter(x=>x.added===D.day&&x.date!==D.day).length],['week','近七天','THIS WEEK',news.filter(week).length],['report','观测报告','REPORTS',reports.length]];
- m.innerHTML=`<section class="hero"><div class="over">${esc(D.day.replaceAll('-',' / '))} &nbsp; · &nbsp; ${esc(D.stamp)}</div><h1>空间激光研究日报</h1><p>卫星激光测距　·　碎片激光测距　·　激光时频传递</p><div class="actions"><button data-action="jump">阅读本期 ↓</button><button data-go="files">浏览专题 ↗</button></div><small>测距站 · AI 示意</small></section>
- <div class="digest">${stats.map(([id,n,en,v])=>`<button data-range="${id}"><b>v1.</b><span>${n}<small>${en}</small></span></button>`).join('')}</div>
+ m.innerHTML=`<section class="hero"><div class="over">${esc(D.day.replaceAll('-',' / '))} &nbsp; · &nbsp; ${esc(D.stamp)}</div><h1>空间激光研究日报</h1><p>卫星激光测距　·　碎片激光测距　·　激光时频传递</p><div class="actions"><button data-action="jump">阅读本期 ↓</button><button data-go="apps">激光应用 · ${news.filter(isApp).length} 篇 ↗</button></div><small>测距站 · AI 示意</small></section>
+ <div class="digest">${stats.map(([id,n,en,v])=>`<button data-range="${id}"><b>${v}</b><span>${n}<small>${en}</small></span></button>`).join('')}</div>
  <section id="feed">${heading('01　/　Research feed','研究动态','近一年 · '+news.length+' 条')}
- <div class="tools">${search('搜索题名、机构、作者或 DOI')}${select('topic','全部方向',Object.entries(topics))}${select('period','近一年',[['today','当日发布'],['added','当日补录'],['week','近七天'],['30','近 30 天'],['90','近 90 天']])}${select('image','全部图类',[['source','来源配图'],['chart','有数据图'],['art','AI 插画'],['timeline','时间线图']])}</div>
+ <div class="tools">${search('搜索题名、机构、作者或 DOI')}${select('topic','全部方向',[['CORE','仅原三方向'],['EXT','仅激光应用'],...Object.entries(topics)])}${select('period','近一年',[['today','当日发布'],['added','当日补录'],['week','近七天'],['30','近 30 天'],['90','近 90 天']])}${select('image','全部图类',[['source','来源配图'],['chart','有数据图'],['art','AI 插画'],['timeline','时间线图']])}</div>
  ${chips([['','全部研究'],...kinds.map(k=>[k,k])],filter.kind,'kind')}<div id="results"></div></section>`;
  results()
 }
 function results(){
  let f=filter,tokens=f.q.trim().toLowerCase().split(/\s+/).filter(Boolean),g=groups.find(v=>v.name===f.group);
  let base=f.kind==='观测报告'?reports:f.org||tokens.length?all:news;
- view=base.filter(x=>(!f.topic||x.topic===f.topic)&&(!f.kind||x.cats.includes(f.kind))&&(!f.org||x.institutions.includes(f.org))&&(!g||g.items.includes(x))&&(!f.image||x.picture.kind===f.image||x.extraPicture?.kind===f.image)&&tokens.every(t=>x._search.includes(t))&&(!f.period||(f.period==='today'?x.date===D.day:f.period==='added'?x.added===D.day&&x.date!==D.day:f.period==='week'?week(x):Date.parse(D.day)-Date.parse(x.date)<Number(f.period)*86400000)));
+ view=base.filter(x=>(!f.topic||x.topic===f.topic||(f.topic==='CORE'&&!isApp(x))||(f.topic==='EXT'&&isApp(x)))&&(!f.kind||x.cats.includes(f.kind))&&(!f.org||x.institutions.includes(f.org))&&(!g||g.items.includes(x))&&(!f.image||x.picture.kind===f.image||x.extraPicture?.kind===f.image)&&tokens.every(t=>x._search.includes(t))&&(!f.period||(f.period==='today'?x.date===D.day:f.period==='added'?x.added===D.day&&x.date!==D.day:f.period==='week'?week(x):Date.parse(D.day)-Date.parse(x.date)<Number(f.period)*86400000)));
  const active=Object.values(f).some(Boolean);
  $('#results').innerHTML=`<div class="by"><span>${f.org||f.group?'<b>'+esc(f.org||f.group)+'</b>　':''}共 ${view.length} 条　·　按发表日期</span>${active?'<button class="link" data-action="clear">清除筛选</button>':'<a class="link" href="#clock">按月浏览 ↗</a>'}</div>`+(view.length?grid(view):none(f.period==='today'?'这一天暂无符合条件的新发表内容，可以查看近七天的进展。':'没有匹配的条目。',f.period==='today'?'week':'clear',f.period==='today'?'查看近七天':'清除筛选'));
 }
@@ -128,6 +138,28 @@ function picture(p,idx){
  return `<figure><button aria-label="放大查看配图" data-zoom="${idx}" class="${p.kind}"><img class="${p.kind}" src="${imgSrc(p)}" alt="${esc(p.caption)}"></button>
  <figcaption><b>${labels[p.kind]}</b>　${esc(p.caption)}<br>${p.source?external(p.source,p.credit):esc(p.credit)}${p.license?' · '+(license?external(license,p.license):esc(p.license)):''}${p.image?'　'+external(p.image,'查看原图'):''}　<button class="link" data-zoom="${idx}">放大</button></figcaption></figure>`
 }
+let appTerm='',appKind='';
+function applications(id){
+ const next=applicationKeys.includes(id)?id:'';
+ if(appKind!==next){appTerm='';expand=12}appKind=next;
+ const list=news.filter(isApp);
+ const intro={LIDAR:'单光子探测、激光测高与大气观测',OPTICAL:'捕获跟踪、波前校正与星地链路',HEL:'公开项目、试验进展及民用高能激光'};
+ const covers={LIDAR:'art-g8',OPTICAL:'art-h14',HEL:'art-g1'};
+ m.innerHTML=heading('Applications　/　SLR','激光应用',list.length+' 条 · 近一年')+
+ '<p class="muted">点开文章可查看配图、中文摘要，以及这项应用与卫星激光测距的关系。</p>'+
+ '<div class="appBanners">'+applicationKeys.map(k=>`<a href="#apps/${k}" class="${appKind===k?'picked':''}"><img alt="" src="figures/${covers[k]}.jpg"><div><small>${list.filter(x=>x.topic===k).length} 篇</small><h3>${topics[k]}</h3><span>${intro[k]}</span></div></a>`).join('')+'</div><p class="footnote">栏目封面为 AI 示意图</p>'+
+ `<div class="row appBar"><a class="pill ${appKind?'':'active'}" href="#apps">全部应用</a><label class="search">${icon('find')}<input type="search" id="appQuery" aria-label="搜索激光应用" value="${esc(appTerm)}" placeholder="卫星、项目、技术或机构"></label></div><div id="appResults"></div>`;
+ showApps()
+}
+function showApps(){
+ const words=appTerm.trim().toLowerCase().split(/\s+/);
+ const entries=news.filter(x=>isApp(x)&&(!appKind||x.topic===appKind)&&words.every(w=>x._search.includes(w)));
+ $('#appResults').innerHTML=`<div class="by"><b>${appKind?topics[appKind]:'全部应用'}　·　${entries.length} 条</b><button class="link" data-action="resetQuery">${appTerm?'清空搜索':''}</button></div>`+(entries.length?grid(entries):none('没有匹配的内容。','resetApps','清空搜索'))
+}
+function bridge(x){
+ let match=x.companion&&all.find(r=>r.id===x.companion);
+ return `<aside class="bridge"><b>与 SLR 的关系</b><p>${esc(x.connection)}</p>${match?`<a href="#read/${match.id}">关联研究　${esc(match.title)} ↗</a>`:''}</aside>`
+}
 const getItem=id=>all.find(x=>x.id===id)||(Object.hasOwn(saved,id)?saved[id]:undefined);
 function story(id){
  let x=getItem(id);
@@ -139,6 +171,7 @@ function story(id){
  ${meta(x)}<h1>${esc(x.title)}</h1><div class="muted">${esc([x.kind,x.source,x.evidence==='自动收录'?(x.status_zh||'自动收录'):x.evidence].filter(Boolean).join('　·　'))}</div>
  ${picture(x.picture,0)}
  <h3>中文摘要</h3><p class="body">${esc(x.summary||'本条目前仅有题录，研究细节请查阅原文。')}</p>
+ ${x.connection?bridge(x):''}
  ${x.extraPicture?picture(x.extraPicture,1):''}
  ${metric?`<details><summary>查看图中数值</summary><table><thead><tr><th>${esc(metric.label)}</th><th>${esc(metric.unit)}</th></tr></thead><tbody>${metric.values.map(([k,v])=>`<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join('')}</tbody></table></details>`:''}
  <div class="choices">${x.tags.map(t=>`<button class="pill" data-query="${esc(t)}"># ${esc(t)}</button>`).join('')}</div>
@@ -159,8 +192,8 @@ function render(keep=false){
  let restore=mode==='read'&&name===pageBefore;
  mode=name;
  document.title='空间激光研究日报';
- $('nav').innerHTML=Object.entries(navs).map(([k,v])=>`<a href="#${k}" ${(mode==='read'?pageBefore:mode)===k?'aria-current="page"':''}>${icon(k)}v1.</a>`).join('');
- ({home,clock:timeline,files,map:mapPage,read:()=>story(id),save:favorites})[mode]();
+ $('nav').innerHTML=Object.entries(navs).map(([k,v])=>`<a href="#${k}" ${(mode==='read'?pageBefore:mode)===k?'aria-current="page"':''}>${icon(k)}${v}</a>`).join('');
+ ({home,apps:()=>applications(id),clock:timeline,files,map:mapPage,read:()=>story(id),save:favorites})[mode]();
  if(!keep)window.scrollTo(0,restore?previousY:0);
  if($('#zoom').open)$('#zoom').close();
 }
@@ -183,13 +216,15 @@ async function share(){
 $('#find').innerHTML=icon('find');$('#refresh').innerHTML=icon('refresh');
 $('#find').onclick=()=>feed({},true);$('#refresh').onclick=()=>refresh(true);
 $('#close').onclick=()=>$('#zoom').close();$('#magnify').onclick=()=>$('#magnify').textContent=$('.zoompane').classList.toggle('large')?'适应屏幕':'放大两倍';
-m.addEventListener('input',e=>{if(e.target.id==='query'){filter.q=e.target.value;expand=12;if(mode==='files')directory();else results()}});
+m.addEventListener('input',e=>{if(e.target.id==='appQuery'){appTerm=e.target.value;expand=12;showApps();return}if(e.target.id==='query'){filter.q=e.target.value;expand=12;if(mode==='files')directory();else results()}});
 m.addEventListener('change',e=>{if(e.target.dataset.select){filter[e.target.dataset.select]=e.target.value;expand=12;results()}});
 m.addEventListener('keydown',e=>{if(e.target.tagName.toLowerCase()==='g'&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
 document.addEventListener('click',e=>{
  const b=e.target.closest('button,g[data-station],nav a,a.brand');if(!b)return;const d=b.dataset;
- if(b.matches('nav a,a.brand')){reset();filesTab='专题';clockMonth='';if(b.hash===location.hash)render();return}
+ if(b.matches('nav a,a.brand')){appTerm='';reset();filesTab='专题';clockMonth='';if(b.hash===location.hash)render();return}
  if(d.go)move(d.go);
+ if(d.action==='resetApps'){appTerm='';expand=12;applications(route()[1])}
+ if(d.action==='resetQuery'){appTerm='';$('#appQuery').value='';expand=12;showApps()}
  if(d.range)feed(d.range==='report'?{kind:'观测报告'}:{period:d.range});
  if(d.kind!==undefined){filter.kind=d.kind;expand=12;document.querySelectorAll('[data-kind]').forEach(n=>n.classList.toggle('active',n.dataset.kind===d.kind));results()}
  if(d.month!==undefined){clockMonth=d.month;timeline()}
@@ -205,13 +240,13 @@ document.addEventListener('click',e=>{
   const x=getItem(route()[1]),p=d.zoom==='1'?x.extraPicture:x.picture;
   $('.zoompane').innerHTML=`<img src="${imgSrc(p)}" alt="${esc(p.caption)}">`;$('.zoompane').classList.remove('large');$('#magnify').textContent='放大两倍';$('#zoom').showModal()
  }
- if(d.action==='back')pageBefore?history.back():move('home');
+ if(d.action==='back')pageBefore?history.back():move(isApp(getItem(route()[1])||{})?'apps':'home');
  if(d.action==='share')share();
  if(d.action==='clear')feed();
  if(d.action==='week')feed({period:'week'});
  if(d.action==='jump')$('#feed').scrollIntoView();
  if(d.action==='top')window.scrollTo(0,0);
- if(d.action==='more'){expand+=12;mode==='save'?favorites():results()}
+ if(d.action==='more'){expand+=12;mode==='save'?favorites():mode==='apps'?showApps():results()}
 });
 window.addEventListener('hashchange',()=>render());history.scrollRestoration='manual';
 document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG'||!im.getAttribute('src').startsWith('figures/'))return;
@@ -220,20 +255,20 @@ let checking=false;
 async function refresh(manual=false){
  if(checking)return;checking=true;$('#refresh svg').classList.add('rotate');
  let found=false,changed=false;
- const sources=['https://cdn.jsdelivr.net/gh/wangjialebb/laser-daily@main/docs/latest.json','https://raw.githack.com/wangjialebb/laser-daily/main/docs/latest.json','https://raw.githubusercontent.com/wangjialebb/laser-daily/main/docs/latest.json'];
- for(const src of sources){
+ const sources=['https://cdn.jsdelivr.net/gh/wangjialebb/laser-daily@main/docs/applications.json','https://raw.githack.com/wangjialebb/laser-daily/main/docs/applications.json','https://raw.githubusercontent.com/wangjialebb/laser-daily/main/docs/applications.json'];
+ await Promise.all(sources.map(async src=>{
   const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),6500);
   try{
-   const resp=await fetch(src,{cache:'no-cache',credentials:'omit',signal:ctl.signal});if(!resp.ok)continue;
-   const x=await resp.json();if(!valid(x))continue;found=true;
+   const resp=await fetch(src,{cache:'no-cache',credentials:'omit',signal:ctl.signal});if(!resp.ok)return;
+   const x=await resp.json();if(!valid(x))return;found=true;
    if(code(x)>code(D)){
-    D=x;write('cache',D);prepare();changed=true;
-    if(mode==='home'&&document.activeElement?.id==='query'){results();document.querySelector('.hero .over').textContent=D.day+' · '+D.stamp}
+    D=x;write('cache-v2',D);prepare();changed=true;
+    if(mode==='apps'&&document.activeElement?.id==='appQuery')showApps();else if(mode==='home'&&document.activeElement?.id==='query'){results();document.querySelector('.hero .over').textContent=D.day+' · '+D.stamp}
     else render(true);
    }
-   if(changed||(!manual&&code(x)===code(D)&&Date.now()-Date.parse(code(x).replace(' ','T')+':00+08:00')<3600000))break
+   
   }catch{}finally{clearTimeout(timer)}
- }
+ }))
  checking=false;$('#refresh svg').classList.remove('rotate');
  if(changed)tip('已更新至 '+code(D));else if(!found)tip('无法连接更新源，正在显示 '+code(D)+' 存档');else if(manual)tip('已核对最新可用期次 '+code(D))
 }

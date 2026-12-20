@@ -1,0 +1,1345 @@
+[
+  {
+    "date": "2026-01-05",
+    "title": "德国公布舰载激光验证后的联合研制计划",
+    "original": "Rheinmetall and MBDA establish laser joint venture",
+    "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/01/2026-01-05-rheinmetall-and-mbda-establish-laser-joint-venture",
+    "source": "莱茵金属",
+    "kind": "机构动态",
+    "evidence": "项目计划",
+    "summary": "莱茵金属与 MBDA 德国公司公布成立合资企业的计划。双方自 2019 年开始合作，此前已在海上测试激光验证系统。新计划拟整合研制和生产，首先面向海军项目。",
+    "topic": "HEL",
+    "connection": "海上平台在变化的背景中维持视轴稳定。SLR 移动测站也需要区分平台运动和目标视运动。",
+    "tags": [
+      "激光武器",
+      "航海平台",
+      "光电跟踪"
+    ],
+    "institutions": [
+      "莱茵金属",
+      "MBDA 德国公司"
+    ]
+  },
+  {
+    "date": "2026-07-09",
+    "title": "德国海军舰载高能激光项目签署研制合同",
+    "original": "BAAINBw commissions MBDA and Rheinmetall to develop a laser weapon system for the German Navy",
+    "url": "https://newsroom.mbda-systems.com/baainbw-commissions-mbda-and-rheinmetall-to-develop-a-laser-weapon-system-for-the-german-navy/?lang=en",
+    "source": "MBDA 德国公司",
+    "kind": "机构动态",
+    "evidence": "项目合同",
+    "summary": "德国联邦装备主管部门于 6 月 9 日与 MBDA 和莱茵金属的联合团队签约，7 月公布消息。项目以此前完成一年海试的验证系统为基础，合同覆盖完整系统研制。2029 年是公告中的计划节点。",
+    "topic": "HEL",
+    "connection": "公告把目标跟踪列作系统功能。对测距研究而言，可关注海上观测平台的光电跟踪与视轴稳定问题。",
+    "tags": [
+      "激光武器",
+      "高能激光",
+      "动态跟踪"
+    ],
+    "institutions": [
+      "MBDA 德国公司",
+      "莱茵金属"
+    ]
+  },
+  {
+    "date": "2025-12-28",
+    "title": "以色列国防部公布首套“铁束”高功率激光系统交付",
+    "original": "Israel MOD and Rafael Deliver First Operational High-Power Laser System - Iron Beam to the IDF",
+    "url": "https://mod.gov.il/en/press-releases/press-room/israel-mod-and-rafael-deliver-first-operational-high-power-laser-system-iron-beam-to-the-idf",
+    "source": "以色列国防部",
+    "kind": "机构动态",
+    "evidence": "项目交付",
+    "summary": "以色列国防部与拉斐尔公司在交付仪式上宣布，首套 Iron Beam 系统已交给使用方。官方公告介绍了激光光源和光电系统，并回顾了此前的联合研制与测试。",
+    "topic": "HEL",
+    "connection": "光电望远镜的指向与跟踪也是 SLR 测站的重要环节。公告未给出可与测距残差直接比较的距离精度。",
+    "tags": [
+      "高能激光",
+      "激光武器",
+      "Iron Beam",
+      "光电跟踪"
+    ],
+    "institutions": [
+      "以色列国防部",
+      "拉斐尔公司"
+    ]
+  },
+  {
+    "date": "2026-06-17",
+    "title": "美国海军研究实验室完成激光输能与反无人机两用演示",
+    "original": "NRL Demonstrates Dual-Use Laser System for Power Beaming and Counter-UAS Operations",
+    "url": "https://www.nrl.navy.mil/ppd/Article/4518270/nrl-demonstrates-dual-use-laser-system-for-power-beaming-and-counter-uas-operat/",
+    "source": "美国海军研究实验室",
+    "kind": "机构动态",
+    "evidence": "外场试验",
+    "summary": "美国海军研究实验室与波音等单位开展了激光无线输能和反无人机两项外场演示。团队将光伏接收器带到室外，考察非理想天气下的能量传递，并记录了现场运行情况。",
+    "topic": "HEL",
+    "connection": "自由空间链路都受大气透过率和天气影响。激光输能接收的是功率，SLR 记录的是回波光子的到达时间。",
+    "tags": [
+      "激光输能",
+      "激光武器",
+      "大气传播"
+    ],
+    "institutions": [
+      "美国海军研究实验室",
+      "波音"
+    ]
+  },
+  {
+    "date": "2026-02-06",
+    "title": "EOS 在新加坡启用高能激光集成与测试设施",
+    "original": "EOS opens Singapore facility to scale high energy laser manufacturing",
+    "url": "https://eos-aus.com/news/eos-opens-singapore-facility-to-scale-high-energy-laser-manufacturing/",
+    "source": "澳大利亚 EOS",
+    "kind": "机构动态",
+    "evidence": "工程进展",
+    "summary": "澳大利亚光电系统公司 EOS 宣布在新加坡启用新设施，承担高能激光相关设备的制造、集成与测试。公司披露了设施在区域项目中的分工，尚未公布该设施独立测量得到的性能数据。",
+    "topic": "HEL",
+    "connection": "SLR 设备研制同样涉及激光发射、精密光学与跟踪设备的整机集成，站级验收还要单独标定测距链路。",
+    "tags": [
+      "高能激光",
+      "激光武器",
+      "集成测试",
+      "EOS"
+    ],
+    "institutions": [
+      "澳大利亚 EOS"
+    ]
+  },
+  {
+    "date": "2026-09-25",
+    "title": "荷兰国防部与 EOS 就 Apollo 高能激光项目签署意向书",
+    "original": "EOS signs letter of intent with Netherlands Ministry of Defence for High Energy Laser Weapon technology",
+    "url": "https://eos-aus.com/news/eos-signs-letter-of-intent-with-netherlands-ministry-of-defence-for-high-energy-laser-weapon-technology/",
+    "source": "澳大利亚 EOS",
+    "kind": "机构动态",
+    "evidence": "项目意向",
+    "summary": "荷兰国防部与 EOS 签署意向书，将进一步评估 Apollo 高能激光系统及在荷兰建立生产设施的可能性。后续采购尚需进一步论证，公告未确认交付数量或验收结果。",
+    "topic": "HEL",
+    "connection": "与 SLR 的交集在于大型光电系统的工程化和动态指向。该条是项目进度信息，未披露可用于测距比较的数据。",
+    "tags": [
+      "激光武器",
+      "Apollo",
+      "光电系统"
+    ],
+    "institutions": [
+      "荷兰国防部",
+      "澳大利亚 EOS"
+    ]
+  },
+  {
+    "date": "2026-02-17",
+    "title": "欧空局介绍 OMLET 空间碎片避碰概念的设计进展",
+    "original": "Moving space debris out of the way with OMLET",
+    "url": "https://www.esa.int/cs/media/moving-space-debris-out-of-the-way-with-omlet",
+    "source": "欧洲空间局",
+    "kind": "机构动态",
+    "evidence": "任务设计",
+    "summary": "由德国航空航天中心牵头的国际团队正在开展 OMLET 项目 A/B1 阶段工作。欧空局介绍了利用光压降低碎片近距离交会风险的设想。项目从需求定义向设计阶段过渡，尚无在轨避碰实绩。",
+    "topic": "HEL",
+    "connection": "碎片激光测距能提供目标距离和定轨约束。此项目则研究避碰概念，二者都依赖地面光学跟踪和大气传播条件。",
+    "tags": [
+      "空间碎片",
+      "OMLET",
+      "自适应光学",
+      "民用高能激光"
+    ],
+    "institutions": [
+      "欧洲空间局",
+      "德国航空航天中心"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "title": "英国披露含 DragonFire 在内的定向能项目经费安排",
+    "original": "Written question 38690 on funding for the development of DragonFire",
+    "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-27/38690/",
+    "source": "英国议会",
+    "kind": "机构动态",
+    "evidence": "项目经费",
+    "summary": "英国国防部在议会书面答复中说明，至 2029—2030 财年，含 DragonFire 在内的多个定向能项目合计获安排 4.9 亿英镑。各项目统筹分配，答复没有单列 DragonFire 的年度经费。",
+    "topic": "HEL",
+    "connection": "这里跟踪的是与 SLR 同属自由空间光学工程的项目投入。预算信息不能用于推断激光测距或跟踪精度。",
+    "tags": [
+      "激光武器",
+      "DragonFire",
+      "项目预算"
+    ],
+    "institutions": [
+      "英国国防部",
+      "英国议会"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "武汉大学重建海面基准，南极海冰有效观测量增加 55.16%",
+    "original": "优化海面参考基准，拓展南极海冰干舷有效观测",
+    "source": "武汉大学",
+    "kind": "机构动态",
+    "evidence": "实测分析",
+    "summary": "研究人员对 ICESat-2 海面光子稳健定权，用局部二次曲线重建海面高程。与官方 ATL10 产品相比，全年有效观测量增加 55.16%。航空实测验证显示，平均绝对误差降低 10.91%。",
+    "url": "https://pole.whu.edu.cn/cn/news/140108.html",
+    "institutions": [
+      "武汉大学"
+    ],
+    "tags": [
+      "ICESat-2",
+      "星载测高",
+      "稳健定权"
+    ],
+    "topic": "LIDAR",
+    "connection": "星载测高和卫星激光测距都要处理观测中断与基准偏差，可对照两者的稳健定权方法。"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "山东大学用单光子计数同时恢复飞行时间和光场相位",
+    "original": "孙宝清教授团队在单光子激光雷达领域取得进展",
+    "source": "山东大学",
+    "kind": "机构动态",
+    "evidence": "实验验证",
+    "summary": "团队结合飞行时间测距与计算全息，在没有独立参考光束的条件下恢复目标相位。系统通过飞行时间获得毫米级绝对位置，利用相位分辨纳米级相对深度，实验中重建了约 25 nm 厚的镀银图案。",
+    "url": "https://faculty.sdu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbnewsid=126971&wbtreeid=1101",
+    "institutions": [
+      "山东大学"
+    ],
+    "tags": [
+      "单光子激光雷达",
+      "飞行时间",
+      "相位测量"
+    ],
+    "topic": "LIDAR",
+    "connection": "共用单光子到达时间测距原理，文中纳米级指标指表面相对起伏，不能等同于星地绝对测距精度。"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "高分七号 02 星搭载多波束单光子测高试验模块入轨",
+    "original": "上海技物所研制高分七号02卫星激光测高分系统随星入轨",
+    "source": "上海技物所",
+    "kind": "机构动态",
+    "evidence": "任务进展",
+    "summary": "高分七号 02 星激光测高分系统随星入轨。与 01 星相比，激光发射频率从 3 Hz 提至 9 Hz，共孔径复合相机分辨率从 3.2 m 提升至 2.2 m。试验模块将采用铟镓砷单光子阵列验证激光三维成像。",
+    "url": "https://www.sitp.cas.cn/xwzx/kydt/202612/t20261211_8324400.html",
+    "institutions": [
+      "上海技物所",
+      "上海光机所",
+      "自然资源部国土卫星遥感应用中心",
+      "合肥国家实验室"
+    ],
+    "tags": [
+      "高分七号",
+      "星载测高",
+      "多波束"
+    ],
+    "topic": "LIDAR",
+    "connection": "星载对地测高和地面向卫星测距均需标定激光光轴、脉冲时刻与接收通道延迟。"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "南京大学偏振激光雷达同步测量距离、速度与回波偏振",
+    "original": "南大李涛团队Nat. Commun. | 超构表面赋能偏振激光雷达：从测距测速到多维感知",
+    "source": "南京大学",
+    "kind": "机构动态",
+    "evidence": "实验验证",
+    "summary": "团队在调频连续波激光雷达的接收端引入超构透镜，单次曝光获取六种偏振分量。微缩场景与旋转圆盘实验中的测距精度为 3.7 mm，测速精度约为 3 mm/s，并展示了利用偏振识别反射虚像的方法。",
+    "url": "https://slab.nju.edu.cn/newsdetail.aspx?id=449",
+    "institutions": [
+      "南京大学"
+    ],
+    "tags": [
+      "偏振激光雷达",
+      "相干探测",
+      "测距测速"
+    ],
+    "topic": "LIDAR",
+    "connection": "回波偏振提供了距离以外的表面散射信息，值得与空间碎片漫反射测距观察到的回波差异对照。"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "合肥偏振激光雷达通过多角度扫描识别云中冰晶取向",
+    "original": "研究提出云粒子类型识别新方法",
+    "source": "中国科学院合肥物质科学研究院",
+    "kind": "机构动态",
+    "evidence": "观测实验",
+    "summary": "团队用地基偏振激光雷达在天顶附近逐角度扫描，通过后向散射变化和退偏比识别云粒子。六个多月的合肥观测中，高度超过 2 km 的约 127 万个云样本里，约 18.5% 被识别为混合取向冰晶。",
+    "url": "https://www.cas.cn/syky/202612/t20261203_5125598.shtml",
+    "institutions": [
+      "中国科学院合肥物质科学研究院"
+    ],
+    "tags": [
+      "测云激光雷达",
+      "偏振",
+      "大气透过率"
+    ],
+    "topic": "LIDAR",
+    "connection": "云层会衰减星地激光信号，测云雷达可为测站区分大气遮挡与设备漏测提供辅助观测。"
+  },
+  {
+    "date": "2026-10-21",
+    "title": "空天院完成移动平台 1 km 单光子三维成像试验",
+    "original": "空天院开展列车轨道危情感知单光子雷达车载动态试验",
+    "source": "中国科学院空天信息创新研究院",
+    "kind": "机构动态",
+    "evidence": "外场试验",
+    "summary": "在大连旅顺的动态试验中，研究人员利用共轴光学图像辅助稳定单光子雷达视场。列车最高速度为 40 km/h，系统持续观测 1 km 外的预定距离区间，三维成像空间分辨率优于 1.5 cm。",
+    "url": "https://www.aircas.cas.cn/dtxw/kydt/202610/t20261021_8296461.html",
+    "institutions": [
+      "中国科学院空天信息创新研究院",
+      "北京交通大学",
+      "同济大学",
+      "中车大连"
+    ],
+    "tags": [
+      "移动平台",
+      "距离选通",
+      "单光子成像"
+    ],
+    "topic": "LIDAR",
+    "connection": "试验验证了移动平台上的视场稳定与距离选通，二者也是流动式激光测距站需要处理的问题。"
+  },
+  {
+    "date": "2026-10-12",
+    "title": "云南天文台预告用反射层析激光雷达估计空间碎片尺度的报告",
+    "original": "反射层析激光雷达(RTL)成像技术研究进展",
+    "source": "云南天文台",
+    "kind": "会议报告",
+    "evidence": "报告预告",
+    "summary": "云南天文台公布了胡以华教授 10 月 14 日学术报告的摘要。报告拟介绍如何利用不同角度的完整回波波形提取碎片形状特征、重建三维图像，并讨论远距离光子数不足时的波形恢复问题。",
+    "url": "https://www.ynao.cas.cn/xwzx/xshd/202610/t20261012_8291720.html",
+    "institutions": [
+      "云南天文台",
+      "国防科技大学"
+    ],
+    "tags": [
+      "空间碎片",
+      "反射层析",
+      "全波形"
+    ],
+    "topic": "LIDAR",
+    "connection": "碎片激光测距利用回波到达时刻确定距离，反射层析进一步利用回波展宽和形状研究目标尺度。"
+  },
+  {
+    "date": "2026-09-29",
+    "title": "上海微系统所百通道超导单光子接收系统连续运行七天",
+    "original": "上海微系统所实现百通道超导单光子探测系统",
+    "source": "上海微系统所",
+    "kind": "机构动态",
+    "evidence": "实验验证",
+    "summary": "研究团队用多芯微带线降低低温读出线路的热负载，实现 100 个超导纳米线通道独立读出。各通道系统探测效率为 80.1% 至 98.3%，暗计数均低于每秒 300 次，连续七天测试中平台温度始终低于 2.1 K。",
+    "url": "https://sim.cas.cn/kybm2016/sklmic/kxyj/kyjz/202610/t20261010_8290765.html",
+    "institutions": [
+      "上海微系统所"
+    ],
+    "tags": [
+      "超导单光子探测器",
+      "暗计数",
+      "并行接收"
+    ],
+    "topic": "LIDAR",
+    "connection": "多通道探测器的效率差异与暗计数会影响弱回波筛选，这组数据来自器件测试。"
+  },
+  {
+    "date": "2026-09-24",
+    "title": "空天院联合地形和地面回波校正 GEDI 光斑位置",
+    "original": "空天院研究团队提出一种基于GEDI与机载激光雷达模拟波形差分的森林冠层高度变化估算方法",
+    "source": "中国科学院空天信息创新研究院",
+    "kind": "机构动态",
+    "evidence": "实测分析",
+    "summary": "针对 GEDI 重复观测中地面光斑难以重合的问题，团队先匹配数字地形模型高度，再匹配地面回波波形，通过机载点云模拟星载波形。校正后，误差仍受地面高程误提和冠层顶部信号漏检影响。",
+    "url": "https://www.aircas.cas.cn/dtxw/kydt/202609/t20260924_8286797.html",
+    "institutions": [
+      "中国科学院空天信息创新研究院"
+    ],
+    "tags": [
+      "GEDI",
+      "全波形",
+      "定位校正"
+    ],
+    "topic": "LIDAR",
+    "connection": "波形匹配有助于区分光斑位置偏差和回波形状变化，与扩展目标测距中的反射点偏移问题相关。"
+  },
+  {
+    "date": "2026-08-18",
+    "title": "东海观测塔激光雷达以秒级分辨率记录台风垂直风场",
+    "original": "海上三维扫描型测风激光雷达成功观测台风“白海豚”风场信息",
+    "source": "中国海洋大学",
+    "kind": "机构动态",
+    "evidence": "外场试验",
+    "summary": "中国海洋大学与同济大学在东海观测塔部署扫描测风激光雷达。台风“白海豚”影响期间，系统连续观测 42 至 4292 m 高度的风场，垂直分辨率为 15 m，时间分辨率为 1 s，探测到的最大风速为 58.25 m/s。",
+    "url": "https://news.ouc.edu.cn/2026/0818/c555a122543/page.htm",
+    "institutions": [
+      "中国海洋大学",
+      "同济大学"
+    ],
+    "tags": [
+      "测风激光雷达",
+      "大气剖面",
+      "外场观测"
+    ],
+    "topic": "LIDAR",
+    "connection": "分层风场观测可为分析测距站附近大气扰动提供背景资料，风速本身不能直接代替光程改正。"
+  },
+  {
+    "date": "2026-06-08",
+    "title": "安徽光机所研制千赫兹测风激光器并测试指向热漂移",
+    "original": "科学岛团队在用于测风激光雷达的激光器研发领域取得进展",
+    "source": "安徽光机所",
+    "kind": "机构动态",
+    "evidence": "实验验证",
+    "summary": "团队研制轻量化被动调 Q 激光器。重复频率为 3.96 kHz 时，脉宽为 5.012 ns，单脉冲能量为 442.9 μJ。环境温度从 30 至 50 °C 变化时，功率波动在 ±3% 内，最大指向漂移不超过 50 μrad。",
+    "url": "https://hf.cas.cn/kxyj/kyjz/202606/t20260608_8218934.html",
+    "institutions": [
+      "安徽光机所",
+      "中国科学院合肥物质科学研究院"
+    ],
+    "tags": [
+      "测风激光雷达",
+      "脉冲激光器",
+      "光束指向"
+    ],
+    "topic": "LIDAR",
+    "connection": "测距站也需要区分发射光轴随温度的漂移与望远镜跟踪误差，评估回波率变化。"
+  },
+  {
+    "date": "2026-04-17",
+    "title": "DQ-2 卫星搭载上海光机所大气探测激光雷达升空",
+    "original": "大气探测激光雷达随高精度温室气体综合探测卫星（DQ-2）成功发射",
+    "source": "上海光机所",
+    "kind": "机构动态",
+    "evidence": "任务进展",
+    "summary": "高精度温室气体综合探测卫星 DQ-2 在酒泉发射。其大气激光雷达将通过路径积分差分吸收测量昼夜二氧化碳柱浓度，同时获取气溶胶垂直剖面，计划与 DQ-1 联合提高云和气溶胶的观测频次。",
+    "url": "https://www.shb.cas.cn/kydt2024/kjjz2024/202604/t20260421_8189459.html",
+    "institutions": [
+      "上海光机所",
+      "中国航天科技集团八院"
+    ],
+    "tags": [
+      "DQ-2",
+      "星载激光雷达",
+      "大气散射"
+    ],
+    "topic": "LIDAR",
+    "connection": "气溶胶剖面提供不同高度的散射信息，可辅助分析测距站激光信号沿传播路径的衰减。"
+  },
+  {
+    "date": "2026-04-03",
+    "title": "郑州大学从 ICESat-2 光子回波提取青藏高原 350 个湖泊的水深",
+    "original": "我院在青藏高原湖泊测深方面取得研究进展",
+    "source": "郑州大学",
+    "kind": "机构动态",
+    "evidence": "实测分析",
+    "summary": "研究人员筛选七年多的 ICESat-2 观测轨道，结合光子去噪和折射校正，在 431 个湖泊中成功提取 350 个湖泊的水深。多数湖泊有效探测水深不超过 10 m，最大探测水深约 40 m。",
+    "url": "https://www7.zzu.edu.cn/geoscience/info/1109/3239.htm",
+    "institutions": [
+      "郑州大学",
+      "中国科学院青藏高原研究所"
+    ],
+    "tags": [
+      "ICESat-2",
+      "光子去噪",
+      "折射校正"
+    ],
+    "topic": "LIDAR",
+    "connection": "辨识水面和水底的双层回波，可与卫星多个反射单元形成的光子到达时间分布对照。"
+  },
+  {
+    "date": "2026-03-09",
+    "title": "厦门大学单光子差分吸收激光雷达取得近 8 km 二氧化碳廓线",
+    "original": "远距离高时空分辨率单光子差分吸收激光雷达",
+    "source": "厦门大学",
+    "kind": "机构动态",
+    "evidence": "外场试验",
+    "summary": "团队采用超导纳米线单光子探测器，结合路径积分反演，在厦门沿海连续三晚开展外场试验。系统每 5 min 获取一组近 8 km 范围的二氧化碳水平廓线，空间分辨率为 30 m，与地面仪器相比的标准偏差为 10.9 ppm。",
+    "url": "https://cocc.xmu.edu.cn/info/1036/3883.htm",
+    "institutions": [
+      "厦门大学"
+    ],
+    "tags": [
+      "单光子激光雷达",
+      "超导探测器",
+      "差分吸收"
+    ],
+    "topic": "LIDAR",
+    "connection": "接收端同样记录单光子到达时间，外场数据可供研究远距离弱回波的散粒噪声。"
+  },
+  {
+    "date": "2026-01-13",
+    "title": "东北林业大学按地形坡度自适应筛选 ICESat-2 光子",
+    "original": "基于星载激光雷达数据的光子云去噪与树高提取",
+    "source": "森林工程",
+    "kind": "期刊论文",
+    "evidence": "实测分析",
+    "summary": "研究人员依据地面坡度调整密度聚类，再以动态残差阈值区分地面与冠层光子。对照机载激光雷达后发现，夜间强波束的树高估计效果最好，均方根误差为 3.03 m。坡度越大，提取误差越明显。",
+    "url": "https://slgc.nefu.edu.cn/CN/10.7525/j.issn.1006-8023.2026.01.001",
+    "institutions": [
+      "东北林业大学"
+    ],
+    "tags": [
+      "ICESat-2",
+      "光子去噪",
+      "密度聚类"
+    ],
+    "topic": "LIDAR",
+    "connection": "依据回波轨迹斜率和局部密度筛选光子，与空间碎片测距的稀疏信号提取问题相似。",
+    "doi": "10.7525/j.issn.1006-8023.2026.01.001"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "伊萨尼亚测距站完成 2.5 Gbit/s 双向星地激光通信试验",
+    "original": "Laser links: ESA's ScyLight and OPS join forces to advance space communications",
+    "source": "欧洲空间局",
+    "kind": "机构动态",
+    "evidence": "在轨实验",
+    "summary": "欧空局在特内里费岛 IZN-1 望远镜上联调地面信标和自适应光学模块，与搭载 Pathfinder-1 终端的卫星多次建立双向链路。团队在日间和夜间开展试验，完成图像文件往返传输，信令速率达 2.5 Gbit/s。",
+    "url": "https://www.esa.int/articles/about-us/directorates/operations/laser-links-esa-s-scylight-and-ops-join-forces-to-advance-space-communications",
+    "institutions": [
+      "欧洲空间局",
+      "SES"
+    ],
+    "tags": [
+      "IZN-1",
+      "自适应光学",
+      "星地激光通信",
+      "信标"
+    ],
+    "topic": "OPTICAL",
+    "connection": "同一台测距望远镜承担了光通信试验，可对照研究星历误差下的捕获和大气湍流补偿。"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Hera 自主完成深空变轨，欧空局介绍激光测高仪在导航中的作用",
+    "original": "Deep space first: Hera asteroid mission learns to fly itself",
+    "source": "欧洲空间局",
+    "kind": "机构动态",
+    "evidence": "在轨实验",
+    "summary": "Hera 探测器利用相机图像自行计算并执行了变轨。欧空局同时介绍了近距导航方案，相机每 48 秒拍摄一次，可据小行星轮廓估计至其中心的距离，激光测高仪则可测量至最近表面的距离。",
+    "url": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+    "institutions": [
+      "欧洲空间局",
+      "GMV"
+    ],
+    "tags": [
+      "Hera",
+      "小行星",
+      "激光测高",
+      "自主导航"
+    ],
+    "topic": "LIDAR",
+    "connection": "激光斜距与目标中心距离有别，非球形目标的表面起伏也会影响测距观测量的解释。"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "ICESat-2 多种产品支持按变量、观测区域和时间提取数据",
+    "original": "User notice: Variable subsetting now available for select ATLAS/ICESat-2 data sets",
+    "source": "NASA · NSIDC",
+    "kind": "数据发布",
+    "evidence": "数据发布",
+    "summary": "NASA 的 Harmony 服务已支持对 ICESat-2 的 ATL03 光子数据、ATL04 后向散射廓线等产品按变量、时间和区域筛选。可通过网页或 Python 接口提取所需数据，新增支持的产品包括第 3 版沿轨近岸水深数据。",
+    "url": "https://nsidc.org/data/user-resources/data-announcements/user-notice-variable-subsetting-now-available-select-atlasicesat-2-data-sets",
+    "institutions": [
+      "美国国家冰雪数据中心",
+      "美国国家航空航天局"
+    ],
+    "tags": [
+      "ICESat-2",
+      "ATL03",
+      "ATL04",
+      "数据接口"
+    ],
+    "topic": "LIDAR",
+    "connection": "研究者可按测站附近的区域和过境时段取数，便于开展同期大气条件对照。"
+  },
+  {
+    "date": "2026-11-12",
+    "title": "ICESat-2 近岸测深第 3 版更新光子分类和粗差检测",
+    "original": "New version release: ATLAS/ICESat-2 L3A Along Track Coastal and Nearshore Bathymetry, Version 3",
+    "source": "NASA · NSIDC",
+    "kind": "数据发布",
+    "evidence": "数据发布",
+    "summary": "新版 ATL24 改用新的光子分类算法，重新设计最终判别和粗差检测流程，并在海面、水底和其他三类之外增设地面类。数据包含折射改正后的海面与海底高程、瞬时水深及相应的不确定度。",
+    "url": "https://nsidc.org/data/user-resources/data-announcements/new-version-release-atlasicesat-2-l3a-along-track-coastal-and-nearshore-bathymetry-version-3",
+    "institutions": [
+      "美国国家冰雪数据中心",
+      "美国国家航空航天局"
+    ],
+    "tags": [
+      "ICESat-2",
+      "ATL24",
+      "光子分类",
+      "粗差检测"
+    ],
+    "topic": "LIDAR",
+    "connection": "从多个回波层中筛出有效光子，与非合作目标测距的弱信号识别存在方法上的共性。"
+  },
+  {
+    "date": "2026-11-02",
+    "title": "希腊 ERMIS-3 立方星与地面光学站建立激光链路",
+    "original": "CubeSat achieves challenging laser link to ground",
+    "source": "欧洲空间局",
+    "kind": "机构动态",
+    "evidence": "在轨实验",
+    "summary": "搭载 ATLAS-1 光学终端的 ERMIS-3 与希腊 HolOGS-1 地面站建立激光链路，验证了指向、捕获与跟踪功能。卫星在近地轨道高速运动，星地两端需在有限过境时间内完成互相捕获并保持跟踪。",
+    "url": "https://www.esa.int/articles/cubesat-achieves-challenging-laser-link-to-ground",
+    "institutions": [
+      "欧洲空间局",
+      "塞萨洛尼基亚里士多德大学"
+    ],
+    "tags": [
+      "ERMIS-3",
+      "立方星",
+      "指向捕获跟踪"
+    ],
+    "topic": "OPTICAL",
+    "connection": "星地光学链路和低轨卫星激光测距都依赖精确指向与过境期间的连续跟踪。"
+  },
+  {
+    "date": "2026-10-27",
+    "title": "ICESat-2 发布低时延逐光子定位数据，交付周期缩至 4 至 7 天",
+    "original": "New data set release: ATLAS/ICESat-2 L2A Global Geolocated Photon Data Low Latency, Version 7",
+    "source": "NASA · NSIDC",
+    "kind": "数据发布",
+    "evidence": "数据发布",
+    "summary": "ATL03LL 第 7 版给出每个下传光子的时间、经纬度和相对 WGS 84 椭球的高程。它沿用标准 ATL03 的数据采集方式和算法，调整地理定位处理流程，使观测后 4 至 7 天即可获取产品。",
+    "url": "https://nsidc.org/data/user-resources/data-announcements/new-data-set-release-atlasicesat-2-l2a-global-geolocated-photon-data-low-latency-version-7",
+    "institutions": [
+      "美国国家冰雪数据中心",
+      "美国国家航空航天局"
+    ],
+    "tags": [
+      "ICESat-2",
+      "ATL03LL",
+      "光子计数",
+      "时标"
+    ],
+    "topic": "LIDAR",
+    "connection": "逐光子时标、卫星轨道和地理定位之间的误差传递，与 SLR 观测建模密切相关。"
+  },
+  {
+    "date": "2026-10-21",
+    "title": "NASA 公布 CASALS 机载试验结果，波长扫描实现连续三维测绘",
+    "original": "NASA’s CASALS Instrument Bridges Gaps in 3D Maps of Earth’s Surface",
+    "source": "美国国家航空航天局",
+    "kind": "机构动态",
+    "evidence": "外场试验",
+    "summary": "CASALS 借助可调谐激光器和透射光栅，以 256 种波长将脉冲分配到不同视向。NASA 公布的 2024 年机载试验显示，原型机在约 5 千米高度获得 22 厘米水平分辨率，探测阵列量子效率为 80%。",
+    "url": "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/nasas-casALS-instrument-bridges-gaps-in-3d-maps-of-earths-surface/",
+    "institutions": [
+      "美国宇航局戈达德航天飞行中心"
+    ],
+    "tags": [
+      "CASALS",
+      "波长扫描",
+      "探测器",
+      "激光雷达"
+    ],
+    "topic": "LIDAR",
+    "connection": "可对比无机械扫描与高量子效率探测技术。这里的水平分辨率并非单次激光测距精度。"
+  },
+  {
+    "date": "2026-10-01",
+    "title": "EarthCARE 用激光雷达和云雷达分辨火山羽流的垂直分层",
+    "original": "EarthCARE’s view of volcanic plume boosts air safety",
+    "source": "欧洲空间局",
+    "kind": "机构动态",
+    "evidence": "实测分析",
+    "summary": "EarthCARE 在印尼喀拉喀托火山喷发后，联合使用 ATLID 激光雷达、云剖面雷达及多光谱成像仪观测羽流。激光雷达帮助核实了约 15 千米高的上层羽流，但光学厚度较大的硫酸盐层限制了下方探测。",
+    "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/earthcare-s-view-of-volcanic-plume-boosts-air-safety",
+    "institutions": [
+      "欧洲空间局",
+      "日本宇宙航空研究开发机构"
+    ],
+    "tags": [
+      "EarthCARE",
+      "ATLID",
+      "消光",
+      "气溶胶"
+    ],
+    "topic": "LIDAR",
+    "connection": "垂直消光层会削弱激光回波，可用于讨论 SLR 的大气透过率与观测中断。"
+  },
+  {
+    "date": "2026-09-10",
+    "title": "小卫星用激光雷达在地面试验中探测到亚毫米级高速碎片",
+    "original": "Smallsat-compatible Space Debris Detection Lidar",
+    "source": "NASA HESTO",
+    "kind": "机构动态",
+    "evidence": "地面试验",
+    "summary": "美国航空航天公司在 NASA 白沙试验场完成超高速地面试验，探测到直径约 0.1 至 1 毫米、速度为每秒 4 至 7.2 千米的碎片。NASA 报告该激光雷达的技术成熟度由 3 级升至 5 级。",
+    "url": "https://hesto.smce.nasa.gov/2026/09/10/smallsat-compatible-space-debris-detection-lidar/",
+    "institutions": [
+      "美国航空航天公司",
+      "美国国家航空航天局"
+    ],
+    "tags": [
+      "空间碎片",
+      "原位探测",
+      "激光雷达",
+      "地面试验"
+    ],
+    "topic": "LIDAR",
+    "connection": "这是近距离原位探测技术，读者可与地基碎片激光测距对照，区分探测尺度和作用距离。"
+  },
+  {
+    "date": "2026-07-02",
+    "title": "欧空局授权启动 Aeolus-2 星载多普勒测风激光雷达研制",
+    "original": "Authorisation paves the way for Aeolus-2 wind mission",
+    "source": "欧洲空间局",
+    "kind": "机构动态",
+    "evidence": "任务进展",
+    "summary": "欧空局授权英国空客防务与航天公司推进 Aeolus-2 初步研制。新任务继承 Aeolus 和 EarthCARE 的激光雷达技术，计划配置两台激光器，每台功率为首代的两倍，面向持续提供全球风场垂直廓线。",
+    "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/authorisation-paves-the-way-for-aeolus-2-wind-mission",
+    "institutions": [
+      "欧洲空间局",
+      "空客防务与航天公司"
+    ],
+    "tags": [
+      "Aeolus-2",
+      "多普勒激光雷达",
+      "激光器",
+      "测风"
+    ],
+    "topic": "LIDAR",
+    "connection": "星载激光器寿命、输出稳定性与冗余设计，也是主动式星地激光测距载荷的关注点。"
+  },
+  {
+    "date": "2026-07-01",
+    "title": "空间站 GEDI 全波形激光雷达发布第 3 版数据产品",
+    "original": "GEDI Version 3 Data Products Released",
+    "source": "美国国家航空航天局",
+    "kind": "数据发布",
+    "evidence": "数据发布",
+    "summary": "NASA 发布国际空间站 GEDI 的定位波形、高程与高度、冠层覆盖与垂直剖面三类新版产品，并更新地理定位处理。本次发布覆盖 2019 年 4 月至 2023 年 3 月及 2024 年 4 月至 2025 年 7 月两段观测。",
+    "url": "https://forum.earthdata.nasa.gov/viewtopic.php?t=8026",
+    "institutions": [
+      "美国国家航空航天局",
+      "陆地过程分布式数据中心"
+    ],
+    "tags": [
+      "GEDI",
+      "国际空间站",
+      "全波形",
+      "激光测高"
+    ],
+    "topic": "LIDAR",
+    "connection": "全波形测高可以分离不同散射面的回波，有助于理解分布式目标回波展宽与距离偏差。"
+  },
+  {
+    "date": "2026-05-14",
+    "title": "美法 CALIPSO 激光雷达任务发布最终版观测数据",
+    "original": "CALIPSO Final Data Products Announcement",
+    "source": "美国国家航空航天局",
+    "kind": "数据发布",
+    "evidence": "数据发布",
+    "summary": "NASA 与法国国家空间研究中心合作的 CALIPSO 任务发布全套最终版产品，新增两种 CALIOP 激光雷达零级数据，以及红外辐射计和宽视场相机的四种中间数据。任务已于 2023 年 8 月结束科学观测。",
+    "url": "https://forum.earthdata.nasa.gov/viewtopic.php?t=7917",
+    "institutions": [
+      "美国国家航空航天局",
+      "法国国家空间研究中心"
+    ],
+    "tags": [
+      "CALIPSO",
+      "CALIOP",
+      "偏振激光雷达",
+      "云层"
+    ],
+    "topic": "LIDAR",
+    "connection": "历史云层和气溶胶垂直分布可与测站观测日志配合，分析低回波率事件的大气背景。"
+  },
+  {
+    "date": "2026-04-28",
+    "title": "Artemis II 绕月飞行期间通过激光链路交换 484 GB 数据",
+    "original": "NASA Laser Terminal Enhances Views During Artemis II Mission",
+    "source": "美国国家航空航天局",
+    "kind": "机构动态",
+    "evidence": "在轨实验",
+    "summary": "NASA 披露，在约 10 天的载人绕月任务中，猎户座飞船与地面通过 O2O 光学终端交换了 484 GB 数据，多次实现 260 Mbit/s 下行。美国两座主站和澳大利亚斯特罗姆洛山光学站参与了接收。",
+    "url": "https://www.nasa.gov/missions/artemis/artemis-2/nasa-laser-terminal-enhances-views-during-artemis-ii-mission/",
+    "institutions": [
+      "美国国家航空航天局",
+      "澳大利亚国立大学",
+      "麻省理工学院林肯实验室"
+    ],
+    "tags": [
+      "Artemis II",
+      "O2O",
+      "地月激光通信",
+      "斯特罗姆洛山"
+    ],
+    "topic": "OPTICAL",
+    "connection": "地月光链路的远距离指向、跨站接收和天气约束可为地月激光测距组网提供参考。"
+  },
+  {
+    "date": "2026-03-10",
+    "title": "智利圣地亚哥激光通信地面站通过验收",
+    "original": "Ground station in Chile ready to connect to space via laser",
+    "source": "欧洲空间局",
+    "kind": "机构动态",
+    "evidence": "工程进展",
+    "summary": "欧空局与瑞典 SSC Space、法国赛峰公司合作建设的光学地面站完成验收。该站位于安第斯山麓，设计数据传输速率可达 10 Gbit/s，计划与西澳大利亚站共同构成跨地区的星地光通信网络。",
+    "url": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Ground_station_in_Chile_ready_to_connect_to_space_via_laser",
+    "institutions": [
+      "欧洲空间局",
+      "SSC Space",
+      "赛峰集团"
+    ],
+    "tags": [
+      "光学地面站",
+      "激光通信",
+      "地面站网络"
+    ],
+    "topic": "OPTICAL",
+    "connection": "分布在不同气象区的光学站可提高可用观测窗口，适合与全球 SLR 测站布局对照。"
+  },
+  {
+    "date": "2026-03-09",
+    "title": "NASA 展示 ICESat-2 六波束光子计数测高的全球观测成果",
+    "original": "Global Views of ICESat-2 Data",
+    "source": "美国国家航空航天局",
+    "kind": "机构动态",
+    "evidence": "实测分析",
+    "summary": "NASA 将冰盖高程、海冰干舷、海面高度、植被结构和云量等产品叠加到全球图上。ICESat-2 搭载的 ATLAS 把 532 纳米激光脉冲分为三对共六束，以光子计数方式获取不同地表和大气层的回波。",
+    "url": "https://science.nasa.gov/svs/global-views-of-icesat-2-data/",
+    "institutions": [
+      "美国宇航局戈达德航天飞行中心"
+    ],
+    "tags": [
+      "ICESat-2",
+      "ATLAS",
+      "532 nm",
+      "光子计数"
+    ],
+    "topic": "LIDAR",
+    "connection": "与采用 532 纳米波段的 SLR 共享单光子探测和脉冲到达时间测量技术。"
+  },
+  {
+    "date": "2026-02-26",
+    "title": "欧洲团队完成飞机与地球静止卫星之间的高速激光通信试验",
+    "original": "World-first gigabit-per-second laser link between aircraft and geostationary satellite",
+    "source": "欧洲空间局",
+    "kind": "机构动态",
+    "evidence": "外场试验",
+    "summary": "在法国尼姆的试飞中，机载 UltraAir 光学终端与约 3.6 万千米高度的 Alphasat 卫星 TDP-1 载荷建立通信。欧空局报告，链路在数分钟内以 2.6 Gbit/s 的速率传输数据，期间未出现误码。",
+    "url": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/World-first_gigabit-per-second_laser_link_between_aircraft_and_geostationary_satellite",
+    "institutions": [
+      "欧洲空间局",
+      "空客防务与航天公司",
+      "荷兰应用科学研究组织"
+    ],
+    "tags": [
+      "UltraAir",
+      "Alphasat",
+      "地球静止轨道",
+      "移动平台"
+    ],
+    "topic": "OPTICAL",
+    "connection": "机载平台运动和大气扰动叠加的条件，可用于对照移动式激光测距的视轴稳定问题。"
+  },
+  {
+    "date": "2026-01-20",
+    "title": "ICESat-2 公布用乌尤尼盐沼回波测得的系统脉冲响应",
+    "original": "New data set release: ATLAS/ICESat-2 ATL02 Linear Impulse Response, Version 1",
+    "source": "NASA · NSIDC",
+    "kind": "数据发布",
+    "evidence": "数据发布",
+    "summary": "研究团队使用 ATLAS 在玻利维亚乌尤尼盐沼上空获得的 ATL02 光子数据，测得以飞行时间表示的线性脉冲响应。该产品描述激光在平坦表面反射并经过仪器后的波形，可用于散射建模和仪器效应改正。",
+    "url": "https://nsidc.org/data/user-resources/data-announcements/new-data-set-release-atlasicesat-2-atl02-linear-impulse-response-version-1",
+    "institutions": [
+      "美国国家冰雪数据中心",
+      "美国国家航空航天局"
+    ],
+    "tags": [
+      "ICESat-2",
+      "ATL02",
+      "脉冲响应",
+      "仪器标定"
+    ],
+    "topic": "LIDAR",
+    "connection": "已知平坦表面的回波可用于刻画系统响应，与 SLR 地靶标定和系统时延分析思路相通。"
+  },
+  {
+    "date": "2026-12-03",
+    "title": "密云站在强湍流下完成 1 Tbps 激光通信地面试验",
+    "original": "空天院完成国内激光通信最高速率地面无线实验验证",
+    "source": "中国科学院空天信息创新研究院",
+    "kind": "机构动态",
+    "evidence": "地面试验",
+    "summary": "团队在密云站搭建地面无线试验平台，通过大范围跟踪和快速恢复等技术，在较强湍流下保持小时级零误码通信。传输效率稳定在 95% 以上，下行峰值为 1 Tbps，星上测试仍待开展。",
+    "url": "https://www.cas.cn/yx/202612/t20261203_5125596.shtml",
+    "institutions": [
+      "中国科学院空天信息创新研究院",
+      "长春光机所"
+    ],
+    "tags": [
+      "密云站",
+      "大气湍流",
+      "激光通信"
+    ],
+    "topic": "OPTICAL",
+    "connection": "SLR 测站也会遇到湍流造成的光斑漂移和短时失锁，可关注该试验如何评价跟踪稳定性。"
+  },
+  {
+    "date": "2026-07-13",
+    "title": "低轨激光通信研究将大气相干长度预报提前到 30 分钟",
+    "original": "Spatiotemporal nowcasting of atmospheric optical turbulence for LEO satellite-to-ground laser communication networking",
+    "source": "Optics Express",
+    "kind": "期刊论文",
+    "evidence": "模型验证",
+    "summary": "研究将大气相干长度的时空分布用于短时预报，结合图网络和扩散模型跟踪湍流变化。在提前 30 分钟的预报试验中，各季节平均绝对误差均小于 0.24 cm。",
+    "url": "https://doi.org/10.1364/OE.589372",
+    "institutions": [],
+    "tags": [
+      "低轨卫星",
+      "湍流预报",
+      "站网调度"
+    ],
+    "topic": "OPTICAL",
+    "connection": "该指标可用来研究 SLR 过站窗口的视宁度变化，预报误差指相干长度，不能当作距离误差。",
+    "doi": "10.1364/OE.589372",
+    "authors": "Qingfang Jiang, Kanglian Zhao, Jianhao Yu, Shuai Liu, Zhi Liu, Xiangxu Meng, Kaibin Lin, Wenfeng Li"
+  },
+  {
+    "date": "2026-07-13",
+    "title": "双星实测验证光强信息可改善超前指向角上的波前估计",
+    "original": "The first on-sky demonstration of intensity-based angular phase estimation",
+    "source": "Optics Express",
+    "kind": "期刊论文",
+    "evidence": "实测分析",
+    "summary": "研究人员观测角距约 30 μrad 的目视双星，利用波前传感器检验光强与相位联合估计方法。相较于仅使用相位的算法，非等晕效应引起的一个方向倾斜误差最多降低 28%。",
+    "url": "https://doi.org/10.1364/OE.601796",
+    "institutions": [
+      "杜伦大学"
+    ],
+    "tags": [
+      "自适应光学",
+      "双星观测",
+      "超前指向角"
+    ],
+    "topic": "OPTICAL",
+    "connection": "双星的角距可模拟上行与下行光路之间的角度差，用来检验 SLR 发射方向的湍流补偿。",
+    "doi": "10.1364/OE.601796",
+    "authors": "Perrine Lognoné, Richard Wilson, James Osborn"
+  },
+  {
+    "date": "2026-04-20",
+    "title": "单台波前传感器提取卫星下行视线上的湍流和风场剖面",
+    "original": "Line-of-sight optical turbulence and wind profile monitoring during free-space optical communication links",
+    "source": "Optics Express",
+    "kind": "期刊论文",
+    "evidence": "实测分析",
+    "summary": "团队用单个夏克–哈特曼波前传感器和气象站记录，分别估算整条光路上的湍流强度、分层折射率结构常数及风场。实验室模拟与 FEELINGS 光学地面站实测验证了两种方法的一致性。",
+    "url": "https://doi.org/10.1364/OE.584339",
+    "institutions": [
+      "汉诺威莱布尼茨大学"
+    ],
+    "tags": [
+      "波前传感器",
+      "湍流剖面",
+      "自适应光学"
+    ],
+    "topic": "OPTICAL",
+    "connection": "视线方向的湍流剖面有助于分析 SLR 回波起伏，应用时仍需评估冻结流假设。",
+    "doi": "10.1364/OE.584339",
+    "authors": "Florian Quatresooz, Kyliann Robert, Cyril Petit, Aurélie Bonnefois, Jérôme Henrion, Gaël Kermarrec, David Alaluf, Nicolas Védrenne"
+  },
+  {
+    "date": "2026-04-15",
+    "title": "欧洲空间局启动 HydRON 光通信网络的多载荷在轨验证阶段",
+    "original": "ESA begins next phase of 'fibre in the sky' optical communications project with Canada",
+    "source": "欧洲空间局",
+    "kind": "机构动态",
+    "evidence": "项目进展",
+    "summary": "欧洲空间局向加拿大 Kepler 公司授出 1860 万欧元合同，推进多家厂商光通信设备的互操作验证。卫星还计划搭载 Vyoma 的空间态势感知载荷，用于监视在轨卫星和碎片。",
+    "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/secure-connectivity/artes/optical-and-quantum-communications-scylight/esa-begins-next-phase-of-fibre-in-the-sky-optical-communications-project-with-canada",
+    "institutions": [
+      "欧洲空间局",
+      "Kepler Communications",
+      "Vyoma"
+    ],
+    "tags": [
+      "HydRON",
+      "星间光链路",
+      "空间态势感知"
+    ],
+    "topic": "OPTICAL",
+    "connection": "项目中的空间目标监视与地面 SLR 具有观测互补性，公告未报告激光测距实绩。"
+  },
+  {
+    "date": "2026-03-03",
+    "title": "丽江 1.8 米站与地球同步轨道卫星保持三小时以上双向光链路",
+    "original": "我国实现小时级不间断高轨星地激光通信",
+    "source": "中国科学院光电技术研究所",
+    "kind": "机构动态",
+    "evidence": "在轨实验",
+    "summary": "高美古观测站的 1.8 米系统在 4 秒内建链，最远通信距离达 40740.96 公里。上行和下行速率各为 1 Gbps，双向光链路连续保持超过 3 小时。",
+    "url": "https://www.cas.cn/yx/202603/t20260303_5103140.shtml",
+    "institutions": [
+      "中国科学院光电技术研究所"
+    ],
+    "tags": [
+      "丽江高美古",
+      "地球同步轨道",
+      "弱信号捕获"
+    ],
+    "topic": "OPTICAL",
+    "connection": "高轨弱光捕获和长弧段跟踪与远距离 SLR 共用部分光学技术，通信持续时间可作为跟踪稳定性参考。"
+  },
+  {
+    "date": "2026-02-09",
+    "title": "地球静止轨道上行光链路中，瑞利导星与钠导星的表现有何差异？",
+    "original": "Comparison of Rayleigh and sodium laser guide stars for improved ground-to-GEO communication",
+    "source": "Optics Express",
+    "kind": "期刊论文",
+    "evidence": "模型分析",
+    "summary": "研究用多种湍流条件评估上行波前预补偿。较高功率的钠导星有助于增加平均耦合光通量，但在减小链路深衰落、提升传输成功概率方面，较低功率的瑞利导星在模型中表现相近。",
+    "url": "https://doi.org/10.1364/OE.580167",
+    "institutions": [
+      "杜伦大学",
+      "凯克天文台"
+    ],
+    "tags": [
+      "激光导星",
+      "自适应光学",
+      "地球静止轨道"
+    ],
+    "topic": "OPTICAL",
+    "connection": "两类导星对平均通量和衰落概率的影响不同，SLR 站可分别考察平均回波强度和连续失测情况。",
+    "doi": "10.1364/OE.580167",
+    "authors": "Perrine Lognoné, Peter Wizinowich, Andrew Reeves"
+  },
+  {
+    "date": "2026-02-02",
+    "title": "塔县站与 AIRSAT-02 完成 120 Gbps 星地传输试验",
+    "original": "我国超百G星地激光通信业务化应用实验取得成功",
+    "source": "中国科学院空天信息创新研究院",
+    "kind": "机构动态",
+    "evidence": "在轨实验",
+    "summary": "团队保留星上硬件，通过软件重构将通信速率从 60 Gbps 提升至 120 Gbps。地面使用 500 毫米口径系统，在数秒内捕获卫星，建链成功率超过 93%，最长连续通信 108 秒。",
+    "url": "https://www.cas.cn/syky/202602/t20260202_5099301.shtml",
+    "institutions": [
+      "中国科学院空天信息创新研究院"
+    ],
+    "tags": [
+      "塔县站",
+      "AIRSAT-02",
+      "卫星跟踪"
+    ],
+    "topic": "OPTICAL",
+    "connection": "可对照 SLR 过站观测中的首次捕获时间和连续跟踪时长，区分通信建链成功率与测距回波率。"
+  },
+  {
+    "date": "2026-01-24",
+    "title": "布里斯托大学用经典激光完成百米级室外精密测距",
+    "original": "Entanglement-inspired frequency-agile rangefinding",
+    "source": "Nature Communications",
+    "kind": "期刊论文",
+    "evidence": "地面实验",
+    "summary": "研究人员用随时间变化的光频区分回波与环境光。在两栋楼相距 154.8182 m 的外场实验中，发射功率为 48 μW，积分 100 ms，在不同日照和天气条件下测距精度优于 0.1 mm。",
+    "url": "https://doi.org/10.1038/s41467-026-68589-9",
+    "doi": "10.1038/s41467-026-68589-9",
+    "institutions": [
+      "布里斯托大学"
+    ],
+    "tags": [
+      "单光子测距",
+      "太阳背景",
+      "时间相关"
+    ],
+    "topic": "LIDAR",
+    "connection": "日间 SLR 同样需要从太阳背景中识别微弱回波，实验距离与星地链路有别。"
+  },
+  {
+    "date": "2026-10-09",
+    "title": "连续扫描单光子激光雷达在约 3 km 外辨认建筑立面",
+    "original": "Poisson Three-Dimensional Inversion for Long-Range Single-Photon LiDAR from Motion–Acquisition-Decoupled Observations",
+    "source": "Photonics",
+    "kind": "期刊论文",
+    "evidence": "外场试验",
+    "summary": "团队让扫描与光子计数共用时间基准，并按时间戳将光子重新对应到扫描轨迹。相同采样条件下，单个有效空间样本的平均采集时间缩短 27.8%。另一次约 3 km 的建筑实验可辨认立面局部开口。",
+    "url": "https://doi.org/10.3390/photonics13100945",
+    "doi": "10.3390/photonics13100945",
+    "institutions": [
+      "国防科技大学"
+    ],
+    "tags": [
+      "长距离测距",
+      "时间戳",
+      "连续扫描"
+    ],
+    "topic": "LIDAR",
+    "connection": "扫描轨迹与到达时刻的对应关系也影响动态目标激光测距的回波归属。"
+  },
+  {
+    "date": "2026-04-27",
+    "title": "首光子触发带来的测距偏差如何随回波强度变化？",
+    "original": "Optimization of a Range Walk Error Correction for Underwater Photon Counting LiDAR Under Low-Photon Conditions",
+    "source": "Photonics",
+    "kind": "期刊论文",
+    "evidence": "地面实验",
+    "summary": "团队研究低光子条件下首个探测事件对测距的影响，将门内背景纳入模型，再以参考平面标定。清水槽内 9.11 m 处的实验中，校正后平均绝对误差从 39.205 mm 降至 2.130 mm。",
+    "url": "https://doi.org/10.3390/photonics13050427",
+    "doi": "10.3390/photonics13050427",
+    "institutions": [
+      "国防科技大学"
+    ],
+    "tags": [
+      "首光子效应",
+      "距离偏差",
+      "光子计数"
+    ],
+    "topic": "LIDAR",
+    "connection": "SLR 的首光子时间偏差也与回波强度有关，水槽标定参数只适用于对应实验条件。"
+  },
+  {
+    "date": "2026-09-04",
+    "title": "哈尔滨工业大学按距离随时间的变化轨迹累积弱回波",
+    "original": "Trajectory-Guided Photon Accumulation for Photon-Efficient LiDAR Remote Sensing in Low-SBR Dynamic Scenes",
+    "source": "Remote Sensing",
+    "kind": "期刊论文",
+    "evidence": "实测与仿真",
+    "summary": "目标沿视线运动时，固定距离区间内的光子累积会使回波峰展宽。研究人员对 1064 nm 阵列激光雷达的光子进行轨迹对齐，在由实测序列构造的 19 组低信背比样例中，平均误报率为 0.33%。",
+    "url": "https://doi.org/10.3390/rs18173007",
+    "doi": "10.3390/rs18173007",
+    "institutions": [
+      "哈尔滨工业大学"
+    ],
+    "tags": [
+      "距离迁移",
+      "轨迹拟合",
+      "弱回波"
+    ],
+    "topic": "LIDAR",
+    "connection": "碎片激光测距也需在目标距离快速变化时辨认光子轨迹。"
+  },
+  {
+    "date": "2026-07-03",
+    "title": "中国中南部 18 个站点检验 ICESat-2 地面高程产品",
+    "original": "Comprehensive Validation of ICESat-2 ATL08 Terrain Height Product Using High-Resolution DSM: A Multi-Site Study in Central-South China",
+    "source": "Remote Sensing",
+    "kind": "期刊论文",
+    "evidence": "实测分析",
+    "summary": "研究利用高分辨率数字表面模型，在中国中南部 18 个区域选取 949 个有效检核点。ICESat-2 的 ATL08 地面高程产品各站均方根误差平均为 3.318 m，平原与山区的表现差异明显。",
+    "url": "https://doi.org/10.3390/rs18132160",
+    "doi": "10.3390/rs18132160",
+    "institutions": [
+      "China Construction Huxiang Design Co., Ltd."
+    ],
+    "tags": [
+      "ICESat-2",
+      "星载激光测高",
+      "高程检核"
+    ],
+    "topic": "LIDAR",
+    "connection": "独立参考面可检验激光测高产品，地形导致的高程误差要与仪器测距误差区分。"
+  },
+  {
+    "date": "2026-09-15",
+    "title": "ICESat-2 与 CALIPSO 的 9289 次交会观测如何比较云和气溶胶？",
+    "original": "Cross-Validation of Collocated ICESat-2 and CALIPSO Cloud-Aerosol Discrimination",
+    "source": "Remote Sensing",
+    "kind": "期刊论文",
+    "evidence": "实测分析",
+    "summary": "团队匹配 2018 年 10 月至 2023 年 6 月两颗卫星的 9289 次观测。缩小沿轨比较窗口后，云和气溶胶分类的一致性提高。两星过境时间差在 10 分钟以内时，一致性随时间差的变化较弱。",
+    "url": "https://doi.org/10.3390/rs18183167",
+    "doi": "10.3390/rs18183167",
+    "institutions": [
+      "爱荷华大学",
+      "马里兰大学"
+    ],
+    "tags": [
+      "ICESat-2",
+      "CALIPSO",
+      "云层识别"
+    ],
+    "topic": "LIDAR",
+    "connection": "为 SLR 测站选择与卫星过境相匹配的云层和气溶胶观测提供参考。"
+  },
+  {
+    "date": "2026-11-12",
+    "title": "米兰理工大学实测 32 通道单光子计时模块",
+    "original": "A Compact 32-Channel TCSPC and Time-Tagging Module Supporting Multiple SPAD Array Technologies and Geometries",
+    "source": "Sensors",
+    "kind": "期刊论文",
+    "evidence": "地面实验",
+    "summary": "同一台计时模块支持两种探测阵列。接入 32×1 定制阵列和 8×8 商用阵列时，系统计时响应的平均半高全宽分别为 68.66 ps 和 97.99 ps。论文还单独报告了计时电路的性能。",
+    "url": "https://doi.org/10.3390/s26227147",
+    "doi": "10.3390/s26227147",
+    "institutions": [
+      "米兰理工大学"
+    ],
+    "tags": [
+      "SPAD",
+      "TCSPC",
+      "时间标记"
+    ],
+    "topic": "LIDAR",
+    "connection": "SLR 计时链评估需要区分电子学的时间分箱宽度与接入探测器后的系统响应。"
+  },
+  {
+    "date": "2026-10-13",
+    "title": "浙江团队用连续光源标定硅单光子探测器计数非线性",
+    "original": "A Practical Calibration Method for Correcting Count-Rate Nonlinearity in Free-Running Silicon SPADs",
+    "source": "Photonics",
+    "kind": "期刊论文",
+    "evidence": "地面实验",
+    "summary": "研究人员将死时间、恢复过程和后脉冲纳入统一模型。在一款商用硅单光子探测器上，计数率覆盖 550 kHz 至 30 MHz，模型预测与厂商校正因子之间的平均绝对百分比误差为 2.74%。",
+    "url": "https://doi.org/10.3390/photonics13100958",
+    "doi": "10.3390/photonics13100958",
+    "institutions": [
+      "浙江水利水电学院",
+      "中国计量大学"
+    ],
+    "tags": [
+      "SPAD",
+      "死时间",
+      "后脉冲"
+    ],
+    "topic": "LIDAR",
+    "connection": "在高背景或强回波条件下，SLR 观测的光子计数也可能偏离线性响应。"
+  },
+  {
+    "date": "2026-08-13",
+    "title": "CALIOP 实测揭示太阳背景对 532 nm 偏振标定的影响",
+    "original": "Polarization calibration of spaceborne lidar using dense cirrus–scattered solar background with molecular scattering correction",
+    "source": "Atmospheric Measurement Techniques",
+    "kind": "期刊论文",
+    "evidence": "实测与仿真",
+    "summary": "利用厚冰云散射的日光进行偏振标定时，云层上方空气分子的散射会改变背景光偏振状态。团队通过 CALIOP 实测确认，532 nm 波段日间偏差约为 1%，辐射传输模型可以修正这项偏差。",
+    "url": "https://doi.org/10.5194/amt-19-5325-2026",
+    "doi": "10.5194/amt-19-5325-2026",
+    "institutions": [
+      "美国航天局兰利研究中心",
+      "马里兰大学"
+    ],
+    "tags": [
+      "CALIOP",
+      "日间观测",
+      "分子散射"
+    ],
+    "topic": "LIDAR",
+    "connection": "与日间 SLR 的 532 nm 背景光分析相关，文中的百分比指偏振标定偏差。"
+  },
+  {
+    "date": "2026-06-12",
+    "title": "七组星地同步观测检验 EarthCARE 激光雷达廓线",
+    "original": "Validation of EarthCARE/ATLID aerosol profiling products with ground-based PollyNET lidars – case studies",
+    "source": "Atmospheric Measurement Techniques",
+    "kind": "期刊论文",
+    "evidence": "实测分析",
+    "summary": "团队选择欧洲、中亚等地七组星地仪器观测同一大气场景的案例。星载 ATLID 给出的消光和后向散射廓线在多数情形下与地面观测吻合，但粒子层与洁净空气交界处的反演容易出现偏差。",
+    "url": "https://doi.org/10.5194/amt-19-3831-2026",
+    "doi": "10.5194/amt-19-3831-2026",
+    "institutions": [
+      "莱布尼茨对流层研究所"
+    ],
+    "tags": [
+      "EarthCARE",
+      "透过率",
+      "星地比对"
+    ],
+    "topic": "LIDAR",
+    "connection": "星地激光链路的透过率估算需要考虑气溶胶分层及层边界的不确定性。"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "桂林理工大学用四处森林数据检验 ICESat-2 昼夜光子去噪",
+    "original": "Robust Denoising and Canopy-Terrain Retrieval of ICESat-2 Forest Photon Point Clouds Under Complex Observation Conditions via a Local–Global Hybrid Attention Transformer",
+    "source": "Remote Sensing",
+    "kind": "期刊论文",
+    "evidence": "实测分析",
+    "summary": "团队结合局部窗口和长距离地形信息，将 ICESat-2 的光子分为地面、树冠与噪声三类。以四个森林站点的机载激光雷达数据为参考，昼夜和强弱波束的四种组合中，地面高程误差均低于原 ATL08 产品。",
+    "url": "https://doi.org/10.3390/rs18244300",
+    "doi": "10.3390/rs18244300",
+    "institutions": [
+      "桂林理工大学"
+    ],
+    "tags": [
+      "ICESat-2",
+      "光子去噪",
+      "昼夜对比"
+    ],
+    "topic": "LIDAR",
+    "connection": "不同背景与信号强度组合下的光子分类验证方法也适用于弱回波筛选评估。"
+  },
+  {
+    "date": "2026-06-29",
+    "title": "单束扫描能否让星载测高的沿轨与横轨分辨率接近？",
+    "original": "Analysis of a Scanned, Single Beam, Spaceborne Topographic Lidar Providing Equally High Alongtrack and Crosstrack Resolution",
+    "source": "Photonics",
+    "kind": "期刊论文",
+    "evidence": "方案分析",
+    "summary": "John Degnan 分析了单光束扫描与 14×14 单光子探测阵列结合的星载测高方案。按不同太阳背景估算，每个脉冲可得到 100 至 196 个地形测量值，论文讨论了扫描和收发视场同步条件。",
+    "url": "https://doi.org/10.3390/photonics13070631",
+    "doi": "10.3390/photonics13070631",
+    "institutions": [],
+    "tags": [
+      "星载激光测高",
+      "单光子阵列",
+      "视场"
+    ],
+    "topic": "LIDAR",
+    "connection": "星载扫描与地基 SLR 均涉及收发方向随光行时间变化的补偿问题。"
+  },
+  {
+    "date": "2026-11-02",
+    "title": "国际空间站与两座地面站交叉检验 ATLID 平流层消光廓线",
+    "original": "Validation of ATLID stratospheric aerosol retrievals using SAGE III/ISS and ground-based lidar observations",
+    "source": "Atmospheric Measurement Techniques",
+    "kind": "期刊论文",
+    "evidence": "实测分析",
+    "summary": "团队用国际空间站 SAGE III 及两座地基激光雷达的配对观测，验证 EarthCARE 的平流层气溶胶反演。以空间站结果为参照，消光系数相对差的中位数为 −2.2%，日间离散程度大于夜间。",
+    "url": "https://doi.org/10.5194/amt-19-6957-2026",
+    "doi": "10.5194/amt-19-6957-2026",
+    "institutions": [
+      "法国国家科学研究中心",
+      "美国喷气推进实验室"
+    ],
+    "tags": [
+      "EarthCARE",
+      "平流层",
+      "星地比对"
+    ],
+    "topic": "LIDAR",
+    "connection": "评估 SLR 大气衰减时，应区分消光估计的系统偏差与日夜随机波动。"
+  },
+  {
+    "date": "2026-01-29",
+    "title": "日本团队评估从星载激光回波区分气溶胶层与云层的方法",
+    "original": "Algorithms to retrieve aerosol optical properties using lidar measurements on board the EarthCARE satellite",
+    "source": "Atmospheric Measurement Techniques",
+    "kind": "期刊论文",
+    "evidence": "仿真研究",
+    "summary": "研究人员为 EarthCARE 的 355 nm 激光雷达开发大气分层和光学参数反演算法。利用加入真实感噪声的模拟数据检验时，云层和气溶胶层的误识别比例约为 10%，文中还比较了消光系数等参数的误差。",
+    "url": "https://doi.org/10.5194/amt-19-729-2026",
+    "doi": "10.5194/amt-19-729-2026",
+    "institutions": [
+      "日本国立环境研究所",
+      "日本气象厅气象研究所"
+    ],
+    "tags": [
+      "EarthCARE",
+      "云层识别",
+      "大气衰减"
+    ],
+    "topic": "LIDAR",
+    "connection": "云与气溶胶分类有助于解释 SLR 星地激光信号的衰减及观测中断。"
+  },
+  {
+    "date": "2026-11-11",
+    "title": "高光子通量下，如何加快单光子测距直方图校正？",
+    "original": "Quadratic-Time Markov Chain Histogram Correction for High-Flux Single-Photon Lidar",
+    "source": "Photonics",
+    "kind": "期刊论文",
+    "evidence": "算法验证",
+    "summary": "研究将马尔可夫链校正中的矩阵元素计算改为前缀和查询。在相同内存布局和四个工作进程下，八级概率分布测试的矩阵构建时间从 6.23 s 降至 1.42 s，保持原校正模型不变。",
+    "url": "https://doi.org/10.3390/photonics13111067",
+    "doi": "10.3390/photonics13111067",
+    "institutions": [
+      "火箭军工程大学"
+    ],
+    "tags": [
+      "死时间",
+      "直方图校正",
+      "光子计数"
+    ],
+    "topic": "LIDAR",
+    "connection": "可用于研究强回波时探测死时间造成的到达时刻分布畸变及其处理开销。"
+  }
+]

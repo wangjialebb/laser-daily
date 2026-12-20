@@ -345,5 +345,204 @@
     "source": "https://www.esa.int/ESA_Multimedia/Images/2022/02/The_IZN-1_laser_ranging_station_in_Tenerife_is_the_first_of_its_kind",
     "license": "ESA Standard Licence",
     "licenseUrl": "https://www.esa.int/pl/terms-and-conditions/terms-and-conditions-for-images-and-videos"
+  },
+  {
+    "name": "lidar-p-4",
+    "key": "https://doi.org/10.1038/s41467-026-68589-9",
+    "image": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41467-026-68589-9/MediaObjects/41467_2026_68589_Fig1_HTML.png",
+    "caption": "光频随时间变化的激光测距实验装置。",
+    "credit": "Weijie Nie 等，2026，图 1",
+    "source": "https://www.nature.com/articles/s41467-026-68589-9",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "lidar-p-6",
+    "key": "https://doi.org/10.3390/photonics13100945",
+    "image": "https://mdpi-res.com/photonics/photonics-13-00945/article_deploy/html/images/photonics-13-00945-g001-550.jpg",
+    "caption": "连续扫描单光子激光雷达实物、光路和信号流程。",
+    "credit": "Tong Xue 等，2026，图 1",
+    "source": "https://www.mdpi.com/2304-6732/13/10/945",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "lidar-p-7",
+    "key": "https://doi.org/10.3390/photonics13050427",
+    "image": "https://mdpi-res.com/photonics/photonics-13-00427/article_deploy/html/images/photonics-13-00427-g001-550.jpg",
+    "caption": "水下光子计数激光测距的实验光路与计时系统。",
+    "credit": "Zunhui Wang 等，2026，图 1",
+    "source": "https://www.mdpi.com/2304-6732/13/5/427",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "lidar-p-8",
+    "key": "https://doi.org/10.3390/rs18173007",
+    "image": "https://mdpi-res.com/remotesensing/remotesensing-18-03007/article_deploy/html/images/remotesensing-18-03007-g001-550.jpg",
+    "caption": "固定距离区间累积会展宽运动目标的回波，沿轨迹累积可让回波重新集中。",
+    "credit": "Rui He 等，2026，图 1",
+    "source": "https://www.mdpi.com/2072-4292/18/17/3007",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "lidar-p-11",
+    "key": "https://doi.org/10.3390/rs18183167",
+    "image": "https://mdpi-res.com/remotesensing/remotesensing-18-03167/article_deploy/html/images/remotesensing-18-03167-g001-550.jpg",
+    "caption": "ATLAS 与 CALIOP 过境时间相差不超过 10 分钟的轨迹交点分布。",
+    "credit": "Chase A. Fuller 等，2026，图 1",
+    "source": "https://www.mdpi.com/2072-4292/18/18/3167",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "lidar-p-12",
+    "key": "https://doi.org/10.3390/s26227147",
+    "image": "https://mdpi-res.com/sensors/sensors-26-07147/article_deploy/html/images/sensors-26-07147-g001-550.jpg",
+    "caption": "探测头、并行计时与数据读出模块的连接关系。",
+    "credit": "Piergiorgio Daniele 等，2026，图 1",
+    "source": "https://www.mdpi.com/1424-8220/26/22/7147",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "lidar-p-13",
+    "key": "https://doi.org/10.3390/photonics13100958",
+    "image": "https://mdpi-res.com/photonics/photonics-13-00958/article_deploy/html/images/photonics-13-00958-g001-550.jpg",
+    "caption": "单次探测事件后，探测效率随时间的恢复过程。",
+    "credit": "Youbo Hu 等，2026，图 1",
+    "source": "https://www.mdpi.com/2304-6732/13/10/958",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "lidar-p-15",
+    "key": "https://doi.org/10.5194/amt-19-5325-2026",
+    "image": "https://amt.copernicus.org/articles/19/5325/2026/amt-19-5325-2026-f01.png",
+    "caption": "太阳、散射层与星载激光雷达之间的角度关系。",
+    "credit": "Zhaoyan Liu 等，2026，图 1",
+    "source": "https://amt.copernicus.org/articles/19/5325/2026/",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "lidar-p-16",
+    "key": "https://doi.org/10.5194/amt-19-3831-2026",
+    "image": "https://amt.copernicus.org/articles/19/3831/2026/amt-19-3831-2026-f04-high-res.png",
+    "caption": "佛得角明德卢地面激光雷达观测的云与气溶胶分类。",
+    "credit": "Holger Baars 等，2026，图 4",
+    "source": "https://amt.copernicus.org/articles/19/3831/2026/amt-19-3831-2026.html",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "lidar-p-21",
+    "key": "https://doi.org/10.5194/amt-19-6957-2026",
+    "image": "https://amt.copernicus.org/articles/19/6957/2026/amt-19-6957-2026-f01.png",
+    "caption": "ATLID 与国际空间站 SAGE III 的消光系数对比。",
+    "credit": "Eddy Poncet 等，2026，图 1",
+    "source": "https://amt.copernicus.org/articles/19/6957/2026/",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "lidar-p-22",
+    "key": "https://doi.org/10.5194/amt-19-729-2026",
+    "image": "https://amt.copernicus.org/articles/19/729/2026/amt-19-729-2026-f01.png",
+    "caption": "ATLID 从一级观测数据生成二级气溶胶产品的流程。",
+    "credit": "Tomoaki Nishizawa 等，2026，图 1",
+    "source": "https://amt.copernicus.org/articles/19/729/2026/",
+    "license": "CC BY 4.0"
+  },
+  {
+    "key": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/authorisation-paves-the-way-for-aeolus-2-wind-mission",
+    "name": "lidar-s-0",
+    "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2025/07/esa_authorises_airbus_to_begin_aeolus-2_development/27359992-1-eng-GB/396485/image-thumb__396485__fit_medium/ESA_authorises_Airbus_to_begin_Aeolus-2_development.2b132458.webp",
+    "caption": "欧空局授权空客启动 Aeolus-2 研制。",
+    "credit": "© ESA，2026",
+    "source": "https://www.esa.int/ESA_Multimedia/Images/2025/07/ESA_authorises_Airbus_to_begin_Aeolus-2_development",
+    "license": "ESA Standard Licence",
+    "licenseUrl": "https://www.esa.int/pl/terms-and-conditions/terms-and-conditions-for-images-and-videos"
+  },
+  {
+    "key": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/earthcare-s-view-of-volcanic-plume-boosts-air-safety",
+    "name": "lidar-s-9",
+    "image": "https://media.esa.int/global/public/common/image/2026/10/earthcare-distinguishes-volcanic-aerosols.jpg?dl=",
+    "caption": "EarthCARE 联合观测的火山气溶胶垂直分层及光学遮挡区。",
+    "credit": "ESA (contains modified Copernicus Sentinel data (2026), modified by ESA)",
+    "source": "https://www.esa.int/media/about-us/directorates/earth-observation-programmes/futureeo/earthcare/earthcare-distinguishes-volcanic-aerosols",
+    "license": "ESA Standard Licence",
+    "licenseUrl": "https://www.esa.int/pl/terms-and-conditions/terms-and-conditions-for-images-and-videos"
+  },
+  {
+    "key": "https://www.nasa.gov/missions/artemis/artemis-2/nasa-laser-terminal-enhances-views-during-artemis-ii-mission/",
+    "name": "lidar-s-13",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a014300/a014365/P305-LunarFlyBy-Wide_w_Lasercomm-00001_print.jpg",
+    "caption": "猎户座飞船 O2O 光学通信终端的绕月通信示意动画截图。",
+    "credit": "NASA SVS / Walt Feimer、Alex Bodnar",
+    "source": "https://science.nasa.gov/svs/nasas-laser-communications-to-the-space-station-and-beyond/",
+    "license": "NASA",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "key": "https://science.nasa.gov/svs/global-views-of-icesat-2-data/",
+    "name": "lidar-s-1",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005616/icesat2_global_data-04340_preview.jpg",
+    "caption": "ICESat-2 全球多类测高数据的叠加展示。",
+    "credit": "NASA SVS / Kel Elkins",
+    "source": "https://science.nasa.gov/svs/global-views-of-icesat-2-data/",
+    "license": "NASA",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "key": "https://nsidc.org/data/user-resources/data-announcements/user-notice-variable-subsetting-now-available-select-atlasicesat-2-data-sets",
+    "name": "lidar-s-4",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005616/icesat2_global_data-04660_preview.jpg",
+    "caption": "沿卫星轨迹分布的 ICESat-2 大气云层产品示例。",
+    "credit": "NASA SVS / Kel Elkins",
+    "source": "https://science.nasa.gov/svs/global-views-of-icesat-2-data/",
+    "license": "NASA",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "key": "https://nsidc.org/data/user-resources/data-announcements/new-data-set-release-atlasicesat-2-l2a-global-geolocated-photon-data-low-latency-version-7",
+    "name": "lidar-s-3",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a030900/a030987/ICESat-2_diagram_print.jpg",
+    "caption": "ICESat-2 卫星和仪器布局示意图。",
+    "credit": "NASA SVS / Sally Bensusen",
+    "source": "https://science.nasa.gov/svs/icesat-2-overview-2/",
+    "license": "NASA",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "key": "https://nsidc.org/data/user-resources/data-announcements/new-data-set-release-atlasicesat-2-atl02-linear-impulse-response-version-1",
+    "name": "lidar-s-26",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a011700/a011726/Timing_still_print.jpg",
+    "caption": "NASA 对 ATLAS 激光测高计时环节的动画示意。",
+    "credit": "NASA SVS / Adriana Manrique Gutierrez",
+    "source": "https://science.nasa.gov/svs/atlas-laser-focus/",
+    "license": "NASA",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "key": "https://forum.earthdata.nasa.gov/viewtopic.php?t=7917",
+    "name": "lidar-s-39",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a003300/a003366/CALIPSOwideView-6x-0394.jpg",
+    "caption": "CALIPSO 于 2006 年 6 月 15 日获取的亚洲上空后向散射廓线。",
+    "credit": "NASA SVS / Cindy Starr",
+    "source": "https://science.nasa.gov/svs/calipso-profile-over-china-india-and-bhutan/",
+    "license": "NASA",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "key": "https://forum.earthdata.nasa.gov/viewtopic.php?t=8026",
+    "name": "lidar-s-6",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013100/a013114/GEDI_on_ISS_print.jpg",
+    "caption": "国际空间站上的 GEDI 载荷位置示意图。",
+    "credit": "NASA SVS / Lisa Poje、Walt Feimer",
+    "source": "https://science.nasa.gov/svs/gedi-overview/",
+    "license": "NASA",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "key": "https://nsidc.org/data/user-resources/data-announcements/new-version-release-atlasicesat-2-l3a-along-track-coastal-and-nearshore-bathymetry-version-3",
+    "name": "lidar-s-14",
+    "image": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a010000/a013700/a013779/hiddentalentsthumb_print.jpg",
+    "caption": "NASA 介绍 ICESat-2 测深等扩展观测用途的任务配图。",
+    "credit": "NASA SVS / Ryan Fitzgibbons",
+    "source": "https://science.nasa.gov/svs/nasas-icesat-2-looks-beyond-the-icy-poles/",
+    "license": "NASA",
+    "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
   }
 ]

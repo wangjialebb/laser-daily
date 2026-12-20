@@ -11,6 +11,8 @@ from xml.etree import ElementTree as ET
 
 # Direct publisher feeds. ESA migrated from /rssfeed/ to /rss/ in 2026.
 FEEDS = {
+    "EOS 项目公告":"https://eos-aus.com/feed/",
+    "MBDA 项目公告":"https://newsroom.mbda-systems.com/feed/?lang=en",
     "NASA 新闻": "https://www.nasa.gov/feed/",
     "NASA Science": "https://science.nasa.gov/feed/",
     "NASA JPL": "https://www.jpl.nasa.gov/feeds/news/",

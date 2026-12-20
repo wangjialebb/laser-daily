@@ -56,6 +56,20 @@ def decorate(records,data):
           "extra charts",sum("extraPicture" in x for x in records),
           "distinct pictures",len({x['picture']['preview'] for x in records}))
     print("Views: timeline entries",[x['title'][:18] for x in records if x['picture']['kind']=='timeline'][:20])
+    # Only suggest a link if both entries share a specific observation technique.
+    motifs=[r'IZN-1|Izaña|伊萨尼亚',r'丽江|高美古',r'空间碎片|非合作目标',r'单光子|光子计数',r'超导|SNSPD',
+            r'时间标定|计时|时间偏差|系统延迟',r'湍流|大气闪烁|自适应光学',r'白天|日间|昼夜|太阳背景',
+            r'激光测高|地形|高程',r'夜间|背景光|弱回波',r'光学跟踪|目标捕获|视轴|指向']
+    base=[r for r in records if r['topic'] in ('SLR','SDLR','LTT') and r['kind']!='观测报告']
+    def links(x):
+        words=' '.join([x['title'],x['summary'],x.get('connection',''),*x['tags']])
+        return {i for i,m in enumerate(motifs) if re.search(m,words,re.I)}
+    related=[(r,links(r)) for r in base]
+    for x in records:
+        if not x.get('connection') or x['topic']=='HEL': continue
+        tags=links(x)
+        score,ident=max(((sum((len(motifs)-i) for i in tags & terms),r['id']) for r,terms in related),default=(0,None))
+        if score:x['companion']=ident
     stations=load("stations")
     for st in stations:
         st["ids"]=[x['id'] for x in records if x['url'] in st['keys']]

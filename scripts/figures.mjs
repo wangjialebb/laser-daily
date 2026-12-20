@@ -9,7 +9,7 @@ if(existsSync('archive.json')){
        if(x.open_figure)list.push(x.open_figure);
    }
 }
-const hosts=new Set(['media.springernature.com','www.nasa.gov','images-assets.nasa.gov','mdpi-res.com','www.ga.gov.au',...['essd','angeo','amt','gmd','se','gi','adgeo','egusphere','epsd'].map(j=>j+'.copernicus.org'),'assets.science.nasa.gov','www.esa.int']);
+const hosts=new Set(['media.esa.int','media.springernature.com','www.nasa.gov','images-assets.nasa.gov','mdpi-res.com','www.ga.gov.au',...['essd','angeo','amt','gmd','se','gi','adgeo','egusphere','epsd'].map(j=>j+'.copernicus.org'),'assets.science.nasa.gov','www.esa.int']);
 async function preview(item) {
    if(!/^[a-z0-9-]+$/.test(item.name))return;
    const file=path+item.name+'.jpg';
@@ -34,7 +34,7 @@ if(!existsSync(path+'cover.jpg'))await sharp("docs/observatory.jpg").resize({wid
 for(let n=0;n<list.length;n+=2)await Promise.all(list.slice(n,n+2).map(preview));
 
 
-for (const sheet of 'abcdef') {
+for (const sheet of 'abcdefgh') {
    const file='art/sheet-'+sheet+'.jpg';
    const n=sheet==='f'?3:4;
    if (!existsSync(file))continue;

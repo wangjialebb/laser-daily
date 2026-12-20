@@ -2,10 +2,12 @@
 import re, json, sys, subprocess
 from pathlib import Path
 
-LABELS={
+import applications
+LABELS={**applications.LABELS,
   "SLR":"卫星激光测距","LTT":"激光时频传递","SDLR":"空间碎片激光测距"
 }
 AGENCIES={
+  "英国政府公告":"英国政府","EOS 项目公告":"澳大利亚 EOS","MBDA 项目公告":"MBDA",
   "NASA 新闻":"美国航天局","JPL PO.DAAC":"美国喷气推进实验室 · 海洋与水文数据中心",
   "NASA Science":"美国航天局科学任务部","NASA JPL":"美国喷气推进实验室","ESA":"欧洲空间局",
   "ESA Earth Observation":"欧洲空间局 · 地球观测","ESA Human Spaceflight":"欧洲空间局 · 载人航天",

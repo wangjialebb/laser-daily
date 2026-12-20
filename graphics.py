@@ -9,7 +9,7 @@ _TEAL="#006F68"
 _AMBER="#C38731"
 _SILVER="#506779"
 _LINE="#D5DCD7"
-_TOPICS={"SLR":"卫星激光测距","SDLR":"碎片激光测距","LTT":"激光时频传递"}
+_TOPICS={"SLR":"卫星激光测距","SDLR":"碎片激光测距","LTT":"激光时频传递","LIDAR":"激光雷达与测高","OPTICAL":"空间光通信与跟踪","HEL":"高能激光与激光武器"}
 
 def _width(s):
     return sum(1 if eaw(c) in ("W","F") else .33 if c in " .,i:jl'|" else .65 if c.isdigit() else .73 for c in s)

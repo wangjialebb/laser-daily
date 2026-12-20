@@ -443,5 +443,140 @@
     "key": "https://doi.org/10.1088/2515-7647/ae2daa",
     "name": "art-f8",
     "caption": "实验室多普勒模拟装置"
+  },
+  {
+    "name": "art-g0",
+    "key": "https://www.rheinmetall.com/en/media/news-watch/news/2026/01/2026-01-05-rheinmetall-and-mbda-establish-laser-joint-venture",
+    "caption": "海上试验平台停靠港口"
+  },
+  {
+    "name": "art-g1",
+    "key": "https://newsroom.mbda-systems.com/baainbw-commissions-mbda-and-rheinmetall-to-develop-a-laser-weapon-system-for-the-german-navy/?lang=en",
+    "caption": "舰上光学观测设备"
+  },
+  {
+    "name": "art-g2",
+    "key": "https://mod.gov.il/en/press-releases/press-room/israel-mod-and-rafael-deliver-first-operational-high-power-laser-system-iron-beam-to-the-idf",
+    "caption": "干燥地区的光电观测设备"
+  },
+  {
+    "name": "art-g3",
+    "key": "https://www.nrl.navy.mil/ppd/Article/4518270/nrl-demonstrates-dual-use-laser-system-for-power-beaming-and-counter-uas-operat/",
+    "caption": "野外光伏接收装置"
+  },
+  {
+    "name": "art-g4",
+    "key": "https://eos-aus.com/news/eos-opens-singapore-facility-to-scale-high-energy-laser-manufacturing/",
+    "caption": "光学集成实验室"
+  },
+  {
+    "name": "art-g5",
+    "key": "https://eos-aus.com/news/eos-signs-letter-of-intent-with-netherlands-ministry-of-defence-for-high-energy-laser-weapon-technology/",
+    "caption": "荷兰港区与工业设施"
+  },
+  {
+    "name": "art-g6",
+    "key": "https://www.esa.int/cs/media/moving-space-debris-out-of-the-way-with-omlet",
+    "caption": "地球轨道上的非合作目标"
+  },
+  {
+    "name": "art-g7",
+    "key": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-27/38690/",
+    "caption": "精密光学反射镜"
+  },
+  {
+    "name": "art-h0",
+    "key": "https://faculty.sdu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbnewsid=126971&wbtreeid=1101",
+    "caption": "光学相位测量实验平台"
+  },
+  {
+    "name": "art-h1",
+    "key": "https://slab.nju.edu.cn/newsdetail.aspx?id=449",
+    "caption": "激光偏振测量与旋转靶"
+  },
+  {
+    "name": "art-h2",
+    "key": "https://www.ynao.cas.cn/xwzx/xshd/202610/t20261012_8291720.html",
+    "caption": "轨道上翻转的碎片"
+  },
+  {
+    "name": "art-h3",
+    "key": "https://hf.cas.cn/kxyj/kyjz/202606/t20260608_8218934.html",
+    "caption": "脉冲激光器环境试验"
+  },
+  {
+    "name": "art-h4",
+    "key": "https://www.esa.int/articles/about-us/directorates/operations/laser-links-esa-s-scylight-and-ops-join-forces-to-advance-space-communications",
+    "caption": "特内里费岛山顶激光测距站"
+  },
+  {
+    "name": "art-h5",
+    "key": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+    "caption": "小行星附近的深空探测器"
+  },
+  {
+    "name": "art-h6",
+    "key": "https://www.esa.int/articles/cubesat-achieves-challenging-laser-link-to-ground",
+    "caption": "地中海上空的立方星"
+  },
+  {
+    "name": "art-h7",
+    "key": "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/nasas-casALS-instrument-bridges-gaps-in-3d-maps-of-earths-surface/",
+    "caption": "机载激光雷达测绘"
+  },
+  {
+    "name": "art-h8",
+    "key": "https://hesto.smce.nasa.gov/2026/09/10/smallsat-compatible-space-debris-detection-lidar/",
+    "caption": "地面试验舱与光学探测器"
+  },
+  {
+    "name": "art-h9",
+    "key": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Ground_station_in_Chile_ready_to_connect_to_space_via_laser",
+    "caption": "智利的光学地面站"
+  },
+  {
+    "name": "art-h10",
+    "key": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/World-first_gigabit-per-second_laser_link_between_aircraft_and_geostationary_satellite",
+    "caption": "机载光通信终端"
+  },
+  {
+    "name": "art-h11",
+    "key": "https://www.cas.cn/yx/202612/t20261203_5125596.shtml",
+    "caption": "地面光通信试验场"
+  },
+  {
+    "name": "art-h12",
+    "key": "https://doi.org/10.1364/OE.589372",
+    "caption": "低轨卫星下行链路的大气条件"
+  },
+  {
+    "name": "art-h13",
+    "key": "https://doi.org/10.1364/OE.584339",
+    "caption": "微透镜阵列与波前传感器"
+  },
+  {
+    "name": "art-h14",
+    "key": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/secure-connectivity/artes/optical-and-quantum-communications-scylight/esa-begins-next-phase-of-fibre-in-the-sky-optical-communications-project-with-canada",
+    "caption": "卫星间的光学链路"
+  },
+  {
+    "name": "art-g9",
+    "key": "https://www.cas.cn/syky/202612/t20261203_5125598.shtml",
+    "caption": "地基大气激光雷达观测"
+  },
+  {
+    "name": "art-g11",
+    "key": "https://www.aircas.cas.cn/dtxw/kydt/202610/t20261021_8296461.html",
+    "caption": "远距离单光子成像场景"
+  },
+  {
+    "name": "art-g14",
+    "key": "https://www.aircas.cas.cn/dtxw/kydt/202609/t20260924_8286797.html",
+    "caption": "林区上空的星载激光测高"
+  },
+  {
+    "name": "art-g12",
+    "key": "https://www.shb.cas.cn/kydt2024/kjjz2024/202604/t20260421_8189459.html",
+    "caption": "空间大气探测激光雷达"
   }
 ]

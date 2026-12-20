@@ -10,7 +10,7 @@ import collector as c
 import chinese
 
 ROOT=Path(__file__).resolve().parent
-TOPICS={"SLR":"卫星激光测距","SDLR":"碎片激光测距","LTT":"激光时频传递"}
+TOPICS={"SLR":"卫星激光测距","SDLR":"碎片激光测距","LTT":"激光时频传递","LIDAR":"激光雷达与测高","OPTICAL":"空间光通信与跟踪","HEL":"高能激光与激光武器"}
 CATS=["新闻","论文","实验","项目","观测报告"]
 FEED=ROOT/"archive.json"
 
@@ -20,12 +20,13 @@ def classes(r):
     if k=="观测报告": return ["观测报告"]
     cats=[]
     if k in ("机构动态","数据发布","新闻"): cats.append("新闻")
+    if e=="报告预告": return ["新闻"]
     if k in ("期刊论文","会议报告","预印本","技术报告","学位论文","会议摘要","研究述评"): cats.append("论文")
     if re.search(r"实测|观测实绩|在轨实验|实验室模拟|地面实验|现场实验|外场试验|地面试验|原理实验|在轨试验|实验验证|观测实验",e) or (e=="自动收录" and
        re.search(r"experimen|demonstrat|field trial|in.orbit test|first results|实测|首次观测|实验|试验",raw,re.I)
        and not re.search("simulation|simulated|仿真",raw,re.I)):
         cats.append("实验")
-    if re.search("项目|任务|在轨计划|工程进展|采购",e) or re.search("联测计划|拟验证|计划在|启动.+采购|OpSTAR",raw) or r["source"]=="EUROLAS SLR-Mail" or (e=="自动收录" and
+    if re.search("项目|任务|在轨计划|工程进展|采购|立项|研制|交付",e) or re.search("联测计划|拟验证|计划在|启动.+采购|OpSTAR",raw) or r["source"]=="EUROLAS SLR-Mail" or (e=="自动收录" and
        re.search(r"new mission|tracking (support|campaign)|commissioning|deploy(?:ed|ment)|launch of|投入运行|立项|组网|项目启动|发射成功|联测任务",raw,re.I)):
         cats.append("项目")
     return cats or ["新闻"]
@@ -44,7 +45,7 @@ def rows(data,day):
     out=[]
     for r in data["items"]:
         if not start<=r["date"]<=day: continue
-        row={k:r.get(k,"") for k in ("date","added","topic","source","original","summary","url","kind","evidence","tags")}
+        row={k:r.get(k,"") for k in ("date","added","topic","connection","source","original","summary","url","kind","evidence","tags")}
         row.update(title=title(r),cats=classes(r),channel=r.get("channel",""),
                    institutions=chinese.orgs(r),authors=r.get("authors",""),status_zh=r.get("status_zh",""),
                    doi=r.get("doi",""),source=chinese.AGENCIES.get(r["source"],r["source"]))
@@ -61,7 +62,7 @@ def link(x):
 def brief(records,day,stamp,quality):
     lines=["![空间激光研究日报 · 激光测距站示意图（AI 生成）](docs/observatory.jpg)","",f"**{day}**　{stamp}　{quality}","",
            "[新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)",""]
-    url="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/illustrated.ipynb"
+    url="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/applications.ipynb"
     if (ROOT/"app.txt").exists(): lines+=["[打开互动图册]("+(ROOT/"app.txt").read_text().strip()+")",""]
     if url: lines+=["[打开中文图文版]("+url+")",""]
     used=set()
@@ -115,7 +116,11 @@ def build(data,dt,preview=False):
     land=geo.read_text("utf-8") if geo.exists() else ""
     html=(ROOT/"template.html").read_text(encoding="utf-8").replace("@@LAND@@",land).replace("@@DATA@@",safe)
     (ROOT/"docs").mkdir(exist_ok=True)
-    (ROOT/"docs"/"latest.json").write_text(safe,encoding="utf-8")
+    (ROOT/"docs"/"applications.json").write_text(safe,encoding="utf-8")
+    # The immutable atlas-1 reader understands only the original three topics.
+    classic=dict(context,items=[r for r in records if r["topic"] in {"SLR","LTT","SDLR"}])
+    (ROOT/"docs"/"latest.json").write_text(json.dumps(classic,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
+    print("Views: by topic",{k:sum(x["topic"]==k for x in records) for k in TOPICS})
     (ROOT/"docs"/"index.html").write_text(html,encoding="utf-8")
     (ROOT/"README.md").write_text(brief(records,day,stamp,quality),encoding="utf-8")
 
@@ -188,7 +193,9 @@ def main():
     data=c.read(FEED)
     if args.render and data.get("checks"): dt=datetime.fromisoformat(data["checks"][0]["updated"])
     known={k:r for r in data["items"] for k in c.identifiers(r)}
-    for r in json.loads((ROOT/"initial.json").read_text("utf-8"))["items"]:
+    original=json.loads((ROOT/"initial.json").read_text("utf-8"))["items"]
+    applications=json.loads((ROOT/"applications.json").read_text("utf-8"))
+    for r in original+applications:
         ids=c.identifiers(r)
         previous=next((known[key] for key in sorted(ids) if key in known),None)
         if previous is not None:
@@ -200,7 +207,8 @@ def main():
                 known.update({key:previous for key in ids})
                 for key in ("to_translate","status_zh"):previous.pop(key,None)
         else:
-            r["added"]=""
+            r["added"]=dt.date().isoformat() if r.get("connection") else ""
+            if r.get("connection"): r["channel"]="专题整理"
             data["items"].append(r)
             known.update({key:r for key in ids})
     if not args.preview and not args.render:

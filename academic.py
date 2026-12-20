@@ -101,7 +101,8 @@ def arxiv(since, until, get):
                "optical time transfer", "optical two-way time",
                "free-space time-frequency transfer", "laser time-frequency transfer",
                "optical frequency transfer", "two-way optical time", "laser clock synchronization",
-               "laser tracking of space debris", "satellite laser range", "European Laser Timing")
+               "laser tracking of space debris", "satellite laser range", "European Laser Timing",
+               "single photon lidar","photon counting lidar","satellite laser communication","spaceborne laser altimetry")
     terms = " OR ".join(f'{field}:"{phrase}"' for phrase in phrases for field in ("ti", "abs"))
     params = {"search_query": f"({terms}) AND submittedDate:{stamp}",
               "sortBy": "submittedDate", "sortOrder": "descending", "max_results": 100}
