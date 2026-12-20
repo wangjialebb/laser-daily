@@ -58,10 +58,10 @@ def link(x):
     return f'[{md(x["title"])}]({url})'
 
 def brief(records,day,stamp,quality):
-    lines=["![空间激光研究日报](cover.svg)","",f"**{day}**　{stamp}　{quality}","",
+    lines=["![空间激光研究日报 · 激光测距站示意图（AI 生成）](docs/observatory.jpg)","",f"**{day}**　{stamp}　{quality}","",
            "[新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)",""]
-    url=reader_url()
-    if url: lines+=["[打开独立阅读版]("+url+")",""]
+    url="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/illustrated.ipynb"
+    if url: lines+=["[打开中文图文版]("+url+")",""]
     used=set()
     def section(label,subset,empty=""):
         if not subset and not empty and not label.startswith("近期"):return
@@ -105,6 +105,14 @@ def build(data,dt,preview=False):
        ("部分来源待更新" if ok else "本次未能更新，保留已有资料"))
     if not preview:
         quality=f"今日已检查 {len(ok)}/{len(c.SOURCES)} 个来源" if ok else quality
+    figures=json.loads((ROOT/"figures.json").read_text(encoding="utf-8"))
+    for x in records:
+        for fig in figures:
+            if fig["key"].lower() in (x["doi"].lower(),x["url"].lower(),x["url"].lower().removeprefix("https://doi.org/")):
+                file="figures/"+fig["name"]+".jpg"
+                if (ROOT/"docs"/file).exists():
+                    x["picture"]=dict(fig,preview=file)
+                break
     context=dict(items=records,day=day,stamp=stamp,preview=preview,quality=quality,sources=list(c.SOURCES),pending=pending,stats={k:data["state"].get(k,{}).get("last","") for k in c.SOURCES})
     safe=json.dumps(context,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c")
     html=(ROOT/"template.html").read_text(encoding="utf-8").replace("@@SKY@@",(ROOT/"night.svg").read_text(encoding="utf-8")).replace("@@DATA@@",safe)
