@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071936">
+<title>空间激光研究日报</title>
+<style>
+:root{--ink:#102441;--dim:#50627b;--cut:#dbe3ed;--blue:#1258ae;--sky:#f3f6fa}
+*{box-sizing:border-box}body{margin:0;background:var(--sky);font:16px/1.68 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);-webkit-text-size-adjust:100%}
+.wrap{width:min(calc(100% - 34px),920px);margin:auto}header{position:relative;overflow:hidden;background:#081831;color:white}header .wrap{padding:32px 0 35px;position:relative}
+.night{position:absolute;height:100%;width:max(100%,1115px);top:0;left:50%;transform:translateX(-50%)}
+header::after{position:absolute;inset:0;background:linear-gradient(90deg,#071a39a6,transparent 80%);content:""}header .wrap{z-index:1}header small{display:flex;align-items:center;gap:10px;letter-spacing:.16em;font-size:.78rem;color:#c0daff;font-weight:650}
+small i{display:inline-block;width:26px;height:2px;background:#66f7de}h1{font-family:ui-serif,"Songti SC",STSong,"SimSun",serif;letter-spacing:.045em;font-size:clamp(1.72rem,5vw,2.6rem);line-height:1.32;margin:10px 0}
+#issue{font-size:.94rem;color:#ebf5ff;font-variant-numeric:tabular-nums}
+nav{background:white;border-bottom:1px solid var(--cut);position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;justify-content:space-between;gap:8px}
+button,input{font:inherit;color:inherit}button{border:none;background:transparent;padding:0;cursor:pointer;touch-action:manipulation}
+nav button{height:54px;font-size:1rem;color:var(--dim);border-bottom:3px solid transparent;white-space:nowrap}
+nav button[aria-pressed=true]{border-color:var(--blue);color:var(--blue);font-weight:700}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:18px 0 5px}
+.filters button{background:white;color:#364f71;border:1px solid var(--cut);padding:6px 14px;border-radius:25px;font-size:.91rem;min-height:37px}
+.filters button[aria-pressed=true]{background:#133960;color:white;border-color:#133960}
+.filters input{margin-left:auto;max-width:240px;min-width:0;padding:7px 14px;background:#fff;border-radius:9px;border:1px solid var(--cut);appearance:none}
+h2{font-size:1.24rem;margin:20px 0 12px;display:flex;align-items:center;gap:9px;letter-spacing:.02em}h2 span{font-size:.875rem;font-weight:400;color:var(--dim)}
+article{padding:18px 22px 17px;background:#fff;border-radius:13px;border:1px solid #dfe6ee;margin:0 0 12px;box-shadow:0 3px 9px #1c447105;overflow-wrap:anywhere}
+.meta,.tail{display:flex;align-items:center;gap:9px;color:var(--dim);font-size:.875rem;line-height:1.55}
+.meta b{display:inline-flex;align-items:center;gap:6px;color:var(--signal);font-weight:600}
+.meta b:before{content:"";display:inline-block;background:currentColor;height:8px;width:8px;border-radius:50%}
+.meta time{margin-left:auto;font-variant-numeric:tabular-nums}
+.SLR{--signal:#145ea6}.SDLR{--signal:#a04d18}.LTT{--signal:#08766a}
+h3{margin:8px 0 6px;line-height:1.47;font-size:1.21rem;color:#0d2444;letter-spacing:.012em}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}article p{margin:0 0 13px;line-height:1.76;color:#364961}article details{margin-bottom:10px}
+.tail a{font-weight:650;color:var(--blue);white-space:nowrap;margin-left:auto;padding:5px 0}
+.tail span{overflow-wrap:anywhere}
+summary{cursor:pointer}article details,details p,footer,.note{color:var(--dim);font-size:.89rem}
+.note{margin:10px 0;line-height:1.65}.alert{background:#fff1d6;color:#674509;border-radius:9px;padding:8px 14px;margin-top:16px;font-size:.9rem}
+#more{border:1px solid #c8d6e7;color:var(--blue);padding:9px 16px;background:white;border-radius:10px;width:100%;margin:4px 0 14px}
+footer{border-top:1px solid var(--cut);margin-top:24px;padding:14px 0 34px;line-height:1.8}
+footer summary{font-weight:600;color:#314e70}footer p{margin:.55em 0}
+:focus-visible{outline:3px solid #2281cf;outline-offset:3px}
+@media(max-width:820px){.filters input{max-width:100%;width:100%;margin:3px 0 0}.night{width:1060px;left:auto;right:-140px;transform:none}}
+@media(max-width:550px){
+.night{width:855px;right:-112px;left:auto;transform:none}header .wrap{padding:21px 0 25px}header small{font-size:.75rem}h1{font-size:clamp(1.47rem,6.6vw,1.95rem);margin:8px 0 6px}
+#issue{font-size:.875rem}header::after{background:linear-gradient(90deg,#061835ef,#071f4ac2 49%,transparent 86%)}
+nav button{font-size:.94rem;height:48px}nav .wrap{gap:5px}article{padding:15px}h3{font-size:1.13rem}
+.filters{padding-top:14px;gap:6px}.filters button{font-size:.88rem;flex:1;white-space:nowrap;padding:5px 4px}
+.meta,.tail{font-size:.825rem;gap:7px}.meta time{white-space:nowrap}h2{margin:14px 0 9px;font-size:1.13rem}
+}
+@media(max-width:370px){.wrap{width:calc(100% - 24px)}.night{right:-130px}.filters button{font-size:.82rem}.meta{gap:5px}.meta b:before{display:none}nav button{font-size:.875rem}article{padding:12px}}
+</style>
+</head>
+<body>
+<header>@@SKY@@<div class="wrap"><small><i></i> LASER RANGING &amp; TIMING</small><h1>空间激光研究日报</h1><div id="issue"></div></div></header>
+<nav aria-label="资讯类别"><div id="categories" class="wrap"></div></nav>
+<main class="wrap">
+<div id="status"></div>
+<section class="filters" aria-label="研究方向" id="topics"><input type="search" id="query" placeholder="搜索卫星、测站或关键词" aria-label="在近一年内搜索"></section>
+<section id="content" aria-live="polite"></section>
+<button id="more" hidden>查看更多</button>
+<footer><details><summary>来源与收录说明</summary><p id="sources"></p><p>优先展示本期发布的资料。此前发表、当日检索到的研究列作补录。例行观测报告按公开日期归档，实际观测时段以原文为准。每条资料可属于多个栏目。</p><p>近一年按 365 天计。自动条目依据标题和摘要筛选，保留来源原文或摘要片段。预印本与会议报告单独标注。数据库收录可能有延迟，网页不保证收全。</p></details></footer>
+</main>
+<script id="data" type="application/json">@@DATA@@</script>
+<script>
+const $=s=>document.getElementById(s),db=JSON.parse($('data').textContent);
+const labels={SLR:'卫星激光测距',SDLR:'碎片激光测距',LTT:'激光时频传递'};
+const now=new Date(Date.now()+28800000).toISOString().slice(0,10);
+const d=new Date(db.day+'T00:00:00Z'),today=db.day===now?'今日':'本期';
+$('issue').textContent=db.day.replaceAll('-','.')+'　周'+'日一二三四五六'[d.getUTCDay()]+'　'+db.stamp;
+$('sources').textContent='检索来源包括 '+db.sources.join('、')+'。另收录部分手动核对的公开资料。';
+const note=db.preview?'资料预览 · 尚未启用定时采集':db.day!==now?'当前显示 '+db.day+' 的日报，今天的版本尚未发布。':db.pending.length?db.quality+'。待更新的来源有 '+db.pending.join('、')+'。':'';
+if(note){$('status').className='alert';$('status').textContent=note}
+let mode='日报',topic='',count=10;
+function elem(tag,txt,cls){const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e}
+function menu(id,entries){
+const box=$(id);
+for(const [key,name] of entries){const a=elem('button',name);a.value=key;
+a.onclick=()=>{if(id==='categories')mode=key;else topic=key;count=10;render();if(box.getBoundingClientRect().top<54)window.scrollTo(0,document.querySelector('header').offsetHeight)};
+box.insertBefore(a,box.querySelector('input'))}}
+menu('categories',['日报','新闻','论文','实验','项目','观测报告'].map(s=>[s,s]));
+menu('topics',[['','全部'],['SLR','卫星测距'],['SDLR','碎片测距'],['LTT','时频传递']]);
+function link(t,url){const a=elem('a',t);a.href=url;a.target='_blank';a.rel='noreferrer noopener';return a}
+function card(x){
+const a=elem('article','',x.topic),m=elem('div','','meta'),h=elem('h3'),tail=elem('div','','tail');
+m.append(elem('b',labels[x.topic]),elem('span',x.kind),elem('time',x.date));h.append(link(x.title,x.url));
+a.append(m,h);if(x.summary)a.append(elem('p',x.summary));
+if(x.title!==x.original&&x.kind!=='观测报告'){const info=elem('details');info.append(elem('summary','原文题名'),elem('span',x.original));a.append(info)}
+tail.append(elem('span',x.source+(x.evidence==='自动收录'||x.kind==='观测报告'?'':' · '+x.evidence)),link('查看原文',x.url));a.append(tail);return a}
+const out=$('content');
+function group(name,arr,show=false){if(!arr.length)return;const h=elem('h2',name);if(show)h.append(elem('span',arr.length+' 条'));out.append(h,...arr.map(card))}
+function render(){
+for(const x of document.querySelectorAll('button[value]'))x.setAttribute('aria-pressed',x.value===(x.parentElement.id==='categories'?mode:topic));
+let q=$('query').value.trim().toLowerCase();
+let rows=db.items.filter(x=>(!topic||topic===x.topic)&&(mode==='日报'||x.cats.includes(mode))&&(!q||[x.title,x.original,x.source,x.summary,x.topic,labels[x.topic],x.tags.join(' ')].join(' ').toLowerCase().includes(q)));
+out.replaceChildren();$('more').hidden=true;
+if(!rows.length){out.append(elem('p','近一年没有符合筛选条件的记录。','note'));return}
+let archive=rows;
+if(mode==='日报'&&!q){
+const isReport=x=>x.kind==='观测报告',current=rows.filter(x=>x.date===db.day),recent=rows.filter(x=>x.date<db.day&&!isReport(x)),news=current.filter(x=>!isReport(x));
+group(today+'发布',news,true);
+if(!news.length)out.append(elem('p',today+'暂未收录新发布的新闻、论文或实验项目。','note'));
+group(today+'观测报告',current.filter(isReport),true);
+group(today+'补录',recent.filter(x=>x.added===db.day),true);
+archive=recent.filter(x=>x.added!==db.day);
+}
+group(q?'检索结果':mode==='日报'?'近期研究进展':'近一年 · '+mode,archive.slice(0,count));
+$('more').hidden=archive.length<=count;$('more').textContent='查看更多（剩余 '+Math.max(0,archive.length-count)+' 条）'
+}
+$('more').onclick=()=>{count+=10;render()};$('query').oninput=()=>{count=10;render()};render();
+</script></body></html>
