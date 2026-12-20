@@ -64,7 +64,11 @@ def ntrs(since, until, get):
             pubs = item.get("publications") or []
             published = [_day(p.get("publicationDate")) for p in pubs]
             published.append(_day(item.get("publicationDate")))
-            day = min(filter(None, published), default="") or _day(item.get("distributionDate"))
+            day = min(filter(None, published), default="")
+            # Bulk journal imports often carry a recent release date years after publication.
+            if not day and len(record)==11 and not (item.get("stiType") or "").startswith(("JOURNAL","REPRINT")):
+                day = _day(item.get("distributionDate"))
+                if day[:4] != record[:4]: continue
             if not since <= day <= until:
                 continue
             seen.add(record)
@@ -92,7 +96,14 @@ def europe_pmc(since, until, get):
     params = {"query": f"({terms}) AND FIRST_PDATE:[{since} TO {until}]",
               "resultType": "core", "format": "json", "pageSize": 100}
     url = "https://www.ebi.ac.uk/europepmc/webservices/rest/search?" + urlencode(params)
-    for hit in json.loads(get(url))["resultList"].get("result", []):
+    try:
+        hits=json.loads(get(url))["resultList"].get("result", [])
+    except OSError:
+        # Retry a shorter, title-only query if the full abstract service times out.
+        params.update(query=f'({terms.replace("TITLE_ABS:", "TITLE:")}) AND FIRST_PDATE:[{since} TO {until}]',
+                      resultType="lite",pageSize=50)
+        hits=json.loads(get(url.split("?")[0]+"?"+urlencode(params)))["resultList"].get("result", [])
+    for hit in hits:
         day = _day(hit.get("firstPublicationDate"))
         title = _text(hit.get("title"))
         if not title or not since <= day <= until:
@@ -143,6 +154,9 @@ def datacite(since, until, get):
                 continue
             source = "DataCite（DOI 注册日）"
         if not since <= day <= until:
+            continue
+        if (obj.get("types") or {}).get("resourceTypeGeneral")=="JournalArticle":
+            # Institutional uploads can postdate a paper by years. Crossref covers journal publications.
             continue
         descriptions = [d for d in obj.get("descriptions") or [] if d.get("description")]
         descriptions.sort(key=lambda d: d.get("descriptionType") != "Abstract")

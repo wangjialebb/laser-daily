@@ -69,6 +69,8 @@ def topic(item):
     head, content = norm(title), norm(title+" "+body)
     def has(pattern, doc=content):
         return bool(re.search(pattern, doc))
+    if has(r"optical flow|optical interconnect|optical data transfer|ippp time link|fifth force|lunar landing velocity|光流测速",head) and not has(r"satellite laser ranging|laser time transfer|卫星激光测距",head):
+        return None
     if has(r"withdrawn|retracted|retraction note|job vacancy|employment opportunity|征稿|招聘|逝世|讣告|招标", head):
         return None
     orbit = r"satellit|spaceborne|spacecraft|space station|debris|space object|rocket bod|orbital|cislunar|lunar|interplanetary|geodesy|gnss|galileo|lageos|lares 2|\bslr\b|\bilrs\b|distant retrograde|地月|星地|天基|星间|卫星|空间站|空间碎片|轨道|月球|天都一号"
@@ -86,7 +88,12 @@ def topic(item):
         return "LTT"
     if has(r"quantum key distribution|quantum cryptography|laser induced breakdown|laser ablation|激光烧蚀|量子密钥|海平面上升|sea level rise",head) and not has(r"laser rang|激光测距|time transfer|时间传递",head):
         return None
-    if has(timing) and has(optical) and (has(orbit) or has(r"free space|two way optical|自由空间")) and (has(timing,head) or has(optical,head)):
+    if has(r"satellite laser ranging|lunar laser ranging|卫星激光测距|月球激光测距",head) and not has(r"time transfer|frequency transfer|clock comparison|时频传递|时间传递",head):
+        return "SLR"
+    if has(r"optical time transfer|laser clock synchronization|optical frequency transfer|time and frequency transfer.{0,20}optical",head):
+        return "LTT"
+    precise_timing = r"clock (?:comparison|synchron|offset)|time (?:and frequency )?(?:transfer|synchron|disseminat)|frequency (?:transfer|disseminat)|time frequency transfer|laser timing|time link|时频(?:比对|传递)|时间(?:同步|传递|比对)|光钟比对|频率传递|激光授时"
+    if has(precise_timing) and has(optical) and (has(orbit) or has(r"free space|two way optical|自由空间")) and (has(timing,head) or has(optical,head)):
         return "LTT"
     if has(r"(?:laser|lunar) retroreflector|laser transponder|laser ranging interferometer|激光角反射器|激光应答器|激光反射器|激光测距干涉",head) and has(orbit):
         return "SLR"
@@ -133,8 +140,8 @@ def prepare(item, day):
     else:
         sentences=re.split(r"(?<=[.?!])\s+(?=[A-Z])",body)
         lead=next((s for s in sentences if re.search(r"demonstrat|achiev|we (show|find|report|present)|results? (show|indicat)|accuracy|precision|residuals?",s,re.I)),sentences[0])
-        item["to_translate"]=lead[:550]
-        item["summary"] = lead if len(lead.split())<=24 else " ".join(lead.split()[:24])+"…"
+        if len(lead)<=450: item["to_translate"]=lead
+        item["summary"] = lead if len(lead.split())<=24 and len(lead)<=450 else " ".join(lead.split()[:24])+"…"
     return item
 
 

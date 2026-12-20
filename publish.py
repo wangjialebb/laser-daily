@@ -20,7 +20,7 @@ def classes(r):
     cats=[]
     if k in ("机构动态","数据发布","新闻"): cats.append("新闻")
     if k in ("期刊论文","会议报告","预印本","技术报告","学位论文"): cats.append("论文")
-    if re.search(r"实测|地面实验|现场实验|外场试验|地面试验|原理实验|在轨试验|实验验证|观测实验",e) or (e=="自动收录" and
+    if re.search(r"实测|实验室模拟|地面实验|现场实验|外场试验|地面试验|原理实验|在轨试验|实验验证|观测实验",e) or (e=="自动收录" and
        re.search(r"experimen|demonstrat|field trial|in.orbit test|first results|实测|首次观测|实验|试验",raw,re.I)
        and not re.search("simulation|simulated|仿真",raw,re.I)):
         cats.append("实验")
@@ -117,6 +117,13 @@ def review(data):
     accepted = []
     for row in data["items"]:
         doi = row.get("doi", "").lower()
+        if doi in {"10.5281/zenodo.24798909","10.5281/zenodo.25247054","10.5281/zenodo.25246932",
+                   "10.1002/adma.75870","10.21203/rs.3.rs-11679004/v1","10.1186/s43020-026-00233-9","10.48620/103414"}:
+            continue
+        if row.get("channel")=="NASA NTRS" and row["url"].rsplit("/",1)[-1] in {
+              "29821544062324","27824782387823","13220098175869","26654842885117",
+              "80496584739402","29673223468419","31558704327926"}:
+            continue
         if doi == "10.1117/12.3113516":
             # Uplink signal power time series, not optical clock transfer.
             continue
@@ -159,13 +166,21 @@ def main():
     args=parser.parse_args()
     dt=c.now()
     data=c.read(FEED)
-    known={k for r in data["items"] for k in c.identifiers(r)}
+    known={k:r for r in data["items"] for k in c.identifiers(r)}
     for r in json.loads((ROOT/"initial.json").read_text("utf-8"))["items"]:
         ids=c.identifiers(r)
-        if known.isdisjoint(ids):
+        previous=next((known[key] for key in sorted(ids) if key in known),None)
+        if previous is not None:
+            if r.get("institutions"): previous["institutions"]=r["institutions"]
+            if r.get("evidence")!="自动收录" and previous.get("evidence")=="自动收录":
+                added=previous.get("added","")
+                previous.update(r)
+                previous["added"]=added
+                for key in ("to_translate","status_zh"):previous.pop(key,None)
+        else:
             r["added"]=""
             data["items"].append(r)
-            known.update(ids)
+            known.update({key:r for key in ids})
     if not args.preview:
         first=not FEED.exists()
         record=c.harvest(data,c.SOURCES,dt=dt)
@@ -173,8 +188,10 @@ def main():
         if first:
             for r in data["items"]:
                 if r["date"]<dt.date().isoformat(): r["added"]=""
-        review(data)
+    review(data)
+    if not args.preview:
         chinese.localize(data)
+        record["new_count"]=sum(r.get("added")==record["day"] and c.identifiers(r).isdisjoint(known) for r in data["items"])
         c.atomic(FEED,data)
     build(data,dt,args.preview)
 

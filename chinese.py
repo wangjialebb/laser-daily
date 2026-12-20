@@ -6,6 +6,7 @@ LABELS={
   "SLR":"卫星激光测距","LTT":"激光时频传递","SDLR":"空间碎片激光测距"
 }
 AGENCIES={
+  "NASA 新闻":"美国航天局","JPL PO.DAAC":"美国喷气推进实验室 · 海洋与水文数据中心",
   "NASA Science":"美国航天局科学任务部","NASA JPL":"美国喷气推进实验室","ESA":"欧洲空间局",
   "ESA Earth Observation":"欧洲空间局 · 地球观测","ESA Human Spaceflight":"欧洲空间局 · 载人航天",
   "ESA NAVISP":"欧洲空间局 · 导航创新计划","EUSPA":"欧盟空间计划署","NIST":"美国国家标准与技术研究院",
@@ -16,6 +17,11 @@ AGENCIES={
   "ILRS · Zimmerwald":"国际激光测距服务组织 · 齐美尔瓦尔德站","NASA":"美国航天局"
 }
 RULES=[
+ (r"east china normal university|华东师范大学","华东师范大学"),
+ (r"huazhong university of science|华中科技大学","华中科技大学"),
+ (r"beijing institute of technology|北京理工大学","北京理工大学"),
+ (r"university of colorado boulder|university of colorado at boulder","科罗拉多大学博尔德分校"),
+ (r"national technical university of athens","雅典国立技术大学"),
  (r"shanghai astronomical observatory|上海天文台","上海天文台"),
  (r"yunnan observator|云南天文台","云南天文台"),
  (r"changchun observatory|长春人卫站","长春人卫站"),
@@ -47,11 +53,11 @@ def orgs(r):
     vals=list(r.get("institutions") or [])
     channel=r.get("channel","")
     src=r["source"]
-    if channel in AGENCIES and channel not in ("EUROLAS SLR-Report","EUROLAS SLR-Mail"):
+    if channel in AGENCIES and channel not in ("EUROLAS SLR-Report","EUROLAS SLR-Mail","NASA NTRS"):
         vals.append(AGENCIES[channel].split(" · ")[0])
-    if src in AGENCIES and src not in ("NASA NTRS","IWLR 2026"):
+    if src in AGENCIES and src not in ("NASA NTRS","IWLR 2026","IERS 数据中心","NASA Earth Observatory"):
         vals.append(AGENCIES[src].split(" · ")[0])
-    if any(k in src for k in ("天文台","光机所","测量院","授时中心","国家空间科学中心","中国科大","长春人卫站","中国科学院")):
+    if src in ("国家天文台","紫金山天文台","国家授时中心","上海天文台","云南天文台","国家空间科学中心","精密测量院","中国科大","长春人卫站","西安光机所","长春光机所","上海光机所"):
         vals.append(src)
     for aff in r.get("affiliations") or []:
         for pat,name in RULES:
@@ -62,7 +68,11 @@ def orgs(r):
         if "CODE" in r["original"]: vals.append("伯尔尼大学")
         if re.match("SAO",r["original"]): vals.append("上海天文台")
         if re.search("hit-u",r["original"],re.I): vals.append("日本一桥大学")
-    return list(dict.fromkeys(vals))[:5]
+    aliases={"中国科学院国家天文台长春人造卫星观测站":"长春人卫站","中国科学院云南天文台":"云南天文台",
+             "中国科学院紫金山天文台":"紫金山天文台","中国科学院国家空间科学中心":"国家空间科学中心",
+             "中国科学院精密测量科学与技术创新研究院":"精密测量院","中国科学院西安光学精密机械研究所":"西安光机所",
+             "美国国家航空航天局":"美国航天局","美国国家航空航天局戈达德航天飞行中心":"美国航天局戈达德中心"}
+    return list(dict.fromkeys(aliases.get(v,v) for v in vals))[:5]
 
 def humanize(r):
     t=r["original"]
@@ -81,6 +91,39 @@ def humanize(r):
             return m[0]+" 激光跟踪任务通报"
     return ""
 
+TERMS={
+    "optical two-way time-frequency transfer":"双向光学时频传递","optical two-way time and frequency transfer":"双向光学时频传递",
+    "two-way optical time transfer":"双向光学时间传递","optical time transfer":"光学时间传递",
+    "laser time transfer":"激光时间传递","time and frequency transfer":"时频传递","time-frequency transfer":"时频传递",
+    "satellite laser ranging":"卫星激光测距","lunar laser ranging":"激光测月","space debris laser ranging":"空间碎片激光测距",
+    "laser ranging":"激光测距","precise orbit determination":"精密定轨","orbit determination":"定轨",
+    "cislunar":"地月空间","space debris":"空间碎片","non-cooperative targets":"非合作目标",
+    "time transfer":"时间传递","frequency transfer":"频率传递","clock offset":"钟差",
+    "optical frequency combs":"光频梳","electro-optic frequency combs":"电光频梳","optical clocks":"光钟",
+    "free-space":"自由空间","retroreflectors":"角反射器","retroreflector":"角反射器",
+    "subpicosecond":"亚皮秒","sub-picosecond":"亚皮秒","picosecond":"皮秒","femtosecond":"飞秒",
+    "time deviation":"时间偏差","allan deviation":"阿伦偏差","normal points":"标准点",
+    "tropospheric delay":"对流层延迟","range bias":"测距偏差","laser transponder":"激光应答器",
+    "residuals":"残差","lunar librations":"月球天平动","frame dragging":"参考系拖曳",
+}
+TERM_RE=re.compile(r"\b(?:"+"|".join(map(re.escape,sorted(TERMS,key=len,reverse=True)))+r"|LAGEOS(?:-[12])?|LARES(?:-?2)?|GRACE(?:-FO)?|NGLR-1|ILRS|GNSS|ACES|T2L2|ELT|DRO-A|SLR)\b",re.I)
+
+def marked(s):
+    # Carry technical vocabulary through the general-language model using numeric tokens.
+    replace={}
+    def token(m):
+        key=str(970001+len(replace))
+        replace[key]=TERMS.get(m[0].lower(),m[0])
+        return " "+key+" "
+    return TERM_RE.sub(token,s).strip(),replace
+
+def restore(text,tokens):
+    text=re.sub(r"(?<!\d)97[0,\s，]?0(?:[,\s，])?\d{3}(?!\d)",lambda m:re.sub(r"\D","",m[0]),text)
+    for key,v in tokens.items():
+        if text.count(key)!=1:return ""
+        text=text.replace(key,v)
+    return text
+
 def polish(zh,original):
     zh=zh.strip().replace(" ,","，").replace(" 。","。")
     for a,b in [("激光射程","激光测距"),("卫星激光测量距离","卫星激光测距"),("激光测程","激光测距"),
@@ -89,7 +132,8 @@ def polish(zh,original):
                 ("时间和频率转移","时频传递"),("时间转移","时间传递"),("自由空閒","自由空间"),
                 ("频率转移","频率传递"),("时间频率传输","时频传递"),("回射器","角反射器")]:
         zh=zh.replace(a,b)
-    if not chinese(zh) or re.search(r"(.{3,12})\1{3,}",zh): return ""
+    zh=re.sub(r"(?<=[\u4e00-\u9fff]) +(?=[\u4e00-\u9fff])","",zh).replace("激光激光","激光")
+    if not chinese(zh) or re.search(r"(.{2,12})\1{2,}|光秒钟|残渣|亚光度|亚光秒|轨道决心|大型大型",zh): return ""
     if len(zh)>len(original)*1.6+16:return ""
     # A translated quantitative statement must retain the source numbers.
     nums=lambda v:sorted(re.findall(r"\d+(?:\.\d+)?",v.replace(",","")))
@@ -113,13 +157,14 @@ def localize(data):
     if sources:
         try:
             lines=list(sources)
-            result=subprocess.run(["node","scripts/translate.mjs"],input=json.dumps(lines),text=True,
+            annotated=[marked(line) for line in lines]
+            result=subprocess.run(["node","scripts/translate.mjs"],input=json.dumps([s for s,_ in annotated]),text=True,
                                   encoding="utf-8",capture_output=True,cwd=Path(__file__).parent,timeout=350)
             if result.returncode: raise RuntimeError(result.stderr[-380:])
             values=json.loads(result.stdout.rsplit("TRANSLATED ",1)[1])
             done=0
-            for src,raw in zip(lines,values):
-                zh=polish(raw,src)
+            for src,raw,(_,tokens) in zip(lines,values,annotated):
+                zh=polish(restore(raw,tokens),src)
                 if not zh:continue
                 for row,key in sources[src]:
                     row[key]=zh
@@ -133,7 +178,8 @@ def localize(data):
         if r.get("evidence")!="自动收录": continue
         if not chinese(r["title"]):
             tags=[x for x in r.get("tags",[]) if x!=r["topic"]]
-            r["title"]=LABELS[r["topic"]]+" · "+("、".join(tags[:3]) or r["kind"])
+            phrases=[v for v in marked(r["original"])[1].values() if v!=LABELS[r["topic"]]]
+            r["title"]=LABELS[r["topic"]]+" · "+("、".join(list(dict.fromkeys(tags+phrases))[:4]) or r["kind"])
             r["status_zh"]="主题索引"
         if not chinese(r.get("summary","")):
             if r.get("summary"):r.setdefault("to_translate",r["summary"])

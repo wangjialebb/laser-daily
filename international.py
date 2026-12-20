@@ -11,6 +11,7 @@ from xml.etree import ElementTree as ET
 
 # Direct publisher feeds. ESA migrated from /rssfeed/ to /rss/ in 2026.
 FEEDS = {
+    "NASA 新闻": "https://www.nasa.gov/feed/",
     "NASA Science": "https://science.nasa.gov/feed/",
     "NASA JPL": "https://www.jpl.nasa.gov/feeds/news/",
     "ESA": "https://www.esa.int/rss/latest-news-homepage.rss",
@@ -73,7 +74,13 @@ def _day(item):
 
 def _news(source, since, until, get):
     feed = FEEDS[source]
-    root = ET.fromstring(get(feed))
+    response=get(feed)
+    try:
+        root = ET.fromstring(response)
+    except ET.ParseError:
+        # Some feeds contain bare ampersands in their link URLs.
+        fixed=re.sub(rb"&(?!#\d+;|#x[a-fA-F0-9]+;|amp;|lt;|gt;|quot;|apos;)",b"&amp;",response)
+        root=ET.fromstring(fixed)
     # RSS 2.0, RSS 1.0/RDF (JAXA), and Atom, respectively.
     kind = root.tag.rsplit("}", 1)[-1].lower()
     path = {"rss": "{*}channel/{*}item", "rdf": "{*}item", "feed": "{*}entry"}.get(kind)
@@ -92,7 +99,7 @@ def _news(source, since, until, get):
             summary = _field(item, "encoded", "content", "description", "summary")
             yield dict(original=title, date=day, source=source, kind="机构动态",
                        summary=summary[:3500], url=url)
-    if entries and not valid:
+    if not valid:
         raise ValueError(f"{source}: no usable news dates, titles or links")
 
 
