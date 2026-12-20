@@ -4,7 +4,12 @@ import {readFileSync, existsSync, mkdirSync} from 'node:fs';
 const path='docs/figures/';
 mkdirSync(path,{recursive:true});
 const list=JSON.parse(readFileSync('figures.json','utf8'));
-const hosts=new Set(['media.springernature.com','www.nasa.gov','images-assets.nasa.gov','mdpi-res.com','www.ga.gov.au','essd.copernicus.org','assets.science.nasa.gov','www.esa.int']);
+if(existsSync('archive.json')){
+   for(const x of JSON.parse(readFileSync('archive.json','utf8')).items){
+       if(x.open_figure)list.push(x.open_figure);
+   }
+}
+const hosts=new Set(['media.springernature.com','www.nasa.gov','images-assets.nasa.gov','mdpi-res.com','www.ga.gov.au',...['essd','angeo','amt','gmd','se','gi','adgeo','egusphere','epsd'].map(j=>j+'.copernicus.org'),'assets.science.nasa.gov','www.esa.int']);
 async function preview(item) {
    if(!/^[a-z0-9-]+$/.test(item.name))return;
    const file=path+item.name+'.jpg';

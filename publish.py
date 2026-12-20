@@ -181,6 +181,7 @@ def reader_url():
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--preview",action="store_true")
+    parser.add_argument("--collect",action="store_true",help="Update records before building image previews")
     parser.add_argument("--render", action="store_true", help="Reuse the latest checked edition for a layout update")
     args=parser.parse_args()
     dt=c.now()
@@ -213,9 +214,10 @@ def main():
     if not args.preview and not args.render:
         chinese.localize(data)
         visuals.enrich_reports(data,c.get)
+        visuals.discover_new(data,c.get)
         record["new_count"]=sum(r.get("added")==record["day"] and c.identifiers(r).isdisjoint(known) for r in data["items"])
         c.atomic(FEED,data)
-    build(data,dt,args.preview)
+    if not args.collect: build(data,dt,args.preview)
 
 if __name__=="__main__":
     main()

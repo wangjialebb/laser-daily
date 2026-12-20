@@ -27,6 +27,9 @@ def decorate(records,data):
     def key(url):
         return url.casefold().removeprefix("https://doi.org/").rstrip("/")
     figs={key(f["key"]):f for f in load('figures')}
+    for row in data["items"]:
+        if row.get("open_figure"):
+            figs.setdefault(key(row['url']),row["open_figure"])
     art={f["key"]:f for f in load('artwork')}
     charts={r['key']:r for r in load("comparisons")+load("reports_data")}
     charts.update({r['url']:r['chart'] for r in data['items'] if r.get('chart')})
@@ -58,4 +61,22 @@ def decorate(records,data):
         st["ids"]=[x['id'] for x in records if x['url'] in st['keys']]
 
     return stations
+
+
+def discover_new(data,get):
+    """Try a publisher's open-access article once, retaining manual artwork."""
+    from auto_illustrate import discover
+    manual={i['key'].lower().removeprefix('https://doi.org/') for i in load('figures')+load('artwork')}
+    for x in data['items']:
+        if x.get('open_figure') or x.get('figure_checked') or x.get('kind')=='观测报告':
+            continue
+        if manual.intersection([x['url'].lower().removeprefix('https://doi.org/'),x.get('doi','').lower()]):
+            continue
+        try:
+            found=discover(x,get)
+            if found:
+                x['open_figure']=found
+            x['figure_checked']=True
+        except Exception as error:
+            print('Publisher figure unavailable',x['url'],str(error)[:70])
 
