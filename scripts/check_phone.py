@@ -10,24 +10,30 @@ def get(url):
     req=Request(url,headers={'User-Agent':'LaserDaily/1.0 (public mobile reader verification)'})
     with urlopen(req,timeout=22) as r:
         return r.read(10000000),r.headers.get_content_type(),r.headers.get('Cache-Control','')
-def read(name):
+def read(name,base=BASE):
     try:
-        url=BASE+name
+        url=base+name
         count=totals[next(g for g in FILES if name.endswith('/'+FILES[g]+'.ipynb'))] if name.startswith('mobile/') else 6
-        for suffix in ('','?flush_cache=true',''):
-            raw,kind,cache=get(url+suffix)
+        for i,suffix in enumerate(('', '?flush_cache=true', '', '')):
+            if i:
+                time.sleep((0, 2, 3, 6)[i])
+            try:
+                raw,kind,cache=get(url+suffix)
+            except OSError as ex:
+                print('Mobile retry',url+suffix,i+1,str(ex)[:100])
+                if i==3:raise
+                continue
             html=raw.decode('utf8','replace')
             source=html.count("阅读原文")
             embedded=len(re.findall(r'<img[^>]*src="data:image/',html))
             fresh=expected in html and '空间激光研究日报' in html and 'rawcdn.githack.com' not in html and source>=count
             valid=kind=='text/html' and fresh and embedded>=count
             if suffix=='' and valid:break
-            if suffix:time.sleep(1)
         print('Mobile page',url,len(raw),kind,'release',expected in html,'embedded',embedded,'articles',source,'links',html.count("/mobile/"),'ok',valid)
         if name=='today.ipynb':
             print('Mobile static resources',re.findall(r'<(?:script|link) [^>]*?(?:src|href)="(https?://[^/"]+)',html)[:15])
         return valid
-    except Exception as e:print('Mobile page',name,str(e)[:120]);return False
+    except Exception as e:print('Mobile page',url,str(e)[:120]);return False
 def image(host):
     name='docs/today.jpg'
     url='https://'+host+'/gh/wangjialebb/laser-daily@main/'+name
@@ -37,5 +43,10 @@ def image(host):
     except Exception as e:print('Mobile image',host,str(e)[:110])
 with concurrent.futures.ThreadPoolExecutor(4) as p:
     checks=list(p.map(read,PATHS))
-    list(p.map(image,('cdn.jsdmirror.cn','cdn.jsdmirror.com','cdn.osyb.cn')))
+    image('cdn.jsdmirror.cn')
+    if not checks[0]:
+        alternatives=['https://nbviewer.org/urls/'+s for s in (
+            'raw.githubusercontent.com/wangjialebb/laser-daily/main/',
+            'cdn.jsdelivr.net/gh/wangjialebb/laser-daily@main/')]
+        list(p.map(lambda b:read('today.ipynb',b),alternatives))
 if not all(checks): print('::warning::部分手机缓存可能尚未同步，请以页内日期为准')
