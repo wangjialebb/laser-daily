@@ -1,8 +1,10 @@
-![空间激光研究日报](cover.svg)
+![空间激光研究日报 · 激光测距站示意图（AI 生成）](docs/observatory.jpg)
 
-**2026-12-20**　15:24 北京时间　今日已检查 30/32 个来源
+**2026-12-20**　15:28 北京时间　今日已检查 30/32 个来源
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
+
+[打开中文图文版](https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/illustrated.ipynb)
 
 ## 当日发布
 
