@@ -4,7 +4,7 @@
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
-[手机阅读 · 本期日报](https://nbviewer.org/github/wangjialebb/laser-daily/blob/main/today.ipynb)
+[手机阅读 · 本期日报](https://nbviewer.org/github/wangjialebb/laser-daily/blob/main/mobile/home.ipynb)
 
 [互动图册（部分网络可能受限）](https://rawcdn.githack.com/wangjialebb/laser-daily/atlas-3/docs/index.html)
 
