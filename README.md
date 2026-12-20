@@ -1,6 +1,6 @@
 ![空间激光研究日报](cover.svg)
 
-**2026-12-20**　15:06 北京时间　今日已检查 30/32 个来源
+**2026-12-20**　15:20 北京时间　今日已检查 30/32 个来源
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
@@ -172,6 +172,7 @@ NASA 计划由阿尔忒弥斯任务宇航员在月球南极部署 ALLR，改善�
 - 2026-11-01　[格拉茨站用相距 10 米的两台望远镜抑制大气后向散射](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=47)
 - 2026-11-01　[紫金山天文台将光学测角与多站激光测距分步用于碎片定轨](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=77)
 - 2026-11-01　[韦策尔站试验先展宽再压缩激光脉冲，提高放大效率](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=86)
+- 2026-10-28　[跟踪不合作空间物体集集主动和不合作空间物体聚群的卫星观测同步集中的跟踪准确性-有训练的定时安排](https://doi.org/10.3390/aerospace13110987)
 - 2026-10-01　[用近实时测距数据修正碎片过站预报](https://doi.org/10.1016/j.asr.2026.07.110)
 - 2026-09-15　[联合激光回波前缘与光变曲线，推断翻滚碎片的形状和姿态](https://amostech.space/year/2026/characterizing-tumbling-space-debris-using-unresolved-light-curve-and-space-debris-laser-ranging-measurements/)
 - 2026-08-15　[双站同步激光测距可反演带角反射器失效卫星的自转轴与周期](https://doi.org/10.1016/j.asr.2026.06.038)
