@@ -1,11 +1,18 @@
 # 空间激光研究日报
 卫星激光测距 · 碎片激光测距 · 激光时频传递
 
-**2026-12-20**　13:55 北京时间　今日已检查全部来源
+**2026-12-20**　13:59 北京时间　今日已检查全部来源
 
 ## 当日发布
 
 本期暂未收录当天发布的新闻、论文或实验项目进展。
+
+## 最近一期观测报告
+
+### [CODE 公布导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29701/)
+2026-12-19　·　卫星激光测距　·　观测报告　·　CODE · 伯尔尼大学
+
+欧洲定轨中心以微波观测解算的 GNSS 轨道为基准，分测站列出激光测距残差的均值和标准差，可用于检查测站偏差与导航卫星轨道质量。
 
 ## 近期新闻
 
@@ -26,20 +33,20 @@ IGN 已关闭原有 FTP 服务。通告列出了 ITRF2020-u2025 数据及历次�
 
 ## 近期论文
 
-### [Relativistic Time Transfer for Interplanetary Navigation: Foundations, Optical Geometry, and Inverse Problems](https://doi.org/10.3390/timespace2040013)
+### [行星际导航中，如何从时间观测量分离钟差和信号传播延迟？](https://doi.org/10.3390/timespace2040013)
 2026-12-14　·　激光时频传递　·　期刊论文　·　Time and Space
 
-Deep-space tracking records clock readings, phase counts and arrival-time differences.
-
-### [JPL deep space optical communication's uplink data analysis](https://doi.org/10.1117/12.3113516)
-2026-12-10　·　激光时频传递　·　会议报告　·　Laser Communication and Propagation through the Atmosphere and Oceans XV
-
-The JPL Deep Space Optical Communications (DSOC) technology demonstration validated a first of a kind high power (kilowatt level), multi-beam, uplink transmitter assembly.
+这篇综述结合 Jason-2 激光时间传递实验等案例，说明单程光行时对钟同步约定的依赖，并讨论双程测距和多普勒观测如何约束轨道与引力延迟。
 
 ### [用十年 LAGEOS 数据改进地心运动估计](https://dhdwxb.cbpt.cnki.net/portal/journal/portal/client/paper/26f4ce190d7e932d262b19fac5e97650)
 2026-12-05　·　卫星激光测距　·　期刊论文　·　导航定位学报
 
 研究团队处理了 2016—2025 年的 LAGEOS-1/2 测距数据。引入抗差估计后，地心三维位置精度较最小二乘解提升约 10%，与 ITRF2020 官方序列的三维差异为 3.56 mm（RMSE）。
+
+### [联合七颗低轨卫星估计激光测距站的距离偏差](https://doi.org/10.1007/1345_2026_427)
+2026-11-19　·　卫星激光测距　·　会议报告　·　IAG Symposia
+
+利用 GRACE-FO、Sentinel-3 和 Swarm 等卫星的微波轨道估计测站距离偏差。在表现较好的测站中，60% 的联合解与 LAGEOS-2 解在统计上吻合。
 
 ## 近期实验进展
 
@@ -109,8 +116,7 @@ ILRS 通告请全球测站为日本准天顶卫星 QZS-7 提供跟踪支持，�
 
 <details><summary>激光时频传递</summary>
 
-- 2026-12-14　[Relativistic Time Transfer for Interplanetary Navigation: Foundations, Optical Geometry, and Inverse Problems](https://doi.org/10.3390/timespace2040013)
-- 2026-12-10　[JPL deep space optical communication's uplink data analysis](https://doi.org/10.1117/12.3113516)
+- 2026-12-14　[行星际导航中，如何从时间观测量分离钟差和信号传播延迟？](https://doi.org/10.3390/timespace2040013)
 - 2026-11-14　[113 公里自由空间链路验证高速运动下的飞秒级时频传递](https://arxiv.org/abs/2611.19263)
 - 2026-11-01　[ACES 披露欧洲激光授时实验的首批在轨比对结果](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=55)
 - 2026-09-17　[DRO-A 单程激光链路实现地月空间 50 ps 时间传递](https://doi.org/10.1016/j.asr.2026.09.011)
