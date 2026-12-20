@@ -20,7 +20,7 @@ KEYWORDS={
     "自由空间链路与光钟比对":r"自由空间|光钟|光频梳|free.space|optical clock",
     "测站校准与大气改正":r"标定|距离偏差|气象|大气|对流层|range bias|calibration|tropospher",
 }
-NAMES={"ESA":"欧洲空间局","ESA Earth Observation":"欧空局地球观测","ESA Human Spaceflight":"欧空局载人航天","ESA NAVISP":"欧空局导航创新计划","NASA Science":"美国航天局科学任务部","NASA JPL":"美国喷气推进实验室","NASA NTRS":"美国航天局技术报告库","NASA ILRS":"国际激光测距服务组织","EUSPA":"欧盟空间计划署","NIST":"美国国家标准与技术研究院","JAXA":"日本宇宙航空研究开发机构","CSA":"加拿大航天局","EUROLAS SLR-Mail":"欧洲激光测距数据中心 · 通报","EUROLAS SLR-Report":"欧洲激光测距数据中心 · 报告"}
+NAMES={"NASA 新闻":"美国航天局新闻","ESA":"欧洲空间局","ESA Earth Observation":"欧空局地球观测","ESA Human Spaceflight":"欧空局载人航天","ESA NAVISP":"欧空局导航创新计划","NASA Science":"美国航天局科学任务部","NASA JPL":"美国喷气推进实验室","NASA NTRS":"美国航天局技术报告库","NASA ILRS":"国际激光测距服务组织","EUSPA":"欧盟空间计划署","NIST":"美国国家标准与技术研究院","JAXA":"日本宇宙航空研究开发机构","CSA":"加拿大航天局","EUROLAS SLR-Mail":"欧洲激光测距数据中心 · 通报","EUROLAS SLR-Report":"欧洲激光测距数据中心 · 报告"}
 def href(r):
     return esc(r["url"],quote=True) if r["url"].startswith("https://") else "#"
 def label(r):
@@ -138,6 +138,7 @@ def build():
     section("archive","近一年索引",annual+details("数据来源与更新时间",status))
     notebook={"cells":cells,"metadata":{"title":"空间激光研究日报"},"nbformat":4,"nbformat_minor":5}
     (ROOT/"daily.ipynb").write_text(json.dumps(notebook,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
+    (ROOT/"zh.ipynb").write_bytes((ROOT/"daily.ipynb").read_bytes())
     print(day,len(rows),"records",len(orgs),"institutions",len(cells),"sections")
 
 def check_one(url,expected):
@@ -160,19 +161,40 @@ def check_one(url,expected):
 
 def check():
     repo=os.environ["GITHUB_REPOSITORY"]
-    # The notebook viewer URL-encodes @ inside paths. This project uses its default branch.
-    url="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/"+repo+"/daily.ipynb"
     expected=re.search(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}　[0-9]{2}:[0-9]{2} 北京时间",(ROOT/"daily.ipynb").read_text("utf-8"))[0]
-    if check_one(url,expected):return
-    try:
-        req=Request("https://purge.jsdelivr.net/gh/"+repo+"/daily.ipynb",headers={"User-Agent":"LaserDaily/1.0 (public notebook cache update)"})
-        with urlopen(req,timeout=12) as response:
-            print("Notebook cache refresh",response.status,response.read(250).decode("utf-8","ignore"))
-    except Exception as e:
-        print("Cache update deferred:",str(e)[:100])
-    time.sleep(12)
-    check_one(url+"?flush_cache=true",expected)
-    check_one(url,expected)
+    # Wait for the new revision to be visible before asking the public viewer to cache it.
+    def fetch_stamp(path):
+        try:
+            req=Request("https://cdn.jsdelivr.net"+path,headers={"User-Agent":"LaserDaily/1.0 (public notebook check)"})
+            with urlopen(req,timeout=14) as response:
+                msg=response.read(16000).decode("utf-8","replace")
+                stamp=re.search(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}　[0-9]{2}:[0-9]{2} 北京时间",msg)
+                print("CDN edition",path,stamp[0] if stamp else "missing",response.headers.get("X-JSD-Version"))
+                return expected in msg
+        except Exception as e:
+            print("CDN edition",path,str(e)[:180])
+            return False
+    def update(path):
+        url="https://nbviewer.org/urls/cdn.jsdelivr.net"+path
+        ready=fetch_stamp(path)
+        if not ready:
+            try:
+                req=Request("https://purge.jsdelivr.net"+path,headers={"User-Agent":"LaserDaily/1.0 (public notebook cache update)"})
+                with urlopen(req,timeout=12) as response:
+                    result=json.loads(response.read())
+                    print("Notebook cache refresh",response.status,path,result.get("status"),result.get("paths",{}).get(path,{}).get("throttled"))
+            except Exception as e:
+                print("Cache update deferred",path,str(e)[:100])
+            time.sleep(23)
+            ready=fetch_stamp(path)
+        if ready:
+            check_one(url+"?flush_cache=true",expected)
+        live=check_one(url,expected)
+        if not live and ready:
+            check_one(url+"?flush_cache=true&edition="+expected[:10].replace("-","")+expected[11:16].replace(":",""),expected)
+        print("Public reader current",path,live)
+    for filename in ("daily.ipynb","zh.ipynb"):
+        update("/gh/"+repo+"/"+filename)
 
 if __name__=="__main__":
     check() if "--check" in sys.argv else build()

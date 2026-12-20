@@ -48,6 +48,10 @@ nav button{font-size:.94rem;height:48px}nav .wrap{gap:5px}article{padding:15px}h
 .meta,.tail{font-size:.825rem;gap:7px}.meta time{white-space:nowrap}h2{margin:14px 0 9px;font-size:1.13rem}
 }
 @media(max-width:370px){.wrap{width:calc(100% - 24px)}.night{right:-130px}.filters button{font-size:.82rem}.meta{gap:5px}.meta b:before{display:none}nav button{font-size:.875rem}article{padding:12px}}
+.refine{display:grid;grid-template-columns:minmax(95px,1fr) minmax(110px,2fr) auto;gap:8px;margin:0 0 16px}
+.refine select{min-width:0;max-width:100%;border:1px solid var(--cut);background:#fff;border-radius:8px;padding:8px 5px;color:#163858;font:inherit;font-size:.95rem}
+.refine button{font-size:.9rem;color:var(--blue);padding:4px}.meta{flex-wrap:wrap}
+article details div{margin-top:5px;line-height:1.55;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -55,10 +59,14 @@ nav button{font-size:.94rem;height:48px}nav .wrap{gap:5px}article{padding:15px}h
 <nav aria-label="资讯类别"><div id="categories" class="wrap"></div></nav>
 <main class="wrap">
 <div id="status"></div>
-<section class="filters" aria-label="研究方向" id="topics"><input type="search" id="query" placeholder="搜索卫星、测站或关键词" aria-label="在近一年内搜索"></section>
+<section class="filters" aria-label="研究方向" id="topics"><input type="search" id="query" placeholder="搜关键词、作者或 DOI" aria-label="在近一年内搜索"></section>
+<section class="refine" aria-label="筛选日期和机构">
+<select id="range" aria-label="发布日期"><option value="365">近一年</option><option value="1">本期发布</option><option value="7">近 7 天</option><option value="30">近 30 天</option><option value="90">近 90 天</option></select>
+<select id="org" aria-label="研究机构"><option value="">全部机构与测站</option></select>
+<button id="reset">重置</button></section>
 <section id="content" aria-live="polite"></section>
 <button id="more" hidden>查看更多</button>
-<footer><details><summary>来源与收录说明</summary><p id="sources"></p><p>优先展示本期发布的资料。此前发表、当日检索到的研究列作补录。例行观测报告按公开日期归档，实际观测时段以原文为准。每条资料可属于多个栏目。</p><p>近一年按 365 天计。自动条目依据标题和摘要筛选，保留来源原文或摘要片段。预印本与会议报告单独标注。数据库收录可能有延迟，网页不保证收全。</p></details></footer>
+<footer><details><summary>来源与收录说明</summary><p id="sources"></p><p>优先展示本期发布的资料。此前发表、当日检索到的研究列作补录。例行观测报告按公开日期归档，实际观测时段以原文为准。每条资料可属于多个栏目。</p><p>近一年按 365 天计。自动条目依据标题和摘要筛选，英文资料保留原题及原始链接。机器翻译仅供速读。预印本与会议报告单独标注。数据库收录可能有延迟，网页不保证收全。</p></details></footer>
 </main>
 <script id="data" type="application/json">@@DATA@@</script>
 <script>
@@ -84,18 +92,24 @@ function card(x){
 const a=elem('article','',x.topic),m=elem('div','','meta'),h=elem('h3'),tail=elem('div','','tail');
 m.append(elem('b',labels[x.topic]),elem('span',x.kind),elem('time',x.date));h.append(link(x.title,x.url));
 a.append(m,h);if(x.summary)a.append(elem('p',x.summary));
-if(x.title!==x.original&&x.kind!=='观测报告'){const info=elem('details');info.append(elem('summary','原文题名'),elem('span',x.original));a.append(info)}
-tail.append(elem('span',x.source+(x.evidence==='自动收录'||x.kind==='观测报告'?'':' · '+x.evidence)),link('查看原文',x.url));a.append(tail);return a}
+const facts=[x.title!==x.original&&x.original,x.authors,x.institutions.join('、'),x.doi&&'DOI '+x.doi].filter(Boolean);
+if(facts.length){const info=elem('details');info.append(elem('summary','原题与出处'),...facts.map(t=>elem('div',t)));a.append(info)}
+tail.append(elem('span',[x.source,x.evidence==='自动收录'?x.status_zh:x.evidence].filter(Boolean).join(' · ')),link('查看原文',x.url));a.append(tail);return a}
 const out=$('content');
+const orgs=Array.from(new Set(db.items.flatMap(x=>x.institutions))).sort((a,b)=>a.localeCompare(b,'zh-CN'));
+orgs.forEach(name=>$('org').append(new Option(name,name)));
+$('org').onchange=$('range').onchange=()=>{count=10;render()};
+$('reset').onclick=()=>{mode='日报';topic='';count=10;$('org').value='';$('query').value='';$('range').value='365';render()};
 function group(name,arr,show=false){if(!arr.length)return;const h=elem('h2',name);if(show)h.append(elem('span',arr.length+' 条'));out.append(h,...arr.map(card))}
 function render(){
 for(const x of document.querySelectorAll('button[value]'))x.setAttribute('aria-pressed',x.value===(x.parentElement.id==='categories'?mode:topic));
 let q=$('query').value.trim().toLowerCase();
-let rows=db.items.filter(x=>(!topic||topic===x.topic)&&(mode==='日报'||x.cats.includes(mode))&&(!q||[x.title,x.original,x.source,x.summary,x.topic,labels[x.topic],x.tags.join(' ')].join(' ').toLowerCase().includes(q)));
+let org=$('org').value,period=Number($('range').value),from=new Date(d.getTime()-(period-1)*86400000).toISOString().slice(0,10);
+let rows=db.items.filter(x=>x.date>=from&&(!org||x.institutions.includes(org))&&(!topic||topic===x.topic)&&(mode==='日报'||x.cats.includes(mode))&&(!q||[x.title,x.original,x.source,x.summary,x.authors,x.doi,x.institutions.join(' '),x.topic,labels[x.topic],x.tags.join(' ')].join(' ').toLowerCase().includes(q)));
 out.replaceChildren();$('more').hidden=true;
-if(!rows.length){out.append(elem('p','近一年没有符合筛选条件的记录。','note'));return}
+if(!rows.length){out.append(elem('p','当前筛选条件下没有记录，可缩短关键词或重置筛选。','note'));return}
 let archive=rows;
-if(mode==='日报'&&!q){
+if(mode==='日报'&&!q&&!org&&period===365){
 const isReport=x=>x.kind==='观测报告',current=rows.filter(x=>x.date===db.day),recent=rows.filter(x=>x.date<db.day&&!isReport(x)),news=current.filter(x=>!isReport(x));
 group(today+'发布',news,true);
 if(!news.length)out.append(elem('p',today+'暂未收录新发布的新闻、论文或实验项目。','note'));
@@ -103,7 +117,7 @@ group(today+'观测报告',current.filter(isReport),true);
 group(today+'补录',recent.filter(x=>x.added===db.day),true);
 archive=recent.filter(x=>x.added!==db.day);
 }
-group(q?'检索结果':mode==='日报'?'近期研究进展':'近一年 · '+mode,archive.slice(0,count));
+group((q||org||period!==365)?'检索结果（'+rows.length+' 条）':mode==='日报'?'近期研究进展':'近一年 · '+mode,archive.slice(0,count));
 $('more').hidden=archive.length<=count;$('more').textContent='查看更多（剩余 '+Math.max(0,archive.length-count)+' 条）'
 }
 $('more').onclick=()=>{count+=10;render()};$('query').oninput=()=>{count=10;render()};render();

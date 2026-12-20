@@ -169,4 +169,44 @@ def datacite(since, until, get):
                    affiliations=_names(a.get("name") if isinstance(a, dict) else a for a in institutions))
 
 
-SOURCES = {"NASA NTRS": ntrs, "Europe PMC": europe_pmc, "DataCite": datacite}
+def pubmed(since, until, get):
+    """Look up optics journals by title/abstract and read their public PubMed XML records."""
+    from xml.etree import ElementTree as ET
+    from datetime import datetime
+    base="https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+    words=("satellite laser ranging","lunar laser ranging","debris laser ranging","laser time transfer",
+           "optical time transfer","optical two-way time","laser frequency transfer","free-space time-frequency transfer")
+    term=" OR ".join(f'"{s}"[Title/Abstract]' for s in words)
+    params=dict(db="pubmed",term="("+term+")",datetype="pdat",mindate=since.replace("-","/"),
+                maxdate=until.replace("-","/"),retmax=75,retmode="json",tool="LaserDaily")
+    ids=json.loads(get(base+"esearch.fcgi?"+urlencode(params)))["esearchresult"]["idlist"]
+    if not ids: return
+    params=dict(db="pubmed",id=",".join(ids),retmode="xml",tool="LaserDaily")
+    root=ET.fromstring(get(base+"efetch.fcgi?"+urlencode(params)))
+    def inner(node):
+        return " ".join("".join(node.itertext()).split()) if node is not None else ""
+    for item in root.findall("PubmedArticle"):
+        art=item.find("MedlineCitation/Article")
+        if art is None:continue
+        dates=[]
+        for part in art.findall("ArticleDate")+art.findall("Journal/JournalIssue/PubDate"):
+            try:
+                y,m,dd=[part.findtext(k,"") for k in ("Year","Month","Day")]
+                mm=int(m) if m.isdigit() else datetime.strptime(m[:3],"%b").month
+                dates.append(date(int(y),mm,int(dd)).isoformat())
+            except ValueError:pass
+        day=min(dates,default="")
+        title=inner(art.find("ArticleTitle")).rstrip(".")
+        if not title or not since<=day<=until:continue
+        doi=_doi(item.findtext("PubmedData/ArticleIdList/ArticleId[@IdType='doi']"))
+        no=item.findtext("MedlineCitation/PMID")
+        authors=[(" ".join([a.findtext("ForeName",""),a.findtext("LastName","")]).strip() or
+                  a.findtext("CollectiveName","")) for a in art.findall("AuthorList/Author")]
+        yield dict(original=title,date=day,doi=doi,kind="期刊论文",
+                   url=_doi_link(doi) if doi else f"https://pubmed.ncbi.nlm.nih.gov/{no}/",
+                   source=art.findtext("Journal/Title") or "PubMed",authors=", ".join(_names(authors)),
+                   affiliations=_names(inner(a) for a in art.findall("AuthorList/Author/AffiliationInfo/Affiliation"))[:10],
+                   summary=" ".join(inner(t) for t in art.findall("Abstract/AbstractText")))
+
+
+SOURCES = {"NASA NTRS": ntrs, "Europe PMC": europe_pmc, "DataCite": datacite, "PubMed": pubmed}
