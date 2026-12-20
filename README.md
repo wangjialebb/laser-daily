@@ -1,6 +1,6 @@
 ![空间激光研究日报](cover.svg)
 
-**2026-12-20**　15:00 北京时间　今日已检查 28/31 个来源
+**2026-12-20**　15:03 北京时间　今日已检查 30/32 个来源
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
@@ -16,6 +16,9 @@
 欧洲定轨中心以微波观测解算的 GNSS 轨道为基准，分测站列出激光测距残差的均值和标准差，可用于检查测站偏差与导航卫星轨道质量。
 
 ## 当日补录
+
+### [全球时回声:通过卫星激光测距进行光-域相协调试验](https://doi.org/10.5281/zenodo.20365467)
+2026-12-15　·　卫星激光测距　·　软件发布　·　DataCite
 
 ### [pySLR 开放测站级卫星激光测距分析代码与结果](https://doi.org/10.5281/zenodo.25125474)
 2026-12-12　·　卫星激光测距　·　软件发布　·　DataCite
@@ -51,11 +54,6 @@
 2026-11-11　·　激光时频传递　·　预印本　·　arXiv
 
 团队在千米级光纤链路上模拟从静止加速到 400 m/s 的过程。经事后处理，在整个速度变化过程中都能以亚皮秒精度连续跟踪两端钟差。
-
-### [华东师大在运动平台间实现优于 10 ps 的激光时间传递](https://doi.org/10.1109/lpt.2026.3708454)
-2026-11-01　·　激光时频传递　·　期刊论文　·　IEEE Photonics Technology Letters
-
-团队对运动引起的钟差误差进行补偿，结合 532 nm 高速单光子探测，在 10 ms 积分时间内将钟差测量不确定度降至 10 ps 以下。
 
 ## 近期新闻
 
@@ -129,6 +127,7 @@ NASA 计划由阿尔忒弥斯任务宇航员在月球南极部署 ALLR，改善�
 
 <details><summary>卫星激光测距</summary>
 
+- 2026-12-15　[全球时回声:通过卫星激光测距进行光-域相协调试验](https://doi.org/10.5281/zenodo.20365467)
 - 2026-12-15　[ITRF 数据改用 HTTPS 下载](https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2961/)
 - 2026-12-14　[欧洲激光测距数据中心新增印度导航卫星 IRNSS-1L](https://edc.dgfi.tum.de/en/news/)
 - 2026-12-12　[pySLR 开放测站级卫星激光测距分析代码与结果](https://doi.org/10.5281/zenodo.25125474)
@@ -231,6 +230,6 @@ NASA 计划由阿尔忒弥斯任务宇航员在月球南极部署 ALLR，改善�
 </details>
 
 ---
-检索来源包括 Crossref、arXiv、NASA ILRS、上海天文台、云南天文台、国家授时中心、长春人卫站、EUROLAS SLR-Mail、EUROLAS SLR-Report、国家天文台、紫金山天文台、国家空间科学中心、精密测量院、上海光机所、西安光机所、长春光机所、中国科大、NASA 新闻、NASA Science、NASA JPL、ESA、ESA Earth Observation、ESA Human Spaceflight、ESA NAVISP、EUSPA、NIST、JAXA、CSA、NASA NTRS、Europe PMC、DataCite。
+检索来源包括 Crossref、arXiv、NASA ILRS、上海天文台、云南天文台、国家授时中心、长春人卫站、EUROLAS SLR-Mail、EUROLAS SLR-Report、国家天文台、紫金山天文台、国家空间科学中心、精密测量院、上海光机所、西安光机所、长春光机所、中国科大、NASA 新闻、NASA Science、NASA JPL、ESA、ESA Earth Observation、ESA Human Spaceflight、ESA NAVISP、EUSPA、NIST、JAXA、CSA、NASA NTRS、Europe PMC、DataCite、PubMed。
 
 以原文发布日期为准，观测时段详见原始报告。会议报告与预印本均标明类型。数据库收录可能有延迟。
