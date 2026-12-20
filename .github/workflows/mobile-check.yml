@@ -1,0 +1,17 @@
+name: 手机阅读入口检查
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/mobile_check.py'
+permissions:
+  contents: read
+jobs:
+  urls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/mobile_check.py
