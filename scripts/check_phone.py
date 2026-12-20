@@ -13,7 +13,7 @@ def get(url):
 def read(name,base=BASE):
     try:
         url=base+name
-        count=totals[next(g for g in FILES if name.endswith('/'+FILES[g]+'.ipynb'))] if name.startswith('mobile/') else 6
+        count=totals[next(g for g in FILES if name.endswith('/'+FILES[g]+'.ipynb'))] if name in PATHS[1:] else 6
         for i,suffix in enumerate(('', '?flush_cache=true', '', '')):
             if i:
                 time.sleep((0, 2, 3, 6)[i])
@@ -21,6 +21,9 @@ def read(name,base=BASE):
                 raw,kind,cache=get(url+suffix)
             except OSError as ex:
                 print('Mobile retry',url+suffix,i+1,str(ex)[:100])
+                if i==0 and hasattr(ex,'read'):
+                    problem = re.findall(r'<(?:h1|h2|p|title)[^>]*>([^<]+)',ex.read(45000).decode('utf8','replace'))
+                    print('Mobile status',url, ' '.join(problem)[:300])
                 if i==3:raise
                 continue
             html=raw.decode('utf8','replace')
@@ -30,7 +33,7 @@ def read(name,base=BASE):
             valid=kind=='text/html' and fresh and embedded>=count
             if suffix=='' and valid:break
         print('Mobile page',url,len(raw),kind,'release',expected in html,'embedded',embedded,'articles',source,'links',html.count("/mobile/"),'ok',valid)
-        if name=='today.ipynb':
+        if name==PATHS[0]:
             print('Mobile static resources',re.findall(r'<(?:script|link) [^>]*?(?:src|href)="(https?://[^/"]+)',html)[:15])
         return valid
     except Exception as e:print('Mobile page',url,str(e)[:120]);return False
@@ -47,6 +50,7 @@ with concurrent.futures.ThreadPoolExecutor(4) as p:
     if not checks[0]:
         alternatives=['https://nbviewer.org/urls/'+s for s in (
             'raw.githubusercontent.com/wangjialebb/laser-daily/main/',
-            'cdn.jsdelivr.net/gh/wangjialebb/laser-daily@main/')]
-        list(p.map(lambda b:read('today.ipynb',b),alternatives))
+            'cdn.jsdelivr.net/gh/wangjialebb/laser-daily/')]
+        list(p.map(lambda b:read(PATHS[0],b),alternatives))
+    read('today.ipynb')
 if not all(checks): print('::warning::部分手机缓存可能尚未同步，请以页内日期为准')

@@ -8,11 +8,11 @@ import base64, json, sys, re, time, concurrent.futures
 from reading import TOPICS, ROOT, DOCS, CC, reference, web
 
 BASE='https://nbviewer.org/github/wangjialebb/laser-daily/blob/main/'
-JOURNAL=BASE+'today.ipynb'
+JOURNAL=BASE+'mobile/home.ipynb'
 FILES={'SLR':'slr','SDLR':'debris','LTT':'time','LIDAR':'lidar','OPTICAL':'optical','HEL':'energy','OBS':'observations'}
 NAMES={**TOPICS,'OBS':'例行观测报告'}
 SHORT={'SLR':'卫星测距','SDLR':'碎片测距','LTT':'时频传递','LIDAR':'激光雷达','OPTICAL':'光通信与跟踪','HEL':'高能激光','OBS':'例行观测报告'}
-PATHS=['today.ipynb']+['mobile/'+f+'.ipynb' for f in FILES.values()]
+PATHS=['mobile/home.ipynb']+['mobile/'+f+'.ipynb' for f in FILES.values()]
 INK='#102e45'
 TEAL='#006861'
 DIM='#586c76'
@@ -118,6 +118,7 @@ def build():
     top+=directory(rows)
     top+=f'<p style="font-size:15px;margin:10px 0">{jump("#latest","最新选读")}　{jump("#reports","观测快报")}　{jump("#archive","全年索引")}</p>'
     if not published:top+=note('今天暂未收录新发表的研究，以下展示各方向近期进展。')
+    intro=top
     top+=fold("当日发布 · "+str(len(published)),index(published))+fold("当日补录 · "+str(len(extra)),index(extra))+fold("近七天 · "+str(len(week)),index(week))
     top+='<div id="latest">'+heading('近期选读',f'{len(leading)} 篇')+note("点开标题即可看配图和中文解读。")+'</div>'
     pages=[top]+[entry(x,d,i<2) for i,x in enumerate(leading)]
@@ -137,6 +138,12 @@ def build():
     directory_html+=note(e(d['quality'])+'。北京时间每日 07:17、22:37 左右采集，公开页面可能稍有缓存。')
     if d.get('pending'):directory_html+=note('暂未同步　'+e('、'.join(d['pending'])))
     pages.append(directory_html+'</div>')
+    write('today.ipynb',pages)
+    # Keep the entry page light. Detailed year indices remain in the complete edition.
+    pages[0]=intro
+    pages[0]+=fold('当天新发表',index(published[:20]))+fold('本周新发表',index(week[:20]))
+    pages[0]+='<div id="latest">'+heading('近期选读',f'{len(leading)} 篇')+note('点开标题即可看配图和中文解读。')+'</div>'
+    pages[-1]='<div id="archive">'+heading('全年索引',f'共 {len(rows)} 条')+directory(rows)+note("选择方向后可按月份阅读。")+note(jump(BASE+'briefing.ipynb','完整图文档案与机构索引 ↗')+'　'+jump('#start','返回页首 ↑'))+note('北京时间每日 07:17、22:37 左右采集，页面缓存可能稍有延迟。')+'</div>'
     write(PATHS[0],pages)
     for g,name in FILES.items():
         selection=[x for x in rows if group(x)==g]
