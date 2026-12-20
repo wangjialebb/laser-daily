@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '*.py'
+      - 'scripts/reading.py'
       - 'initial.json'
       - 'template.html'
       - 'night.svg'
@@ -35,16 +36,21 @@ jobs:
         with:
           ref: ${{ github.event.repository.default_branch }}
       - name: 检索、去重并生成网页
-        run: python3 publish.py
+        run: |
+          python3 publish.py
+          python3 scripts/reading.py
       - name: 保存日报与观测档案
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add archive.json README.md docs/index.html
+          git add archive.json README.md docs/index.html daily.ipynb
           if ! git diff --cached --quiet; then
             git commit -m "更新空间激光研究日报 $(TZ=Asia/Shanghai date +'%F %R')"
             git push
           fi
+      - name: 核对公开阅读页
+        continue-on-error: true
+        run: python3 scripts/reading.py --check
       - id: hosting
         name: 检查网页发布设置
         env:
