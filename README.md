@@ -1,6 +1,6 @@
 ![空间激光研究日报](cover.svg)
 
-**2026-12-20**　14:50 北京时间　今日已检查 27/30 个来源
+**2026-12-20**　15:00 北京时间　今日已检查 28/31 个来源
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
@@ -17,37 +17,45 @@
 
 ## 当日补录
 
-### [JVGPYsicsProver: 利安4型图书馆、解决问题和检查脚本,用于“用U(1)\_{B-L}门户网站对类似同步力的第五力进行激光测距限制和矮边际试验”。](https://doi.org/10.5281/zenodo.24798909)
-2026-12-19　·　卫星激光测距　·　软件发布　·　DataCite
-
-由Jundy Von Gomez撰写的“用U(1)\_{B-L}门户对类似同步力第五力的激光测距限制和侏儒-银河试验”(版本v4.1)PDF和随附档案。
-
-### [时间等效原则:月球激光测距和诺尔特韦特效应](https://doi.org/10.5281/zenodo.25247054)
-2026-12-15　·　卫星激光测距　·　软件发布　·　DataCite
-
-在INPOP19a月球激光激光测距残渣中,月亮从太阳延展时,其射程各不相同,配有的共弦振幅为-4.55+0.40毫米。
-
-### [全球时间回声:通过卫星激光测距进行光-域协调试验](https://doi.org/10.5281/zenodo.25246932)
-2026-12-15　·　激光时频传递　·　软件发布　·　DataCite
-
-### [PMSLR 论文配套:分析和“卫星激光测距观测的星级分析”论文的研究结果](https://doi.org/10.5281/zenodo.25125474)
+### [pySLR 开放测站级卫星激光测距分析代码与结果](https://doi.org/10.5281/zenodo.25125474)
 2026-12-12　·　卫星激光测距　·　软件发布　·　DataCite
 
-博士论文第6章分析(卫星激光测距观测\* (Vangelis Zacharis, DSO, NTUA)的理论水平分析):台站协调运动的运行文件及其后续运行成套材料、将其产出转化为该章图表的脚本、闭路和比较脚本以及结果。
+配套资料覆盖测站坐标解算、结果比对与绘图，方便复核学位论文中的测站级分析。
 
-### [根据LAGEOS和LARES2卫星提供的三年SLLR数据,对解决连租效应的分析结果](https://doi.org/10.1360/sspma-2026-0415)
-2026-12-11　·　卫星激光测距　·　期刊论文　·　SCIENTIA SINICA Physica, Mechanica &amp; Astronomica
+### [利用 LAGEOS 与 LARES-2 三年激光测距数据估计参考系拖曳效应](https://doi.org/10.1360/sspma-2026-0415)
+2026-12-11　·　卫星激光测距　·　期刊论文　·　中国科学：物理学 力学 天文学
 
-### [卫星激光测距和GRACE数据合并产生的非银状全球冰和水储存变化](https://doi.org/10.48620/103414)
-2026-12-11　·　卫星激光测距　·　期刊论文　·　DataCite
+研究用两类大地测量卫星的三年测距数据解算 Lense–Thirring 效应，考察地球自转引起的相对论轨道摄动。
 
-### [T11B-3952:卫星激光测距数据和操作异常异常探测模型(SLR SAM):检测硬件变化和故障的工具](https://ntrs.nasa.gov/citations/20260011386)
+### [NASA 推出 SLR SAM 模型，用测距数据识别设备异常](https://ntrs.nasa.gov/citations/20260011386)
 2026-12-07　·　卫星激光测距　·　技术报告　·　美国航天局技术报告库
 
-### [On 芯片和自由空间光学连接的单状集成门式驱动器大型和微二极管](https://doi.org/10.1002/adma.75870)
-2026-11-30　·　激光时频传递　·　期刊论文　·　Advanced Materials
+报告介绍如何结合卫星激光测距数据和测站运行记录，识别硬件变更和故障，辅助测站数据质量检查。
 
-在此,我们报告一个从宏观到微观规模的单一集成门驱动二极管(GDD)平台,该平台将光源排放、检测和静电控制结合到一个用于实施光学连接的单一设备结构中。
+### [月球与卫星激光测距能否分辨单个超大质量黑洞双星？](https://arxiv.org/abs/2612.00204)
+2026-11-30　·　卫星激光测距　·　预印本　·　arXiv
+
+作者估算，在白噪声和初始轨道已知的理想条件下，有望探测到引力波背景，但单个双星的信号通常仍会被背景淹没。
+
+### [卫星激光测距在地月空间飞行器精密定轨中的应用](https://doi.org/10.1360/sspma-2026-0280)
+2026-11-24　·　卫星激光测距　·　期刊论文　·　中国科学：物理学 力学 天文学
+
+研究以 DRO-A 和天都一号为对象，将双程激光测距与地基无线电测距联合定轨，并利用激光观测独立检核无线电定轨的径向精度。
+
+### [三站实测评估 NGLR-1 单角锥对激光测月精度的改善](https://arxiv.org/abs/2611.23393)
+2026-11-17　·　卫星激光测距　·　预印本　·　arXiv
+
+研究用 PEP 分析阿帕奇点、韦策尔和格拉斯三站的单次测量、标准点与残差。与传统反射器阵列相比，单角锥减轻了月球天平动造成的脉冲展宽。
+
+### [电光频梳模拟相对运动，在实验室实现亚皮秒级时间传递](https://arxiv.org/abs/2611.15763)
+2026-11-11　·　激光时频传递　·　预印本　·　arXiv
+
+团队在千米级光纤链路上模拟从静止加速到 400 m/s 的过程。经事后处理，在整个速度变化过程中都能以亚皮秒精度连续跟踪两端钟差。
+
+### [华东师大在运动平台间实现优于 10 ps 的激光时间传递](https://doi.org/10.1109/lpt.2026.3708454)
+2026-11-01　·　激光时频传递　·　期刊论文　·　IEEE Photonics Technology Letters
+
+团队对运动引起的钟差误差进行补偿，结合 532 nm 高速单光子探测，在 10 ms 积分时间内将钟差测量不确定度降至 10 ps 以下。
 
 ## 近期新闻
 
@@ -121,30 +129,20 @@ NASA 计划由阿尔忒弥斯任务宇航员在月球南极部署 ALLR，改善�
 
 <details><summary>卫星激光测距</summary>
 
-- 2026-12-19　[JVGPYsicsProver: 利安4型图书馆、解决问题和检查脚本,用于“用U(1)\_{B-L}门户网站对类似同步力的第五力进行激光测距限制和矮边际试验”。](https://doi.org/10.5281/zenodo.24798909)
-- 2026-12-15　[时间等效原则:月球激光测距和诺尔特韦特效应](https://doi.org/10.5281/zenodo.25247054)
 - 2026-12-15　[ITRF 数据改用 HTTPS 下载](https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2961/)
 - 2026-12-14　[欧洲激光测距数据中心新增印度导航卫星 IRNSS-1L](https://edc.dgfi.tum.de/en/news/)
-- 2026-12-12　[PMSLR 论文配套:分析和“卫星激光测距观测的星级分析”论文的研究结果](https://doi.org/10.5281/zenodo.25125474)
-- 2026-12-11　[根据LAGEOS和LARES2卫星提供的三年SLLR数据,对解决连租效应的分析结果](https://doi.org/10.1360/sspma-2026-0415)
-- 2026-12-11　[卫星激光测距和GRACE数据合并产生的非银状全球冰和水储存变化](https://doi.org/10.48620/103414)
-- 2026-12-07　[T11B-3952:卫星激光测距数据和操作异常异常探测模型(SLR SAM):检测硬件变化和故障的工具](https://ntrs.nasa.gov/citations/20260011386)
+- 2026-12-12　[pySLR 开放测站级卫星激光测距分析代码与结果](https://doi.org/10.5281/zenodo.25125474)
+- 2026-12-11　[利用 LAGEOS 与 LARES-2 三年激光测距数据估计参考系拖曳效应](https://doi.org/10.1360/sspma-2026-0415)
+- 2026-12-07　[NASA 推出 SLR SAM 模型，用测距数据识别设备异常](https://ntrs.nasa.gov/citations/20260011386)
 - 2026-12-05　[用十年 LAGEOS 数据改进地心运动估计](https://dhdwxb.cbpt.cnki.net/portal/journal/portal/client/paper/26f4ce190d7e932d262b19fac5e97650)
 - 2026-12-02　[月球激光测距检验国际月球参考框架 ILuRF2026](https://doi.org/10.1007/1345_2026_440)
-- 2026-11-30　[超大大小型黑洞二进制 隐藏在月球和卫星激光测距中 由它们自己自重浪背景所隐藏](https://arxiv.org/abs/2612.00204)
+- 2026-11-30　[月球与卫星激光测距能否分辨单个超大质量黑洞双星？](https://arxiv.org/abs/2612.00204)
 - 2026-11-30　[IERS 开放 ITRF2020-u2025 激光测距参考框架数据](https://datacenter.iers.org/products/reference-systems/terrestrial/itrf/itrf2020-u2025/)
-- 2026-11-29　[月球激光测距再回射反射器:速度异常和破坏模式](https://ntrs.nasa.gov/citations/29821544062324)
-- 2026-11-29　[十五年的精密月球激光激光测距与阿帕洛:数据减少和校准](https://ntrs.nasa.gov/citations/27824782387823)
-- 2026-11-29　[利用卫星激光测距测量格陵兰和南极洲冰量变化](https://ntrs.nasa.gov/citations/26654842885117)
-- 2026-11-29　[“从第一个空间载程激光测距干涉计中抽取的时空地球重力场模型”](https://ntrs.nasa.gov/citations/80496584739402)
-- 2026-11-29　[卫星激光测距 · 地月空间](https://ntrs.nasa.gov/citations/29673223468419)
-- 2026-11-29　[新加速计移植数据对大型大型大型大型大型大型超强跟踪卫星国际激光测距观测和每月可变时重力和质子溶液的影响](https://ntrs.nasa.gov/citations/31558704327926)
-- 2026-11-24　[应用卫星激光测距以精确确定Cislunar航天器的轨道](https://doi.org/10.1360/sspma-2026-0280)
+- 2026-11-24　[卫星激光测距在地月空间飞行器精密定轨中的应用](https://doi.org/10.1360/sspma-2026-0280)
 - 2026-11-24　[QZS-7 导航卫星征集全球激光联测支持](https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2957/)
-- 2026-11-23　[卫星激光测距 · 地月空间](https://doi.org/10.21203/rs.3.rs-11679004/v1)
 - 2026-11-23　[NASA 新一代激光测距系统在北极投入运行](https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/)
 - 2026-11-19　[联合七颗低轨卫星估计激光测距站的距离偏差](https://doi.org/10.1007/1345_2026_427)
-- 2026-11-17　[与PEP一起对NGLR-1数据进行月球激光测距分析,以及MPAC的前景:达到一毫米射程精确度](https://arxiv.org/abs/2611.23393)
+- 2026-11-17　[三站实测评估 NGLR-1 单角锥对激光测月精度的改善](https://arxiv.org/abs/2611.23393)
 - 2026-11-09　[测站分级如何影响 Swarm 星座的三维轨道检核](https://doi.org/10.1016/j.geog.2026.10.016)
 - 2026-11-04　[云南天文台用 LLRToolKit 生成地月测距预报并检验观测残差](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=65)
 - 2026-11-04　[NASA 计划在月球南极部署单角锥激光反射器](https://ntrs.nasa.gov/citations/20260010467)
@@ -159,6 +157,7 @@ NASA 计划由阿尔忒弥斯任务宇航员在月球南极部署 ALLR，改善�
 - 2026-06-03　[小型测站 Omni-SLR 成功测至 LAGEOS 卫星](https://doi.org/10.1007/s00190-026-02066-5)
 - 2026-05-28　[上海 5 kHz 测距系统的 LAGEOS 标准点精度达到 0.9 mm](https://www.cas.cn/syky/202605/t20260526_5110890.shtml)
 - 2026-03-19　[GPS III SV-09 开始常规激光测距](https://science.nasa.gov/centers-and-facilities/goddard/nasa-laser-reflecting-instrument-makes-gps-satellite-more-accurate/)
+- 2026-01-16　[联合卫星激光测距与 GRACE 数据，重建全球冰量和水储量变化](https://doi.org/10.3390/rs18020313)
 - 2026-01-09　[三站共视激光测距评估地月航天器单点定位能力](https://doi.org/10.3724/ati2025084)
 
 </details>
@@ -185,16 +184,12 @@ NASA 计划由阿尔忒弥斯任务宇航员在月球南极部署 ALLR，改善�
 
 <details><summary>激光时频传递</summary>
 
-- 2026-12-15　[全球时间回声:通过卫星激光测距进行光-域协调试验](https://doi.org/10.5281/zenodo.25246932)
 - 2026-12-15　[欧空局启动 OpSTAR 光学授时与测距在轨验证任务采购](https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/esa-s-navigation-and-connectivity-programmes-one-year-after-the-ministerial-council)
 - 2026-12-14　[行星际导航中，如何从时间观测量分离钟差和信号传播延迟？](https://doi.org/10.3390/timespace2040013)
-- 2026-11-30　[On 芯片和自由空间光学连接的单状集成门式驱动器大型和微二极管](https://doi.org/10.1002/adma.75870)
-- 2026-11-29　[大气层动荡对部分对等双向光时传输链点的时间安排不稳定的影响](https://ntrs.nasa.gov/citations/13220098175869)
 - 2026-11-23　[ACES 激光链路仿真显示数日内可测得分米级站间高差](https://www.mdpi.com/2072-4292/18/23/4027)
-- 2026-11-16　[关于整项解决模糊性在保持公私伙伴关系时间连接方面所起的作用](https://doi.org/10.1186/s43020-026-00233-9)
 - 2026-11-14　[113 公里自由空间链路验证高速运动下的飞秒级时频传递](https://arxiv.org/abs/2611.19263)
-- 2026-11-11　[在电-电-电频率波束模拟运动下进行亚光第二光时传输](https://arxiv.org/abs/2611.15763)
-- 2026-11-01　[移动平台 Sub- 10 子光秒激光器时间传输](https://doi.org/10.1109/lpt.2026.3708454)
+- 2026-11-11　[电光频梳模拟相对运动，在实验室实现亚皮秒级时间传递](https://arxiv.org/abs/2611.15763)
+- 2026-11-01　[华东师大在运动平台间实现优于 10 ps 的激光时间传递](https://doi.org/10.1109/lpt.2026.3708454)
 - 2026-11-01　[ACES 披露欧洲激光授时实验的首批在轨比对结果](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=55)
 - 2026-10-22　[美国 R2P2 团队在高山与平原间比对两台镱光钟](https://www.colorado.edu/2026/10/22/quantum-technology-elevated)
 - 2026-10-22　[长春理工大学量化大气闪烁对 1 km 自由空间同步测距的影响](https://www.mdpi.com/2304-6732/13/11/992)
@@ -236,6 +231,6 @@ NASA 计划由阿尔忒弥斯任务宇航员在月球南极部署 ALLR，改善�
 </details>
 
 ---
-检索来源包括 Crossref、arXiv、NASA ILRS、上海天文台、云南天文台、国家授时中心、长春人卫站、EUROLAS SLR-Mail、EUROLAS SLR-Report、国家天文台、紫金山天文台、国家空间科学中心、精密测量院、上海光机所、西安光机所、长春光机所、中国科大、NASA Science、NASA JPL、ESA、ESA Earth Observation、ESA Human Spaceflight、ESA NAVISP、EUSPA、NIST、JAXA、CSA、NASA NTRS、Europe PMC、DataCite。
+检索来源包括 Crossref、arXiv、NASA ILRS、上海天文台、云南天文台、国家授时中心、长春人卫站、EUROLAS SLR-Mail、EUROLAS SLR-Report、国家天文台、紫金山天文台、国家空间科学中心、精密测量院、上海光机所、西安光机所、长春光机所、中国科大、NASA 新闻、NASA Science、NASA JPL、ESA、ESA Earth Observation、ESA Human Spaceflight、ESA NAVISP、EUSPA、NIST、JAXA、CSA、NASA NTRS、Europe PMC、DataCite。
 
 以原文发布日期为准，观测时段详见原始报告。会议报告与预印本均标明类型。数据库收录可能有延迟。
