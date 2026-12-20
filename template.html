@@ -37,7 +37,7 @@ const topics={SLR:'卫星激光测距',SDLR:'碎片激光测距',LTT:'激光时�
 const external=(u,title)=>`<a href="${url(u)}" target="_blank" rel="noopener noreferrer">${esc(title)} ↗</a>`;
 const read=(k,f)=>{try{return JSON.parse(localStorage.getItem('laser-atlas.v1.'+k))??f}catch{return f}},write=(k,v)=>{try{localStorage.setItem('laser-atlas.v1.'+k,JSON.stringify(v));return true}catch{return false}};
 const code=x=>x.day+' '+x.stamp.slice(0,5), valid=x=>x&&Array.isArray(x.items)&&x.items.length&&x.items.every(r=>r.id&&r.picture&&r.cats&&r.institutions&&Array.isArray(r.tags)&&Object.hasOwn(topics,r.topic))&&Array.isArray(x.stations);
-let D=JSON.parse($('#edition').textContent),cached=read('cache-v2',null);
+let D=JSON.parse($('#edition').textContent),cached=read('cache-v3',null);
 if(valid(cached)&&code(cached)>code(D))D=cached;
 let saved=read('bookmarks',{}),mode='home',all=[],news=[],reports=[],groups=[],orgs=[],stations=[],view=[],expand=12,pageBefore='',previousY=0,prior='',clockMonth='',zoomZone='世界',stationId='',filesTab='专题',filter,notifyTimer;
 const reset=()=>{filter={q:'',topic:'',kind:'',period:'',image:'',org:'',group:''};expand=12};
@@ -262,7 +262,7 @@ async function refresh(manual=false){
    const resp=await fetch(src,{cache:'no-cache',credentials:'omit',signal:ctl.signal});if(!resp.ok)return;
    const x=await resp.json();if(!valid(x))return;found=true;
    if(code(x)>code(D)){
-    D=x;write('cache-v2',D);prepare();changed=true;
+    D=x;write('cache-v3',D);prepare();changed=true;
     if(mode==='apps'&&document.activeElement?.id==='appQuery')showApps();else if(mode==='home'&&document.activeElement?.id==='query'){results();document.querySelector('.hero .over').textContent=D.day+' · '+D.stamp}
     else render(true);
    }

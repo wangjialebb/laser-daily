@@ -1341,5 +1341,339 @@
     ],
     "topic": "LIDAR",
     "connection": "可用于研究强回波时探测死时间造成的到达时刻分布畸变及其处理开销。"
+  },
+  {
+    "url": "https://doi.org/10.5281/zenodo.25387001",
+    "date": "2026-12-18",
+    "original": "Experimental terrestrial snow depth on Svalbard (Adventdalen, Ny-Ålesund, Hornsund) from ICESat-2 ATL03 laser altimetry, 2019–2025",
+    "authors": "Ricker, Robert",
+    "doi": "10.5281/zenodo.25387001",
+    "source": "DataCite",
+    "topic": "LIDAR",
+    "kind": "数据发布",
+    "title": "ICESat-2 沿轨测高数据用于斯瓦尔巴群岛积雪深度估计",
+    "evidence": "数据发布",
+    "summary": "这组实验性数据使用 ICESat-2 的 ATL03 光子数据，覆盖 2019—2025 年斯瓦尔巴群岛三处区域。产品提供沿卫星轨迹的陆地雪深估计。",
+    "connection": "同一条轨迹上的光子高程依赖轨道位置、指向和光行时。雪深产品还需区分地表高度与积雪表面高度。",
+    "tags": [
+      "ICESat-2",
+      "ATL03",
+      "激光测高"
+    ],
+    "institutions": [
+      "NORCE 挪威研究中心"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.5194/egusphere-2026-7813",
+    "date": "2026-12-17",
+    "original": "Validation of EarthCARE ATLID Aerosol Retrievals and Evaluation of CAMS Near-Real-Time Forecasts: Case Studies Including the 2025 Canadian Wildfires",
+    "authors": "Xuemei Wang, David Patrick Donovan, Athanasios Tsikerdekis, Ping Wang, Gerd-Jan van Zadelhoff",
+    "doi": "10.5194/egusphere-2026-7813",
+    "source": "Copernicus GmbH",
+    "topic": "LIDAR",
+    "kind": "预印本",
+    "title": "EarthCARE 激光雷达如何检验气溶胶预报？",
+    "evidence": "预印本",
+    "summary": "团队将 ATLID 的气溶胶光学厚度产品与 AERONET 日、月观测对照，检验时段为 2024 年 12 月至 2025 年 11 月。研究还用加拿大野火等案例评估 CAMS 的近实时预报。",
+    "connection": "气溶胶廓线影响光链路的透过率。SLR 站可关注其对回波强度和观测可用性的影响。",
+    "tags": [
+      "EarthCARE",
+      "ATLID",
+      "气溶胶"
+    ],
+    "institutions": [
+      "荷兰皇家气象研究所"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.17725/j.rensit.2026.18.657",
+    "date": "2026-12-14",
+    "original": "High-Precision Non-Line-of-Sight Ranging Using an SNSPD-Based Single-Photon Lidar System",
+    "authors": "Makhlouf Mazen, Roman V. Ozhegov, Gregory N. Goltsman",
+    "doi": "10.17725/j.rensit.2026.18.657",
+    "source": "Radioelectronics. Nanosystems. Information Technologies.",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "超导纳米线单光子探测器用于非视距激光测距",
+    "evidence": "期刊论文",
+    "summary": "论文介绍基于超导纳米线单光子探测器的非视距激光雷达系统，研究目标与收发设备之间缺少直接视线时的测距问题。",
+    "connection": "可对照两类系统的弱回波探测与到达时间测量。非视距传播包含额外光程，距离模型与星地直视链路不同。",
+    "tags": [
+      "SNSPD",
+      "单光子探测",
+      "非视距测距"
+    ],
+    "institutions": []
+  },
+  {
+    "url": "https://eos-aus.com/news/eos-brings-ai-enabled-autonomy-to-the-counter-uas-fight-copy/",
+    "date": "2026-12-14",
+    "original": "Bloomberg: Australian Space Firm EOS Pitches Mobile Laser Weapon to Germany",
+    "source": "澳大利亚 EOS",
+    "topic": "HEL",
+    "kind": "机构动态",
+    "title": "EOS 介绍面向德国市场的移动式激光系统提案",
+    "evidence": "媒体报道",
+    "summary": "EOS 官网转载了彭博社有关移动式激光系统的报道，内容涉及面向德国市场的方案推介与产业合作意向。该报道没有披露项目签约、交付或独立验收结果。",
+    "connection": "移动光电平台涉及设备集成与光学跟踪。此条仅作为行业动向，未提供可与 SLR 测站比较的测量精度。",
+    "tags": [
+      "EOS",
+      "激光武器",
+      "移动光电平台"
+    ],
+    "institutions": [
+      "澳大利亚 EOS"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1364/optica.613716",
+    "date": "2026-12-11",
+    "original": "Phase-sensitive single-photon LiDAR via computational holography",
+    "authors": "Cheng Zhang, Ci Huo, Yupeng Wang, Mengyu Xie, Baoqing Sun",
+    "doi": "10.1364/optica.613716",
+    "source": "Optica",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "计算全息让单光子激光雷达同时测得距离和相位",
+    "evidence": "实验验证",
+    "summary": "山东大学团队在《Optica》论文中将飞行时间测距与光学相位恢复结合。飞行时间观测给出毫米量级的绝对位置，相位信息用于精细分辨局部相对深度。",
+    "connection": "绝对位置与相对深度分辨率是两种指标。对照 SLR 时需明确比较的是哪一个观测量。",
+    "tags": [
+      "计算全息",
+      "单光子测距",
+      "光学相位"
+    ],
+    "institutions": [
+      "山东大学"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1364/oe.618976",
+    "date": "2026-12-10",
+    "original": "Single-Photon LiDAR Depth and Reflectivity Estimation for Low-Flux Dynamic Scenes",
+    "authors": "Hashan Weerasooriya, Weijian Zhang, Prateek Chennuri, Istvan Gyongy, Stanley Chan",
+    "doi": "10.1364/oe.618976",
+    "source": "Optics Express",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "低光子通量下，如何同时估计运动场景的深度和反射率？",
+    "evidence": "期刊论文",
+    "summary": "该研究聚焦动态场景中的稀疏单光子回波，分别估计与光程有关的目标深度和与回波强度有关的反射率。",
+    "connection": "碎片测距也会遇到目标运动和反射强度同时变化的问题，适合对照弱光下的距离估计方法。",
+    "tags": [
+      "单光子探测",
+      "动态场景",
+      "反射率"
+    ],
+    "institutions": []
+  },
+  {
+    "url": "https://doi.org/10.1364/ao.619438",
+    "date": "2026-12-10",
+    "original": "Integrated analog and photon-counting lidar acquisition system with on-board signal fusion",
+    "authors": "Ruixin Gui, Chenbo Xie, Jianfeng Chen, Jie Lu, Ruhang Zhang, Fan Ding, Kunming Xing, Bangxin Wang",
+    "doi": "10.1364/ao.619438",
+    "source": "Applied Optics",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "安徽光机所等将模拟采样与光子计数集成到同一块激光雷达采集板",
+    "evidence": "系统研制",
+    "summary": "研究人员在同一块采集板上结合模拟探测和光子计数，并在板上融合信号。目标是让大气激光雷达同时记录较强的后向散射信号和微弱回波。",
+    "connection": "可对照强回波饱和与弱回波遗漏问题。SLR 支持不同探测通道时，还需考虑各通道的时间延迟。",
+    "tags": [
+      "光子计数",
+      "动态范围",
+      "信号采集"
+    ],
+    "institutions": [
+      "中国科大",
+      "安徽光机所"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1364/ao.612624",
+    "date": "2026-12-10",
+    "original": "Physics-consistent conditional diffusion for single-photon lidar imaging through scattering media with limited-calibration data",
+    "authors": "Peiyang Xing, Xia Wang, Linhao Li, Dongwei Wang, Yanghanyue Hu",
+    "doi": "10.1364/ao.612624",
+    "source": "Applied Optics",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "标定数据有限时，如何从散射光子重建三维图像？",
+    "evidence": "期刊论文",
+    "summary": "论文提出物理约束的条件扩散方法，先学习从散射测量到三维目标的映射，再将重建结果投回观测空间，检验它是否能解释收到的光子信号。",
+    "connection": "散射会改变光子的空间和时间分布。用观测检验重建结果的思路也适用于评估弱回波筛选方法。",
+    "tags": [
+      "单光子成像",
+      "散射",
+      "标定"
+    ],
+    "institutions": []
+  },
+  {
+    "url": "https://doi.org/10.3390/rs18244254",
+    "date": "2026-12-09",
+    "original": "EarthCARE Evaluation of Operational Himawari-9 Cloud Products over East Asia: Detection Sensitivity, Height-Error Diagnostics and Pixel-Level Uncertainty",
+    "authors": "Shentao Wang, Yue Hong, Ka Po Wong, Jin Yeu Tsou, Yuanzhi Zhang",
+    "doi": "10.3390/rs18244254",
+    "source": "Remote Sensing",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "用 EarthCARE 激光雷达检验向日葵九号的云顶高度",
+    "evidence": "产品检验",
+    "summary": "研究人员将 EarthCARE 的沿轨廓线与东亚上空的静止气象卫星像元匹配。白天共同有效的样本中，NOAA 与 JAXA 云产品给出的云顶高度平均比激光雷达低 2.3 和 2.7 km。",
+    "connection": "SLR 测站选用云产品评估观测条件时，需要考虑不同传感器的探测灵敏度和对高薄云的识别差异。",
+    "tags": [
+      "EarthCARE",
+      "ATLID",
+      "云层"
+    ],
+    "institutions": []
+  },
+  {
+    "url": "https://doi.org/10.1117/12.3122050",
+    "date": "2026-12-05",
+    "original": "Study on the distortion characteristics of asymmetric pulses in photon-counting LiDAR",
+    "authors": "Jianli Yu, Haomeng Yin, Ze Jiang, Zelin Yue, Hui Zhao, Xuewu Fan",
+    "doi": "10.1117/12.3122050",
+    "source": "Optoelectronic Imaging and Multimedia Technology XIII",
+    "topic": "LIDAR",
+    "kind": "会议报告",
+    "title": "光子计数激光雷达的非对称脉冲如何发生畸变？",
+    "evidence": "会议报告",
+    "summary": "该会议论文考察信号光通量和背景噪声对非对称脉冲记录的影响，重点讨论光子计数损失与回波时间分布畸变。",
+    "connection": "回波分布发生偏移时，测距时刻也可能偏移。SLR 的首光子偏差和强度相关距离偏差可作为对照。",
+    "tags": [
+      "光子计数",
+      "脉冲畸变",
+      "首光子偏差"
+    ],
+    "institutions": []
+  },
+  {
+    "url": "https://doi.org/10.1080/22797254.2026.2762241",
+    "date": "2026-12-03",
+    "original": "A shallow-water bathymetry method for ICESat-2 single-photon LiDAR point clouds based on MAD-DBSCAN and density peak interpolation",
+    "authors": "Qinshu Pang, Chang Wang, Fan Mo, Jun Song, Xiaodong Niu, Jinjie He, Li Liu",
+    "doi": "10.1080/22797254.2026.2762241",
+    "source": "European Journal of Remote Sensing",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "ICESat-2 浅水测深研究用密度峰插值找回微弱海底信号",
+    "evidence": "数据验证",
+    "summary": "论文将 MAD-DBSCAN 与密度峰插值结合，处理水体散射、背景干扰和点密度不均。六组数据上，海底光子识别的平均召回率为 98.71%，平均 F1 分数为 97.05%。",
+    "connection": "与 SLR 弱回波筛选一样，识别率和漏检率需要分别评估。光子分类得分不能直接换算为测距精度。",
+    "tags": [
+      "ICESat-2",
+      "弱回波",
+      "聚类"
+    ],
+    "institutions": []
+  },
+  {
+    "url": "https://doi.org/10.1186/s40623-026-02581-x",
+    "date": "2026-12-03",
+    "original": "Simulation of laser travel-time on Mercury for the BepiColombo Laser Altimeter (BELA)",
+    "authors": "Jean Barron, Frédéric Schmidt, François Andrieu, Gaku Nishiyama, Alexander Stark, Hauke Hussmann",
+    "doi": "10.1186/s40623-026-02581-x",
+    "source": "Earth, Planets and Space",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "BepiColombo 激光测高仪如何模拟水星表面的回波光行时？",
+    "evidence": "数值仿真",
+    "summary": "研究以水星探测任务的 BELA 激光测高仪为对象，模拟激光在水星表面物质中的传播过程，考察表面微观结构对回波光行时分布的影响。",
+    "connection": "与激光测月和非合作目标测距相似，反射面的性质会改变回波形状，进而影响对到达时刻的解释。",
+    "tags": [
+      "BepiColombo",
+      "BELA",
+      "水星",
+      "激光测高"
+    ],
+    "institutions": []
+  },
+  {
+    "url": "https://doi.org/10.1080/15481603.2026.2764386",
+    "date": "2026-12-02",
+    "original": "ERA5-driven 4-dimensional atmospheric path-delay modeling for spaceborne multi-beam photon-counting laser altimeters",
+    "authors": "Jun Li, Shuangcheng Zhang, Zhijie Feng, Tao Wang, Zihan Wan, Yong Fang",
+    "doi": "10.1080/15481603.2026.2764386",
+    "source": "GIScience & Remote Sensing",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "ERA5 驱动的星载多波束光子计数测高大气时延模型",
+    "evidence": "模型研究",
+    "summary": "长安大学等单位研究如何将 ERA5 再分析场的三维空间分布与时间变化一起纳入星载多波束激光测高的传播时延建模。",
+    "connection": "可与地基 SLR 的大气改正对照，尤其关注不同波束路径、观测时刻和气象场插值带来的差异。",
+    "tags": [
+      "ERA5",
+      "大气改正",
+      "多波束测高"
+    ],
+    "institutions": [
+      "长安大学"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1364/oe.611859",
+    "date": "2026-11-30",
+    "original": "Neural Network-Based Bathymetric Inversion Integrating Spatial-Spectral Features of Spaceborne Photon-Counting LiDAR",
+    "authors": "Baichuan Zhang, zhipeng Dong, Yanxiong Liu, Yikai Feng, yilan chen, Qiuhua Tang, zhixian li",
+    "doi": "10.1364/oe.611859",
+    "source": "Optics Express",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "星载光子计数激光雷达结合空间与光谱信息反演水深",
+    "evidence": "期刊论文",
+    "summary": "这项研究将空间和光谱特征输入神经网络，用于从星载光子计数激光雷达观测估计水下地形深度。",
+    "connection": "可关注稀疏光子回波中有效信号的识别。测深还涉及水体折射和衰减，不能照搬星地真空光程关系。",
+    "tags": [
+      "光子计数",
+      "测深",
+      "神经网络"
+    ],
+    "institutions": []
+  },
+  {
+    "url": "https://doi.org/10.3390/rs18234048",
+    "date": "2026-11-25",
+    "original": "LiDAR-Seeded Ocean Color Inversion for Coastal Waters Using Shipborne Single-Photon Backscattering Measurements",
+    "authors": "Litian Xiong, Zhenhua Zhang, Peng Chen, Guo Yu, Yongze Li, Zhigen Liu, Dongyang Fu",
+    "doi": "10.3390/rs18234048",
+    "source": "Remote Sensing",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "用船载单光子激光雷达约束海南近岸海色反演",
+    "evidence": "海上实测",
+    "summary": "团队在海南岛近海获取 532 nm 颗粒后向散射廓线，并将激光雷达信息用于海色反演的初始估计。论文结合船载观测检验了改进流程。",
+    "connection": "同一波长下的后向散射、背景光与单光子接收是相关问题。该项测量针对水体散射，SLR 则关注星地往返光行时。",
+    "tags": [
+      "532 nm",
+      "后向散射",
+      "单光子探测"
+    ],
+    "institutions": [
+      "广东海洋大学"
+    ]
+  },
+  {
+    "url": "https://doi.org/10.1364/oe.621031",
+    "date": "2026-11-24",
+    "original": "1.55-µm single-photon differential absorption lidar for water vapor measurements",
+    "authors": "Zhen Zhang, Saifen Yu, Haiyun Xia",
+    "doi": "10.1364/oe.621031",
+    "source": "Optics Express",
+    "topic": "LIDAR",
+    "kind": "期刊论文",
+    "title": "1.55 μm 单光子差分吸收激光雷达开展 12 小时水汽观测",
+    "evidence": "外场试验",
+    "summary": "系统以光频梳作为稳频参考，使用超导纳米线单光子探测器。12 小时外场试验中，水汽观测的时间分辨率为 3 分钟，距离分辨率为 30 m。",
+    "connection": "水汽廓线可以为大气传播研究提供独立观测。SLR 时延改正还需结合站点气象条件与具体光路。",
+    "tags": [
+      "水汽",
+      "差分吸收",
+      "单光子探测"
+    ],
+    "institutions": []
   }
 ]

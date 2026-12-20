@@ -19,13 +19,17 @@ def classify(item,head,doc):
     has=lambda pattern,text=head: re.search(pattern,text,re.I)
     if has(IGNORE) or has(r"satellite laser ranging|lunar laser ranging|space debris laser ranging|optical time transfer|laser time transfer|卫星激光测距|激光测月|激光时频传递|碎片激光测距"):
         return None
+    if has(r"understory|vegetation cover|stem density|forest biomass|crop yield|climate trend|land use classification|habitat mapping") and not has(r"photon (?:denois|filter)|sensor calibration|ranging precision"):
+        return None
+    if has(r"earthcare") and not has(r"\batlid\b|lidar|laser|calibration|altimetry|height error|激光") and not has(r"\batlid\b",doc):
+        return None
     if item["source"] in OFFICIAL and has(DEFENCE,head+" "+doc[:300]):
         return "HEL"
     if has(r"quantum key|密钥分发|加密|terrestrial laser scanning|object detection for|beam weapon|unmanned aerial|uav |mobile robot"):
         return None
     if has(r"laser altimeter|laser altimetry|激光测高|星载.{0,8}激光雷达|光子计数测距|单光子测距"):
         return "LIDAR"
-    if has(r"(?:icesat ?2|atl03|atl06|atl08|\bgedi\b|earthcare|\batlid\b|\bcaliop\b|\bcalipso\b)") and has(INSTRUMENT) and has(r"laser|lidar|photon|altimet|激光|光子",doc):
+    if has(r"(?:icesat ?2|atl03|atl06|atl08|\bgedi\b|earthcare|\batlid\b|\bcaliop\b|\bcalipso\b)") and has(INSTRUMENT) and has(r"laser|lidar|photon|altimet|激光|光子|atlid",doc):
         return "LIDAR"
     if has(r"\blidar\b|laser radar|激光雷达|单光子三维|single photon (?:imaging|ranging)") and has(SPECIAL) and has(INSTRUMENT):
         return "LIDAR"

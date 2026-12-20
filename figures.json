@@ -544,5 +544,23 @@
     "source": "https://science.nasa.gov/svs/nasas-icesat-2-looks-beyond-the-icy-poles/",
     "license": "NASA",
     "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  },
+  {
+    "name": "latest-p-earthcare",
+    "key": "https://doi.org/10.3390/rs18244254",
+    "image": "https://mdpi-res.com/remotesensing/remotesensing-18-04254/article_deploy/html/images/remotesensing-18-04254-g002-550.jpg",
+    "caption": "将 EarthCARE 轨道剖面与向日葵卫星像元匹配，评估云产品并估算整幅影像的误差。",
+    "credit": "Shentao Wang 等，2026，图 2",
+    "source": "https://www.mdpi.com/2072-4292/18/24/4254",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "latest-p-hainan",
+    "key": "https://doi.org/10.3390/rs18234048",
+    "image": "https://mdpi-res.com/remotesensing/remotesensing-18-04048/article_deploy/html/images/remotesensing-18-04048-g003-550.jpg",
+    "caption": "海南岛周边十段航线上，船载单光子激光雷达反演的 532 nm 颗粒后向散射系数垂向剖面。",
+    "credit": "Litian Xiong 等，2026，图 3",
+    "source": "https://www.mdpi.com/2072-4292/18/23/4048",
+    "license": "CC BY 4.0"
   }
 ]

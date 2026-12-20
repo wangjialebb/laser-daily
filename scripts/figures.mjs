@@ -34,7 +34,7 @@ if(!existsSync(path+'cover.jpg'))await sharp("docs/observatory.jpg").resize({wid
 for(let n=0;n<list.length;n+=2)await Promise.all(list.slice(n,n+2).map(preview));
 
 
-for (const sheet of 'abcdefgh') {
+for (const sheet of 'abcdefghi') {
    const file='art/sheet-'+sheet+'.jpg';
    const n=sheet==='f'?3:4;
    if (!existsSync(file))continue;

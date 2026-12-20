@@ -578,5 +578,75 @@
     "name": "art-g12",
     "key": "https://www.shb.cas.cn/kydt2024/kjjz2024/202604/t20260421_8189459.html",
     "caption": "空间大气探测激光雷达"
+  },
+  {
+    "name": "art-i0",
+    "key": "https://doi.org/10.5281/zenodo.25387001",
+    "caption": "斯瓦尔巴群岛冰雪地表"
+  },
+  {
+    "name": "art-i1",
+    "key": "https://doi.org/10.5194/egusphere-2026-7813",
+    "caption": "山火烟羽的空间观测"
+  },
+  {
+    "name": "art-i2",
+    "key": "https://doi.org/10.17725/j.rensit.2026.18.657",
+    "caption": "低温探测装置与非视距光学实验"
+  },
+  {
+    "name": "art-i3",
+    "key": "https://eos-aus.com/news/eos-brings-ai-enabled-autonomy-to-the-counter-uas-fight-copy/",
+    "caption": "移动光电系统的实验室环境"
+  },
+  {
+    "name": "art-i4",
+    "key": "https://doi.org/10.1364/optica.613716",
+    "caption": "光学相位恢复实验"
+  },
+  {
+    "name": "art-i5",
+    "key": "https://doi.org/10.1364/oe.618976",
+    "caption": "运动物体的弱光成像实验"
+  },
+  {
+    "name": "art-i6",
+    "key": "https://doi.org/10.1364/ao.619438",
+    "caption": "双通道激光雷达采集板"
+  },
+  {
+    "name": "art-i7",
+    "key": "https://doi.org/10.1364/ao.612624",
+    "caption": "散射介质中的单光子成像"
+  },
+  {
+    "name": "art-i8",
+    "key": "https://doi.org/10.1117/12.3122050",
+    "caption": "脉冲波形采集与计时设备"
+  },
+  {
+    "name": "art-i9",
+    "key": "https://doi.org/10.1080/22797254.2026.2762241",
+    "caption": "浅海海底回波的星载观测"
+  },
+  {
+    "name": "art-i10",
+    "key": "https://doi.org/10.1186/s40623-026-02581-x",
+    "caption": "水星附近的行星探测器"
+  },
+  {
+    "name": "art-i11",
+    "key": "https://doi.org/10.1080/15481603.2026.2764386",
+    "caption": "多波束激光穿过大气层"
+  },
+  {
+    "name": "art-i12",
+    "key": "https://doi.org/10.1364/oe.611859",
+    "caption": "沿岸浅水区的星载观测"
+  },
+  {
+    "name": "art-i13",
+    "key": "https://doi.org/10.1364/oe.621031",
+    "caption": "地面大气水汽廓线观测"
   }
 ]

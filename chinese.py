@@ -94,6 +94,16 @@ def humanize(r):
     return ""
 
 TERMS={
+    "single-photon lidar":"单光子激光雷达","single photon lidar":"单光子激光雷达",
+    "photon-counting lidar":"光子计数激光雷达","photon counting lidar":"光子计数激光雷达",
+    "spaceborne lidar":"星载激光雷达","atmospheric lidar":"大气激光雷达","lidar":"激光雷达",
+    "photon counting":"光子计数","photon-counting":"光子计数","laser altimeter":"激光测高仪","laser altimetry":"激光测高",
+    "wavefront":"波前","adaptive optics":"自适应光学","pointing error":"指向误差","time of flight":"飞行时间",
+    "time-of-flight":"飞行时间","pulse broadening":"脉冲展宽","atmospheric turbulence":"大气湍流",
+    "non-line-of-sight":"非视距","laser communication":"激光通信","laser weapon":"激光武器","high energy laser":"高能激光",
+    "bepicolombo":"BepiColombo","icesat-2":"ICESat-2","earthcare":"EarthCARE","atlid":"ATLID","dragonfire":"DragonFire",
+    "mercury":"水星","aerosol":"气溶胶","backscatter":"后向散射","backscattering":"后向散射",
+    "geolocation":"地理定位","bathymetry":"水深测量","single-photon detector":"单光子探测器","range walk":"距离游走",
     "noncooperative space-object clusters":"非合作空间目标群","observation constellations":"观测星座",
     "noncooperative space objects":"非合作空间目标","tracking accuracy":"跟踪精度","tracking-accuracy-constrained":"跟踪精度约束下的",
     "gravity field recovery":"重力场反演","gravity field":"重力场","reference frame":"参考框架","geocenter motion":"地心运动",
@@ -140,7 +150,7 @@ def polish(zh,original):
                 ("频率转移","频率传递"),("时间频率传输","时频传递"),("回射器","角反射器")]:
         zh=zh.replace(a,b)
     zh=re.sub(r"(?<=[\u4e00-\u9fff]) +(?=[\u4e00-\u9fff])","",zh).replace("激光激光","激光")
-    if not chinese(zh) or re.search(r"(.{2,12})\1{2,}|光秒钟|残渣|亚光度|亚光秒|轨道决心|大型大型",zh): return ""
+    if not chinese(zh) or re.search(r"(.{2,12})\1{2,}|光秒钟|残渣|亚光度|亚光秒|轨道决心|大型大型|里达尔|里雷达|里拉重建|特派团|里径雷达|里德尔|莱达|计数里|光载光|国际海洋考察卫星|地热电离层",zh): return ""
     if len(zh)>len(original)*1.6+16:return ""
     # A translated quantitative statement must retain the source numbers.
     nums=lambda v:sorted(re.findall(r"\d+(?:\.\d+)?",v.replace(",","")))

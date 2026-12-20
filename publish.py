@@ -140,6 +140,9 @@ def review(data):
                 for key in ("to_translate","status_zh"): row.pop(key,None)
                 accepted.append(row)
                 continue
+        # Cloud profiling radar, cloud physics and forestry records with no ranging method.
+        if doi in {"10.1117/12.3123406","10.1117/12.3129312","10.1117/12.3130178","10.3390/f17121409"}:
+            continue
         if doi in {"10.5281/zenodo.24798909","10.5281/zenodo.25247054",
                    "10.1002/adma.75870","10.21203/rs.3.rs-11679004/v1","10.1186/s43020-026-00233-9","10.48620/103414"}:
             continue
@@ -187,6 +190,7 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--preview",action="store_true")
     parser.add_argument("--collect",action="store_true",help="Update records before building image previews")
+    parser.add_argument("--edit",action="store_true",help="Apply editorial changes to the current edition without polling services twice")
     parser.add_argument("--render", action="store_true", help="Reuse the latest checked edition for a layout update")
     args=parser.parse_args()
     dt=c.now()
@@ -211,7 +215,7 @@ def main():
             if r.get("connection"): r["channel"]="专题整理"
             data["items"].append(r)
             known.update({key:r for key in ids})
-    if not args.preview and not args.render:
+    if not args.preview and not args.render and not args.edit:
         first=not FEED.exists()
         record=c.harvest(data,c.SOURCES,dt=dt)
         print(record["note"])
@@ -219,6 +223,9 @@ def main():
             for r in data["items"]:
                 if r["date"]<dt.date().isoformat(): r["added"]=""
     review(data)
+    if args.edit:
+        c.atomic(FEED,data)
+        return
     if not args.preview and not args.render:
         chinese.localize(data)
         visuals.enrich_reports(data,c.get)

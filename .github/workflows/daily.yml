@@ -57,7 +57,12 @@ jobs:
         continue-on-error: true
         run: npm install --no-save --no-package-lock --no-audit --no-fund --ignore-scripts @huggingface/transformers@3.8.1 sharp@0.34.3 world-atlas@2.0.2 topojson-client@3.1.0
       - name: 检索新资料、提取报告数值与开放许可配图
-        run: python3 publish.py --collect
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -s archive.json ] && [ -s docs/applications.json ]; then
+            python3 publish.py --edit
+          else
+            python3 publish.py --collect
+          fi
       - name: 构建带出处的论文配图
         continue-on-error: true
         run: node scripts/figures.mjs
