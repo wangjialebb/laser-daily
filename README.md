@@ -1,7 +1,8 @@
-# 空间激光研究日报
-卫星激光测距 · 碎片激光测距 · 激光时频传递
+![空间激光研究日报](cover.svg)
 
-**2026-12-20**　13:59 北京时间　今日已检查全部来源
+**2026-12-20**　14:01 北京时间　今日已检查全部来源
+
+[新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
 ## 当日发布
 
@@ -129,5 +130,30 @@ ILRS 通告请全球测站为日本准天顶卫星 QZS-7 提供跟踪支持，�
 
 </details>
 
+<details><summary>例行观测报告</summary>
+
+- 2026-12-19　[CODE 公布导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29701/)
+- 2026-12-18　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29700/)
+- 2026-12-16　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29699/)
+- 2026-12-16　[hit-u bias report 2026120200-14d (No.29697)](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29697/)
+- 2026-12-16　[ILRS 发布 LAGEOS 测距偏差联合报告](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29698/)
+- 2026-12-15　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29696/)
+- 2026-12-14　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29695/)
+- 2026-12-13　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29694/)
+- 2026-12-12　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29693/)
+- 2026-12-11　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29692/)
+- 2026-12-11　[上海天文台 LAGEOS-1 残差报告](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29690/)
+- 2026-12-11　[上海天文台公布 LAGEOS-2 五个三天弧段的残差](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29691/)
+- 2026-12-10　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29689/)
+- 2026-12-09　[ILRS 测距偏差联合报告](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29688/)
+- 2026-12-09　[hit-u bias report 2026112500-14d (No.29687)](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29687/)
+- 2026-12-08　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29686/)
+- 2026-12-07　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29685/)
+- 2026-12-07　[CODE 导航卫星激光测距残差快报](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29684/)
+
+</details>
+
 ---
-日期以原始来源为准。例行报告按发布日归档，观测日期详见原文。论文含预印本及会议报告，均标明类型。
+检索来源包括 Crossref、arXiv、NASA ILRS、上海天文台、云南天文台、国家授时中心、长春人卫站、EUROLAS SLR-Mail、EUROLAS SLR-Report。
+
+以原文发布日期为准，观测时段详见原始报告。会议报告与预印本均标明类型。数据库收录可能有延迟。
