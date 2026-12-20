@@ -2,7 +2,7 @@
 
 import json
 import re
-from datetime import date
+from datetime import date, timedelta
 from html import unescape
 from urllib.parse import quote, urlencode
 from xml.etree import ElementTree as ET
@@ -53,27 +53,37 @@ def _crossref_entry(work, since, until):
                 authors=", ".join(filter(None, authors)), kind=kind, doi=doi)
 
 
-def crossref(since, until, get):
+def crossref(since, until, get, *, new_deposits=False):
     """Run topic-oriented bibliographic queries, returning each DOI once."""
     since, until = str(since), str(until)
     seen, errors = set(), []
     # Crossref retired query.title. Bibliographic search sorts by relevance.
-    for phrase in ("satellite laser ranging", "space debris laser ranging",
+    phrases=("satellite laser ranging", "space debris laser ranging",
                    "laser time transfer", "optical time frequency transfer satellite",
                    "卫星 激光测距 激光时频传递", "lunar laser ranging retroreflector",
                    "non cooperative orbital debris laser tracking",
                    "free space optical two way time frequency transfer",
                    "one way laser ranging deep space orbit determination",
-                   "laser ranging LAGEOS geodesy", "ACES European laser timing T2L2"): 
+                   "laser ranging LAGEOS geodesy", "ACES European laser timing T2L2",
+                   "optical clock comparison optical satellite link",
+                   "space debris ranging multistatic laser tracking","GNSS SLR validation orbit geocenter")
+    field="pub"
+    lower=since
+    if new_deposits:
+        phrases=("satellite laser ranging","lunar laser ranging","laser ranging space debris",
+                 "optical time transfer","laser time frequency transfer")
+        lower=str(date.fromisoformat(until)-timedelta(days=364))
+        field="created"
+    for phrase in phrases:
         params = {
             "query.bibliographic": phrase,
-            "filter": f"from-pub-date:{since},until-pub-date:{until}",
+            "filter": f"from-{field}-date:{since},until-{field}-date:{until}",
             "rows": 100,
         }
         try:
             result = json.loads(get("https://api.crossref.org/works?" + urlencode(params)))
             for work in result["message"]["items"]:
-                record = _crossref_entry(work, since, until)
+                record = _crossref_entry(work, lower, until)
                 if record and record["doi"].lower() not in seen:
                     seen.add(record["doi"].lower())
                     yield record

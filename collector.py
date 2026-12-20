@@ -69,6 +69,8 @@ def topic(item):
     head, content = norm(title), norm(title+" "+body)
     def has(pattern, doc=content):
         return bool(re.search(pattern, doc))
+    if has(r"sea level rise|systematic literature review|slr camera|lidar odometry|lunar landing|laser induced plasma|lunar terrain navigation|laser altimetry|laser ablation|terrestrial laser scann|光纤传感",head) and not has(r"satellite laser ranging|lunar laser ranging|laser time transfer|卫星激光测距",head):
+        return None
     if has(r"optical flow|optical interconnect|optical data transfer|ippp time link|fifth force|lunar landing velocity|光流测速",head) and not has(r"satellite laser ranging|laser time transfer|卫星激光测距",head):
         return None
     if has(r"withdrawn|retracted|retraction note|job vacancy|employment opportunity|征稿|招聘|逝世|讣告|招标", head):
@@ -79,6 +81,8 @@ def topic(item):
     timing = r"(?:time|clock|frequency|timing).{0,44}(?:transfer|transmission|dissemination|comparison|sync|link)|time comparison|laser timing|时频|时间传递|时间比对|频率传递|时间同步|授时|钟差|频率比对|引力红移"
     optical = r"laser|optical|photon|frequency comb|激光|光学|光频|光链路"
     if item["kind"] == "观测报告":
+        return "SLR"
+    if has(r"dual comb|frequency comb|光频梳",head) and has(r"space station|in orbit|星间|在轨|空间站") and has(r"ranging|absolute distance|激光测距|绝对测距",head):
         return "SLR"
     if has(debris) and (has(ranging) or has(r'laser radar|satellite laser|激光雷达|激光测量') or item.get("source") in ("EUROLAS SLR-Mail","长春人卫站")) and (has(r"laser|激光") or has(r"\bslr\b",head) or item.get("source")=="EUROLAS SLR-Mail"):
         return "SDLR"
@@ -186,7 +190,35 @@ def collect_one(name, state, dt, request):
     except Exception as exc:
         logging.warning("%s: %s",name,str(exc)[:180])
         error=type(exc).__name__
-    return items,error,backfill
+    slot=None
+    if papers and not error:
+        # Sweep one 28-day slice per edition. Store the cursor only on a complete response.
+        number=(int(state.get("scan",-1))+1)%12
+        stop=day-timedelta(days=29+28*number)
+        first=max(day-timedelta(days=364),stop-timedelta(days=27))
+        try:
+            n=0
+            for item in SOURCES[name](str(first),str(stop),request):
+                if not str(first)<=item["date"]<=str(stop): continue
+                row=prepare(item,str(day))
+                if row:
+                    row["channel"]=name
+                    items.append(row)
+                    n+=1
+            print("轮查",name,first,stop,n)
+            slot=number
+        except Exception as exc:
+            logging.warning("轮查 %s: %s",name,str(exc)[:120])
+    if name=="Crossref":
+        try:
+            for item in academic.crossref(str(day-timedelta(days=3)),str(day),request,new_deposits=True):
+                row=prepare(item,str(day))
+                if row:
+                    row["channel"]=name
+                    items.append(row)
+        except Exception as exc:
+            logging.warning("Crossref 补录查询: %s",str(exc)[:120])
+    return items,error,backfill,slot
 
 def harvest(data,sources,request=get,dt=None):
     dt=dt or now()
@@ -199,7 +231,7 @@ def harvest(data,sources,request=get,dt=None):
     with ThreadPoolExecutor(max_workers=6) as pool:
         tasks={k:pool.submit(collect_one,k,state.get(k,{}),dt,request) for k in sources}
         for name,task in tasks.items():
-            items,error,backfill=task.result()
+            items,error,backfill,slot=task.result()
             s=state.setdefault(name,{})
             if error:
                 failed.append(name)
@@ -210,6 +242,7 @@ def harvest(data,sources,request=get,dt=None):
                 s.pop("error",None)
                 s.pop("failed",None)
                 if backfill: s["extended"]=day
+            if slot is not None: s["scan"]=slot
             s["matches"]=len(items)
             for row in items:
                 ids=identifiers(row)
