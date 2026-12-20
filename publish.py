@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 from html import escape
 import collector as c
+import chinese
 
 ROOT=Path(__file__).resolve().parent
 TOPICS={"SLR":"卫星激光测距","SDLR":"碎片激光测距","LTT":"激光时频传递"}
@@ -13,23 +14,23 @@ CATS=["新闻","论文","实验","项目","观测报告"]
 FEED=ROOT/"archive.json"
 
 def classes(r):
-    raw=r["original"]
+    raw=r["original"]+" "+r.get("title","")
     e,k=r["evidence"],r["kind"]
     if k=="观测报告": return ["观测报告"]
     cats=[]
     if k in ("机构动态","数据发布","新闻"): cats.append("新闻")
-    if k in ("期刊论文","会议报告","预印本"): cats.append("论文")
-    if e in ("地面实验","在轨实测","观测实测") or (e=="自动收录" and
+    if k in ("期刊论文","会议报告","预印本","技术报告","学位论文"): cats.append("论文")
+    if re.search(r"实测|地面实验|现场实验|外场试验|地面试验|原理实验|在轨试验|实验验证|观测实验",e) or (e=="自动收录" and
        re.search(r"experimen|demonstrat|field trial|in.orbit test|first results|实测|首次观测|实验|试验",raw,re.I)
        and not re.search("simulation|simulated|仿真",raw,re.I)):
         cats.append("实验")
-    if e=="任务进展" or r["source"]=="EUROLAS SLR-Mail" or (e=="自动收录" and
+    if re.search("项目|任务|在轨计划|工程进展|采购",e) or re.search("联测计划|拟验证|计划在|启动.+采购|OpSTAR",raw) or r["source"]=="EUROLAS SLR-Mail" or (e=="自动收录" and
        re.search(r"new mission|tracking (support|campaign)|commissioning|deploy(?:ed|ment)|launch of|投入运行|立项|组网|项目启动|发射成功|联测任务",raw,re.I)):
         cats.append("项目")
     return cats or ["新闻"]
 
 def title(r):
-    if r["kind"]=="观测报告" and r["evidence"]=="自动收录":
+    if r["kind"]=="观测报告" and not chinese.chinese(r["title"]):
         t=r["original"]
         if re.search("CODE SLR.GNSS",t,re.I): return "CODE 导航卫星激光测距残差快报"
         if "Combined Range Bias" in t: return "ILRS 测距偏差联合报告"
@@ -43,7 +44,9 @@ def rows(data,day):
     for r in data["items"]:
         if not start<=r["date"]<=day: continue
         row={k:r.get(k,"") for k in ("date","added","topic","source","original","summary","url","kind","evidence","tags")}
-        row.update(title=title(r),cats=classes(r))
+        row.update(title=title(r),cats=classes(r),channel=r.get("channel",""),
+                   institutions=chinese.orgs(r),authors=r.get("authors",""),status_zh=r.get("status_zh",""),
+                   doi=r.get("doi",""),source=chinese.AGENCIES.get(r["source"],r["source"]))
         out.append(row)
     return sorted(out,key=lambda r:r["date"],reverse=True)
 
@@ -100,7 +103,9 @@ def build(data,dt,preview=False):
     stamp="资料预览" if preview else dt.strftime("%H:%M 北京时间")
     quality="尚未启用定时采集" if preview else ("今日已检查全部来源" if not pending else
        ("部分来源待更新" if ok else "本次未能更新，保留已有资料"))
-    context=dict(items=records,day=day,stamp=stamp,preview=preview,quality=quality,sources=list(c.SOURCES),pending=pending)
+    if not preview:
+        quality=f"今日已检查 {len(ok)}/{len(c.SOURCES)} 个来源" if ok else quality
+    context=dict(items=records,day=day,stamp=stamp,preview=preview,quality=quality,sources=list(c.SOURCES),pending=pending,stats={k:data["state"].get(k,{}).get("last","") for k in c.SOURCES})
     safe=json.dumps(context,ensure_ascii=False,separators=(",",":")).replace("<",r"\u003c")
     html=(ROOT/"template.html").read_text(encoding="utf-8").replace("@@SKY@@",(ROOT/"night.svg").read_text(encoding="utf-8")).replace("@@DATA@@",safe)
     (ROOT/"docs").mkdir(exist_ok=True)
@@ -154,6 +159,13 @@ def main():
     args=parser.parse_args()
     dt=c.now()
     data=c.read(FEED)
+    known={k for r in data["items"] for k in c.identifiers(r)}
+    for r in json.loads((ROOT/"initial.json").read_text("utf-8"))["items"]:
+        ids=c.identifiers(r)
+        if known.isdisjoint(ids):
+            r["added"]=""
+            data["items"].append(r)
+            known.update(ids)
     if not args.preview:
         first=not FEED.exists()
         record=c.harvest(data,c.SOURCES,dt=dt)
@@ -162,6 +174,7 @@ def main():
             for r in data["items"]:
                 if r["date"]<dt.date().isoformat(): r["added"]=""
         review(data)
+        chinese.localize(data)
         c.atomic(FEED,data)
     build(data,dt,args.preview)
 

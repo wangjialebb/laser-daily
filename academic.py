@@ -46,7 +46,9 @@ def _crossref_entry(work, since, until):
         return None
     authors = [a.get("name") or " ".join(filter(None, [a.get("given"), a.get("family")]))
                for a in work.get("author") or []]
-    return dict(original=title, date=day, summary=_plain(work.get("abstract")),
+    affiliations = list(dict.fromkeys(_plain(org["name"]) for author in (work.get("author") or [])
+                        for org in (author.get("affiliation") or []) if org.get("name")))
+    return dict(original=title, date=day, summary=_plain(work.get("abstract")), affiliations=affiliations[:10],
                 source=source or "Crossref", url="https://doi.org/" + quote(doi, safe="/:().;-_"),
                 authors=", ".join(filter(None, authors)), kind=kind, doi=doi)
 
@@ -58,7 +60,11 @@ def crossref(since, until, get):
     # Crossref retired query.title. Bibliographic search sorts by relevance.
     for phrase in ("satellite laser ranging", "space debris laser ranging",
                    "laser time transfer", "optical time frequency transfer satellite",
-                   "卫星 激光测距 激光时频传递"):
+                   "卫星 激光测距 激光时频传递", "lunar laser ranging retroreflector",
+                   "non cooperative orbital debris laser tracking",
+                   "free space optical two way time frequency transfer",
+                   "one way laser ranging deep space orbit determination",
+                   "laser ranging LAGEOS geodesy", "ACES European laser timing T2L2"): 
         params = {
             "query.bibliographic": phrase,
             "filter": f"from-pub-date:{since},until-pub-date:{until}",
@@ -83,7 +89,9 @@ def arxiv(since, until, get):
     stamp = f"[{since.replace('-', '')}0000 TO {until.replace('-', '')}2359]"
     phrases = ("laser ranging", "laser time transfer", "laser timing", "laser time and frequency transfer",
                "optical time transfer", "optical two-way time",
-               "free-space time-frequency transfer", "laser time-frequency transfer")
+               "free-space time-frequency transfer", "laser time-frequency transfer",
+               "optical frequency transfer", "two-way optical time", "laser clock synchronization",
+               "laser tracking of space debris", "satellite laser range", "European Laser Timing")
     terms = " OR ".join(f'{field}:"{phrase}"' for phrase in phrases for field in ("ti", "abs"))
     params = {"search_query": f"({terms}) AND submittedDate:{stamp}",
               "sortBy": "submittedDate", "sortOrder": "descending", "max_results": 100}

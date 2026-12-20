@@ -13,24 +13,35 @@ from urllib.request import Request, urlopen
 import academic
 import observatories
 import sources_extra
+import cas_more, international, discovery
+from concurrent.futures import ThreadPoolExecutor
+from collections import defaultdict
+from threading import Lock
 
 BEIJING = timezone(timedelta(hours=8))
 SOURCES = {"Crossref": academic.crossref, "arXiv": academic.arxiv,
            "NASA ILRS": observatories.ilrs, "上海天文台": observatories.shao,
-           "云南天文台": observatories.ynao, **sources_extra.SOURCES}
+           "云南天文台": observatories.ynao, **sources_extra.SOURCES, **cas_more.SOURCES,
+           **international.SOURCES, **discovery.SOURCES}
 ROOT = Path(__file__).resolve().parent
 _last = {}
 
 
+_locks = defaultdict(Lock)
+
 def get(url):
+    with _locks[urlsplit(url).hostname]:
+        return _fetch(url)
+
+def _fetch(url):
     host = urlsplit(url).hostname
     wait = 3.2 if host == "export.arxiv.org" else 1.05 if host == "api.crossref.org" else .55
     time.sleep(max(0, _last.get(host, 0) + wait - time.monotonic()))
     req = Request(url, headers={"User-Agent": "LaserDaily/1.0 (academic research digest)",
                                 "Accept": "application/json,application/atom+xml,text/html,*/*"})
     try:
-        with urlopen(req, timeout=20) as response:
-            return response.read()
+        with urlopen(req, timeout=14) as response:
+            return response.read(16000000)
     finally:
         _last[host] = time.monotonic()
 
@@ -67,12 +78,18 @@ def topic(item):
     optical = r"laser|optical|photon|frequency comb|激光|光学|光频|光链路"
     if item["kind"] == "观测报告":
         return "SLR"
-    if has(debris) and (has(ranging) or item.get("source") in ("EUROLAS SLR-Mail","长春人卫站")) and (has(r"laser|激光") or has(r"\bslr\b",head) or item.get("source")=="EUROLAS SLR-Mail"):
+    if has(debris) and (has(ranging) or has(r'laser radar|satellite laser|激光雷达|激光测量') or item.get("source") in ("EUROLAS SLR-Mail","长春人卫站")) and (has(r"laser|激光") or has(r"\bslr\b",head) or item.get("source")=="EUROLAS SLR-Mail"):
         return "SDLR"
     if has(r"\bt2l2\b|european laser timing|\baces\b.{0,12}\belt\b|laser (?:time|time (?:and )?frequency|frequency) transfer|激光(?:双向|单程|双程)?(?:时间|时频)(?:比对|传递|同步)", head):
         return "LTT"
+    if has(r"optical (?:two way )?time (?:and )?frequency transfer|free space (?:optical |laser )?(?:time|frequency) transfer|optical two way time|two way optical time|o twft|lunar laser time|自由空间.{0,8}(?:时间|频率|时频)(?:传递|比对)|星地光钟比对",head):
+        return "LTT"
+    if has(r"quantum key distribution|quantum cryptography|laser induced breakdown|laser ablation|激光烧蚀|量子密钥|海平面上升|sea level rise",head) and not has(r"laser rang|激光测距|time transfer|时间传递",head):
+        return None
     if has(timing) and has(optical) and (has(orbit) or has(r"free space|two way optical|自由空间")) and (has(timing,head) or has(optical,head)):
         return "LTT"
+    if has(r"(?:laser|lunar) retroreflector|laser transponder|laser ranging interferometer|激光角反射器|激光应答器|激光反射器|激光测距干涉",head) and has(orbit):
+        return "SLR"
     if has(r"satellite laser rang|lunar laser rang|\bilrs\b|laser rang.{0,28}(?:satellit|cislunar|spacecraft|lunar|gnss)|(?:卫星|星地|地月|深空|月球|星间|人卫).{0,10}激光测距|激光测月",head):
         return "SLR"
     if has(orbit) and has(ranging) and (has(ranging, head) or has(r"orbit determination|slr system|lageos|lares 2|retroreflector|geocenter|orbit validation|定轨|地心运动|反射器|测距",head)):
@@ -82,7 +99,7 @@ def topic(item):
         return "SLR"
     if item.get("source") in ("长春人卫站","EUROLAS SLR-Mail"):
         return "SLR"
-    if item.get("source") == "国家授时中心" and has(optical) and has(timing):
+    if item.get("source") == "国家授时中心" and has(optical) and has(timing) and has(r"空间|自由空间|星地|地月|卫星"):
         return "LTT"
     return None
 
@@ -107,7 +124,7 @@ def prepare(item, day):
     if not tags:
         tags=[category]
     item["tags"] = tags[:5]
-    item["evidence"] = "自动收录"
+    item["evidence"] = item.get("evidence") or "自动收录"
     body = item.get("summary") or ""
     if not body:
         item["summary"] = ""
@@ -115,7 +132,8 @@ def prepare(item, day):
         item["summary"] = body if len(body)<=105 else body[:104]+"…"
     else:
         sentences=re.split(r"(?<=[.?!])\s+(?=[A-Z])",body)
-        lead=next((s for s in sentences if re.search(r"demonstrat|achiev|we (show|find|report|present)|results? (show|indicat)",s,re.I)),sentences[0])
+        lead=next((s for s in sentences if re.search(r"demonstrat|achiev|we (show|find|report|present)|results? (show|indicat)|accuracy|precision|residuals?",s,re.I)),sentences[0])
+        item["to_translate"]=lead[:550]
         item["summary"] = lead if len(lead.split())<=24 else " ".join(lead.split()[:24])+"…"
     return item
 
@@ -138,45 +156,67 @@ def read(path):
     return data
 
 
-def harvest(data, sources, request=get, dt=None):
-    dt = dt or now()
-    day = dt.date().isoformat()
-    known = {i for row in data["items"] for i in identifiers(row)}
-    status = data.setdefault("state",{})
-    initial = len(data["items"])
-    failures, done = [], []
-    for name in sources:
-        s = status.setdefault(name,{})
-        last = date.fromisoformat(s.get("last",day))
-        # A rolling overlap catches late indexing. Split long gaps into manageable windows.
-        start=min(dt.date()-timedelta(days=13), last-timedelta(days=3))
-        if name in ("Crossref","arXiv"):
-            start=max(start, dt.date()-timedelta(days=41))
-        try:
-            while start<=dt.date():
-                end = min(dt.date(),start+timedelta(days=13)) if name in ("Crossref","arXiv") else dt.date()
-                for raw in SOURCES[name](start.isoformat(),end.isoformat(),request):
-                    ids=identifiers(raw)
-                    if not ids.isdisjoint(known):
-                        continue
-                    row=prepare(raw,day)
-                    if row is not None:
-                        known.update(ids)
-                        data["items"].append(row)
-                start=end+timedelta(days=1)
-            s.clear()
-            s.update(last=day,checked=dt.isoformat(timespec="minutes"))
-            done.append(name)
-        except Exception as exc:
-            logging.warning('%s: %s',name,exc)
-            failures.append(name)
-            s["failed"]=day
-    added=len(data["items"])-initial
-    data["items"].sort(key=lambda r:(r["added"],r["date"]),reverse=True)
-    note=("完成 "+ "、".join(done) if done else "本轮未成功获取数据")
-    if failures:
-        note+="。待重试："+ "、".join(failures)
-    record=dict(day=day,updated=dt.isoformat(timespec="seconds"),new_count=added,note=note,
-                success=bool(done),partial=bool(failures))
+def collect_one(name, state, dt, request):
+    day=dt.date()
+    # Start with a wider window and revisit delayed papers each Sunday morning.
+    papers=name in {"Crossref","arXiv"}
+    backfill=papers and (not state.get("extended") or
+                         (day.weekday()==6 and dt.hour<12 and state.get("extended")!=str(day)))
+    horizon=56 if backfill else (30 if not state.get("last") else 14)
+    start=min(day-timedelta(days=horizon-1),date.fromisoformat(state.get("last",str(day)))-timedelta(days=3))
+    start=max(start,day-timedelta(days=55))
+    items=[]
+    error=None
+    try:
+        while start<=day:
+            end=min(day,start+timedelta(days=13)) if papers else day
+            for item in SOURCES[name](str(start),str(end),request):
+                if not (str(start)<=item["date"]<=str(end)): continue
+                if row:=prepare(item,str(day)):
+                    row["channel"]=name
+                    items.append(row)
+            start=end+timedelta(days=1)
+    except Exception as exc:
+        logging.warning("%s: %s",name,str(exc)[:180])
+        error=type(exc).__name__
+    return items,error,backfill
+
+def harvest(data,sources,request=get,dt=None):
+    dt=dt or now()
+    day=str(dt.date())
+    state=data.setdefault("state",{})
+    rows=data["items"]
+    lookup={i:r for r in rows for i in identifiers(r)}
+    done,failed=[],[]
+    initial=len(rows)
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        tasks={k:pool.submit(collect_one,k,state.get(k,{}),dt,request) for k in sources}
+        for name,task in tasks.items():
+            items,error,backfill=task.result()
+            s=state.setdefault(name,{})
+            if error:
+                failed.append(name)
+                s.update(failed=day,error=error)
+            else:
+                done.append(name)
+                s.update(last=day,checked=dt.isoformat(timespec="minutes"))
+                s.pop("error",None)
+                s.pop("failed",None)
+                if backfill: s["extended"]=day
+            s["matches"]=len(items)
+            for row in items:
+                ids=identifiers(row)
+                old=next((lookup[i] for i in sorted(ids) if i in lookup),None)
+                if old is not None:
+                    for field in ("authors","affiliations","channel","doi"):
+                        if not old.get(field) and row.get(field): old[field]=row[field]
+                    continue
+                lookup.update({i:row for i in ids})
+                rows.append(row)
+    rows.sort(key=lambda x:(x["date"],x["added"]),reverse=True)
+    note="完成 "+"、".join(done)
+    if failed: note+="。未完整获取 "+"、".join(failed)
+    record=dict(day=day,updated=dt.isoformat(timespec="seconds"),new_count=len(rows)-initial,
+                note=note,success=bool(done),partial=bool(failed))
     data["checks"]=[record,*data.get("checks",[])][:60]
     return record
