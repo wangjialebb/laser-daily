@@ -55,15 +55,15 @@ def link(x):
     return f'[{md(x["title"])}]({url})'
 
 def brief(records,day,stamp,quality):
-    lines=["# 空间激光研究日报","卫星激光测距 · 碎片激光测距 · 激光时频传递","",
-           f"**{day}**　{stamp}　{quality}",""]
+    lines=["![空间激光研究日报](cover.svg)","",f"**{day}**　{stamp}　{quality}","",
+           "[新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)",""]
     url=reader_url()
-    if url: lines+=["[打开手机阅读版]("+url+")",""]
+    if url: lines+=["[打开独立阅读版]("+url+")",""]
     used=set()
     def section(label,subset,empty=""):
-        if not subset and not empty:return
+        if not subset and not empty and not label.startswith("近期"):return
         lines.extend(["## "+label,""])
-        if not subset:lines.extend([empty,""])
+        if not subset:lines.extend([empty or "本期无其他记录。",""])
         for x in subset:
             used.add(x["url"])
             lines.extend(["### "+link(x),f'{x["date"]}　·　{TOPICS[x["topic"]]}　·　{x["kind"]}　·　{md(x["source"])}',""])
@@ -84,7 +84,12 @@ def brief(records,day,stamp,quality):
             if i["topic"]==key and i["kind"]!="观测报告":
                 lines.append(f'- {i["date"]}　'+link(i))
         lines+=["","</details>",""]
-    lines+=["---","日期以原始来源为准。例行报告按发布日归档，观测日期详见原文。论文含预印本及会议报告，均标明类型。",""]
+    lines+=["<details><summary>例行观测报告</summary>",""]
+    for i in records:
+        if i["kind"]=="观测报告":
+            lines.append(f'- {i["date"]}　'+link(i))
+    lines+=["","</details>","","---","检索来源包括 "+ "、".join(c.SOURCES)+"。","",
+            "以原文发布日期为准，观测时段详见原始报告。会议报告与预印本均标明类型。数据库收录可能有延迟。",""]
     return "\n".join(lines)
 
 def build(data,dt,preview=False):
@@ -122,20 +127,22 @@ def review(data):
     data["items"]=accepted
 
 def reader_url():
-    # Only link an existing, anonymous, HTML copy of this publication.
-    from urllib.request import urlopen
+    # Check the public publication without credentials or session cookies.
     import os
+    from urllib.request import Request, urlopen
     owner, sep, repo = os.environ.get("GITHUB_REPOSITORY","").partition("/")
     if not sep: return ""
-    for url in (f"https://{owner.lower()}.github.io/{repo}/",
-                f"https://raw.githack.com/{owner}/{repo}/main/docs/index.html"):
+    public = f"https://github.com/{owner}/{repo}"
+    pages = f"https://{owner.lower()}.github.io/{repo}/"
+    for url in (public, public+"/blob/main/README.md", pages):
         try:
-            with urlopen(url, timeout=10) as rx:
+            req = Request(url, headers={'User-Agent':'LaserDaily/1.0 (public edition link verification)'})
+            with urlopen(req, timeout=10) as rx:
                 if rx.headers.get_content_type() != "text/html": continue
                 text=rx.read().decode("utf-8")
-                if "<title>空间激光研究日报</title>" not in text: continue
-                info=json.loads(text.split('type="application/json">',1)[1].split('</script>',1)[0])
-                if info.get("items") and not info.get("preview"):
+                matched="空间激光研究日报" in text and ("近一年索引" in text or "观测报告" in text)
+                print("验证阅读链接",url,rx.status,"日报已展示" if matched else "未匹配本期内容")
+                if url==pages and matched and "<title>空间激光研究日报</title>" in text:
                     return url
         except Exception as err:
             print("公开版检查",url,str(err)[:100])
