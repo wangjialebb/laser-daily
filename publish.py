@@ -57,6 +57,8 @@ def link(x):
 def brief(records,day,stamp,quality):
     lines=["# 空间激光研究日报","卫星激光测距 · 碎片激光测距 · 激光时频传递","",
            f"**{day}**　{stamp}　{quality}",""]
+    url=reader_url()
+    if url: lines+=["[打开手机阅读版]("+url+")",""]
     used=set()
     def section(label,subset,empty=""):
         if not subset and not empty:return
@@ -69,6 +71,8 @@ def brief(records,day,stamp,quality):
     today=[i for i in records if i["date"]==day]
     section("当日发布",[i for i in today if i["kind"]!="观测报告"],"本期暂未收录当天发布的新闻、论文或实验项目进展。")
     section("当日观测报告",[i for i in today if i["kind"]=="观测报告"])
+    if not any(i["kind"]=="观测报告" for i in today):
+        section("最近一期观测报告",[i for i in records if i["kind"]=="观测报告"][:1])
     section("当日补录",[i for i in records if i["date"]<day and i["added"]==day and i["kind"]!="观测报告"][:8])
     for label in CATS[:4]:
         section("近期"+label+("进展" if label in ["实验","项目"] else ""),
@@ -98,6 +102,45 @@ def build(data,dt,preview=False):
     (ROOT/"docs"/"index.html").write_text(html,encoding="utf-8")
     (ROOT/"README.md").write_text(brief(records,day,stamp,quality),encoding="utf-8")
 
+def review(data):
+    # Keep the same editorial choices when an index returns a record again.
+    accepted = []
+    for row in data["items"]:
+        doi = row.get("doi", "").lower()
+        if doi == "10.1117/12.3113516":
+            # Uplink signal power time series, not optical clock transfer.
+            continue
+        if doi == "10.3390/timespace2040013":
+            row.update(title="行星际导航中，如何从时间观测量分离钟差和信号传播延迟？",
+                       summary="这篇综述结合 Jason-2 激光时间传递实验等案例，说明单程光行时对钟同步约定的依赖，并讨论双程测距和多普勒观测如何约束轨道与引力延迟。",
+                       evidence="综述",tags=["相对论","地月与深空","星地钟差","T2L2"])
+        if (row["topic"]=="LTT" and row["evidence"]=="自动收录"
+                and re.search(r"optical communicat|uplink (data|power)|激光通信",row["original"],re.I)
+                and not re.search(r"time[- ](?:frequency|transfer|sync)|clock|frequency transfer|激光测距|时频|时间传递|授时",row["original"]+" "+row.get("summary",""),re.I)):
+            continue
+        accepted.append(row)
+    data["items"]=accepted
+
+def reader_url():
+    # Only link an existing, anonymous, HTML copy of this publication.
+    from urllib.request import urlopen
+    import os
+    owner, sep, repo = os.environ.get("GITHUB_REPOSITORY","").partition("/")
+    if not sep: return ""
+    for url in (f"https://{owner.lower()}.github.io/{repo}/",
+                f"https://raw.githack.com/{owner}/{repo}/main/docs/index.html"):
+        try:
+            with urlopen(url, timeout=10) as rx:
+                if rx.headers.get_content_type() != "text/html": continue
+                text=rx.read().decode("utf-8")
+                if "<title>空间激光研究日报</title>" not in text: continue
+                info=json.loads(text.split('type="application/json">',1)[1].split('</script>',1)[0])
+                if info.get("items") and not info.get("preview"):
+                    return url
+        except Exception as err:
+            print("公开版检查",url,str(err)[:100])
+    return ""
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--preview",action="store_true")
@@ -111,6 +154,7 @@ def main():
         if first:
             for r in data["items"]:
                 if r["date"]<dt.date().isoformat(): r["added"]=""
+        review(data)
         c.atomic(FEED,data)
     build(data,dt,args.preview)
 
