@@ -73,17 +73,27 @@ def build():
     (ROOT/"daily.ipynb").write_text(json.dumps(notebook,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
     print(day,len(rows),"records")
 
-def check():
-    repo=os.environ["GITHUB_REPOSITORY"]
-    url="https://nbviewer.org/github/"+repo+"/blob/main/daily.ipynb"
+def check_one(url):
+    from urllib.error import HTTPError
     try:
         req=Request(url,headers={"User-Agent":"LaserDaily/1.0 (public edition verification)"})
         with urlopen(req,timeout=30) as response:
             body=response.read().decode("utf-8","replace")
             print("Public reader",response.status,response.geturl(),response.headers.get_content_type())
-            print("Read-only digest",all(t in body for t in ["空间激光研究日报","近期新闻","近期实验进展","近期项目进展","近一年索引"]), "source links",body.count("阅读原文"))
+            valid = all(t in body for t in ["空间激光研究日报","近期新闻","近期实验进展","近期项目进展","近一年索引"])
+            print("Read-only digest",valid, "source links",body.count("阅读原文"))
+            return valid
+    except HTTPError as e:
+        import re
+        problem = re.findall(r'<(?:h1|p)[^>]*>([^<]+)',e.read(40000).decode('utf-8','replace'))
+        print("Public reader",url,e.code, " ".join(problem)[:180])
     except Exception as e:
         print("Public reader unavailable:",str(e)[:180])
+
+def check():
+    repo=os.environ["GITHUB_REPOSITORY"]
+    if not check_one("https://nbviewer.org/urls/raw.githubusercontent.com/"+repo+"/main/daily.ipynb"):
+        check_one("https://nbviewer.org/github/"+repo+"/blob/main/daily.ipynb")
 
 if __name__=="__main__":
     check() if "--check" in sys.argv else build()
