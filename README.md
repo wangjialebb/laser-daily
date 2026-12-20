@@ -4,7 +4,7 @@
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
-[打开互动图册](https://rawcdn.githack.com/wangjialebb/laser-daily/atlas-2/docs/index.html)
+[打开互动图册](https://rawcdn.githack.com/wangjialebb/laser-daily/atlas-3/docs/index.html)
 
 [打开中文图文版](https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/applications.ipynb)
 
@@ -31,40 +31,37 @@
 
 欧空局在特内里费岛 IZN-1 望远镜上联调地面信标和自适应光学模块，与搭载 Pathfinder-1 终端的卫星多次建立双向链路。团队在日间和夜间开展试验，完成图像文件往返传输，信令速率达 2.5 Gbit/s。
 
-### [斯瓦尔巴德(Adventdallen, Ny-Ellesund, Hornsund)从ICESat-2 ATL03激光测高仪上实验地面雪深,2019-2025年](https://doi.org/10.5281/zenodo.25387001)
+### [ICESat-2 沿轨测高数据用于斯瓦尔巴群岛积雪深度估计](https://doi.org/10.5281/zenodo.25387001)
 2026-12-18　·　激光雷达与测高　·　数据发布　·　DataCite
 
-该数据集包含沿国际海洋考察卫星-2轨道对斯瓦尔巴德三个地区的雪深估计:Adventtdalen(77.87-78.34°N,15.20-17.80°E)、Ny-Allesund(78.80-79.00°N,11.34-12.50°E)和Hornsund(76.85-77.10°N,15.10-15.80°E)。
-
-### [EarthCARE/CPR 特派团状况、业绩和经验教训](https://doi.org/10.1117/12.3123406)
-2026-12-18　·　激光雷达与测高　·　会议报告　·　Earth Observing Missions and Sensors: Development, Implementation, and Characterization VII
-
-地球云气雾和辐射探测仪(EarthCARE)是日本和欧洲的一个地球观测卫星合作飞行任务,旨在加深对气溶胶与广度辐射相互作用的认识。
+这组实验性数据使用 ICESat-2 的 ATL03 光子数据，覆盖 2019—2025 年斯瓦尔巴群岛三处区域。产品提供沿卫星轨迹的陆地雪深估计。
 
 ### [山东大学用单光子计数同时恢复飞行时间和光场相位](https://faculty.sdu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbnewsid=126971&wbtreeid=1101)
 2026-12-17　·　激光雷达与测高　·　机构动态　·　山东大学
 
 团队结合飞行时间测距与计算全息，在没有独立参考光束的条件下恢复目标相位。系统通过飞行时间获得毫米级绝对位置，利用相位分辨纳米级相对深度，实验中重建了约 25 nm 厚的镀银图案。
 
-### [地球云微型物理特性和地球辐射雷达卫星的辐射](https://doi.org/10.1117/12.3129312)
-2026-12-17　·　激光雷达与测高　·　会议报告　·　Advanced Optical and Spectral Remote Sensing for Environmental Monitoring
-
-### [EarthCARE ATLID Aroso回收站的验证和评估CAMS近实时预报:案例研究,包括2025年加拿大野火](https://doi.org/10.5194/egusphere-2026-7813)
+### [EarthCARE 激光雷达如何检验气溶胶预报？](https://doi.org/10.5194/egusphere-2026-7813)
 2026-12-17　·　激光雷达与测高　·　预印本　·　Copernicus GmbH
 
-高光谱解析液立体、地热电离层LiDar(ATLID)在地球电热电离层上,提供白天和夜间高精确度气溶胶特性全球概况,并为模型评估和改进提供一套重要数据集。
-
-### [地球冰雪和地冰热的云层形成和冰降水](https://doi.org/10.1117/12.3130178)
-2026-12-17　·　激光雷达与测高　·　会议报告　·　Advanced Optical and Spectral Remote Sensing for Environmental Monitoring
-
-日本宇宙航空研究开发机构L2地球云气溶胶和辐射探索者(EarthCARE)AC\_CLP (vCb)产品提供的云粒类别数据用于调查其全球统计数据。
-
-## 近期新闻
+团队将 ATLID 的气溶胶光学厚度产品与 AERONET 日、月观测对照，检验时段为 2024 年 12 月至 2025 年 11 月。研究还用加拿大野火等案例评估 CAMS 的近实时预报。
 
 ### [五颗卫星的激光测距残差中有哪些低频信号？](https://doi.org/10.5281/zenodo.20365467)
 2026-12-15　·　卫星激光测距　·　研究资料　·　DataCite
 
 这份开放资料比较了 LAGEOS-1/2、Etalon-1/2 和 LARES 的测距残差，列出了各星的残差均方根，并将低频信号与白噪声模拟结果对照。
+
+### [超导纳米线单光子探测器用于非视距激光测距](https://doi.org/10.17725/j.rensit.2026.18.657)
+2026-12-14　·　激光雷达与测高　·　期刊论文　·　Radioelectronics. Nanosystems. Information Technologies.
+
+论文介绍基于超导纳米线单光子探测器的非视距激光雷达系统，研究目标与收发设备之间缺少直接视线时的测距问题。
+
+### [EOS 介绍面向德国市场的移动式激光系统提案](https://eos-aus.com/news/eos-brings-ai-enabled-autonomy-to-the-counter-uas-fight-copy/)
+2026-12-14　·　高能激光与激光武器　·　机构动态　·　澳大利亚 EOS
+
+EOS 官网转载了彭博社有关移动式激光系统的报道，内容涉及面向德国市场的方案推介与产业合作意向。该报道没有披露项目签约、交付或独立验收结果。
+
+## 近期新闻
 
 ### [ITRF 数据改用 HTTPS 下载](https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2961/)
 2026-12-15　·　卫星激光测距　·　数据发布　·　IGN · ILRS
@@ -76,6 +73,11 @@ IGN 已关闭原有 FTP 服务。通告列出了 ITRF2020-u2025 数据及历次�
 
 欧空局披露，OpSTAR 在轨验证任务已于 2026 年启动采购，合同仍在谈判中，预计于 2027 年初启动实施。该任务将验证光学授时与测距技术在卫星导航中的应用。
 
+### [欧洲激光测距数据中心新增印度导航卫星 IRNSS-1L](https://edc.dgfi.tum.de/en/news/)
+2026-12-14　·　卫星激光测距　·　数据发布　·　EUROLAS Data Center
+
+EDC 将 IRNSS-1L 纳入卫星数据库，目标编号为 2624501。测站可获取 CPFv2 轨道预报，标准点分箱时长为 300 秒。
+
 ## 近期论文
 
 ### [日本团队用两对锶光钟追踪半日潮引起的重力位变化](https://arxiv.org/abs/2612.26534)
@@ -83,22 +85,22 @@ IGN 已关闭原有 FTP 服务。通告列出了 ITRF2020-u2025 数据及历次�
 
 团队用 574 km 稳相光纤连接相距约 400 km 的两对锶光钟，连续观测三天。按 10000 s 平均，实测值与潮汐预测之差的均方根相当于 8.4 mm 的重力位高差。
 
-### [使用SNSPD 单光子里达尔系统进行高精度非光线无光测距](https://doi.org/10.17725/j.rensit.2026.18.657)
-2026-12-14　·　激光雷达与测高　·　期刊论文　·　Radioelectronics. Nanosystems. Information Technologies.
-
-我们展示了一种非视线(NLOS)单光子激光雷达系统,其基础是超导纳米线单光子探测器。
-
 ### [行星际导航中，如何从时间观测量分离钟差和信号传播延迟？](https://doi.org/10.3390/timespace2040013)
 2026-12-14　·　激光时频传递　·　期刊论文　·　Time and Space
 
 这篇综述结合 Jason-2 激光时间传递实验等案例，说明单程光行时对钟同步约定的依赖，并讨论双程测距和多普勒观测如何约束轨道与引力延迟。
 
-## 近期实验进展
-
 ### [桂林理工大学用四处森林数据检验 ICESat-2 昼夜光子去噪](https://doi.org/10.3390/rs18244300)
 2026-12-13　·　激光雷达与测高　·　期刊论文　·　Remote Sensing
 
 团队结合局部窗口和长距离地形信息，将 ICESat-2 的光子分为地面、树冠与噪声三类。以四个森林站点的机载激光雷达数据为参考，昼夜和强弱波束的四种组合中，地面高程误差均低于原 ATL08 产品。
+
+## 近期实验进展
+
+### [计算全息让单光子激光雷达同时测得距离和相位](https://doi.org/10.1364/optica.613716)
+2026-12-11　·　激光雷达与测高　·　期刊论文　·　Optica
+
+山东大学团队在《Optica》论文中将飞行时间测距与光学相位恢复结合。飞行时间观测给出毫米量级的绝对位置，相位信息用于精细分辨局部相对深度。
 
 ### [Hera 自主完成深空变轨，欧空局介绍激光测高仪在导航中的作用](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)
 2026-12-09　·　激光雷达与测高　·　机构动态　·　欧洲空间局
@@ -117,15 +119,15 @@ Hera 探测器利用相机图像自行计算并执行了变轨。欧空局同时
 
 高分七号 02 星激光测高分系统随星入轨。与 01 星相比，激光发射频率从 3 Hz 提至 9 Hz，共孔径复合相机分辨率从 3.2 m 提升至 2.2 m。试验模块将采用铟镓砷单光子阵列验证激光三维成像。
 
+### [安徽光机所等将模拟采样与光子计数集成到同一块激光雷达采集板](https://doi.org/10.1364/ao.619438)
+2026-12-10　·　激光雷达与测高　·　期刊论文　·　Applied Optics
+
+研究人员在同一块采集板上结合模拟探测和光子计数，并在板上融合信号。目标是让大气激光雷达同时记录较强的后向散射信号和微弱回波。
+
 ### [LPNTSAT-1 进入退役阶段，结束全球激光跟踪](https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2960/)
 2026-11-30　·　卫星激光测距　·　机构动态　·　ILRS · SLR-Mail 2960
 
 任务方于 11 月 18 日通知 ILRS，LPNTSAT-1 已开始退役。测站无需继续提供测距数据，任务方也将停止发送预报。此前的激光观测已用于卫星精密定轨。
-
-### [天琴计划完成首轮科学目标评估，拟建 17 万公里星间干涉臂](https://www.sysu.edu.cn/news/info/2161/1469971.htm)
-2026-11-26　·　卫星激光测距　·　机构动态　·　中山大学
-
-方案拟在半径约 10 万公里的地心轨道部署三颗卫星，构成边长约 17 万公里的等边三角形。天琴团队评估了利用星间激光干涉测量微小光程变化的科学目标和探测指标。
 
 ## 近一年索引
 
@@ -289,32 +291,28 @@ Hera 探测器利用相机图像自行计算并执行了变轨。欧空局同时
 <details><summary>激光雷达与测高</summary>
 
 - 2026-12-18　[武汉大学重建海面基准，南极海冰有效观测量增加 55.16%](https://pole.whu.edu.cn/cn/news/140108.html)
-- 2026-12-18　[斯瓦尔巴德(Adventdallen, Ny-Ellesund, Hornsund)从ICESat-2 ATL03激光测高仪上实验地面雪深,2019-2025年](https://doi.org/10.5281/zenodo.25387001)
-- 2026-12-18　[EarthCARE/CPR 特派团状况、业绩和经验教训](https://doi.org/10.1117/12.3123406)
+- 2026-12-18　[ICESat-2 沿轨测高数据用于斯瓦尔巴群岛积雪深度估计](https://doi.org/10.5281/zenodo.25387001)
 - 2026-12-17　[山东大学用单光子计数同时恢复飞行时间和光场相位](https://faculty.sdu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbnewsid=126971&wbtreeid=1101)
-- 2026-12-17　[地球云微型物理特性和地球辐射雷达卫星的辐射](https://doi.org/10.1117/12.3129312)
-- 2026-12-17　[EarthCARE ATLID Aroso回收站的验证和评估CAMS近实时预报:案例研究,包括2025年加拿大野火](https://doi.org/10.5194/egusphere-2026-7813)
-- 2026-12-17　[地球冰雪和地冰热的云层形成和冰降水](https://doi.org/10.1117/12.3130178)
-- 2026-12-14　[使用SNSPD 单光子里达尔系统进行高精度非光线无光测距](https://doi.org/10.17725/j.rensit.2026.18.657)
+- 2026-12-17　[EarthCARE 激光雷达如何检验气溶胶预报？](https://doi.org/10.5194/egusphere-2026-7813)
+- 2026-12-14　[超导纳米线单光子探测器用于非视距激光测距](https://doi.org/10.17725/j.rensit.2026.18.657)
 - 2026-12-13　[桂林理工大学用四处森林数据检验 ICESat-2 昼夜光子去噪](https://doi.org/10.3390/rs18244300)
 - 2026-12-11　[高分七号 02 星搭载多波束单光子测高试验模块入轨](https://www.sitp.cas.cn/xwzx/kydt/202612/t20261211_8324400.html)
-- 2026-12-11　[利用计算全息照相法进行单光子里径雷达](https://doi.org/10.1364/optica.613716)
-- 2026-12-10　[单光子 LiDAR 低流量动态场景的深度和反射度估计](https://doi.org/10.1364/oe.618976)
-- 2026-12-10　[综合模拟和光子计数里雷达获取系统,机载信号聚集](https://doi.org/10.1364/ao.619438)
-- 2026-12-10　[激光雷达与测高 · 单光子探测、弱回波、单光子](https://doi.org/10.1364/ao.612624)
+- 2026-12-11　[计算全息让单光子激光雷达同时测得距离和相位](https://doi.org/10.1364/optica.613716)
+- 2026-12-10　[低光子通量下，如何同时估计运动场景的深度和反射率？](https://doi.org/10.1364/oe.618976)
+- 2026-12-10　[安徽光机所等将模拟采样与光子计数集成到同一块激光雷达采集板](https://doi.org/10.1364/ao.619438)
+- 2026-12-10　[标定数据有限时，如何从散射光子重建三维图像？](https://doi.org/10.1364/ao.612624)
 - 2026-12-09　[Hera 自主完成深空变轨，欧空局介绍激光测高仪在导航中的作用](https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself)
-- 2026-12-09　[EarthCARE 对东亚Himawari-9云产品操作性工作的评价: 检测感敏度、高值差诊断和像素级不确定性](https://doi.org/10.3390/rs18244254)
+- 2026-12-09　[用 EarthCARE 激光雷达检验向日葵九号的云顶高度](https://doi.org/10.3390/rs18244254)
 - 2026-12-08　[南京大学偏振激光雷达同步测量距离、速度与回波偏振](https://slab.nju.edu.cn/newsdetail.aspx?id=449)
-- 2026-12-05　[关于光子计数激光雷达中非对称脉冲扭曲特性的研究](https://doi.org/10.1117/12.3122050)
+- 2026-12-05　[光子计数激光雷达的非对称脉冲如何发生畸变？](https://doi.org/10.1117/12.3122050)
 - 2026-12-04　[合肥偏振激光雷达通过多角度扫描识别云中冰晶取向](https://www.cas.cn/syky/202612/t20261203_5125598.shtml)
 - 2026-12-03　[ICESat-2 多种产品支持按变量、观测区域和时间提取数据](https://nsidc.org/data/user-resources/data-announcements/user-notice-variable-subsetting-now-available-select-atlasicesat-2-data-sets)
-- 2026-12-03　[利用MAD-DBSCAN和密度峰内插,对ICESat-2 单光子 LiDAR点云进行浅水测深法](https://doi.org/10.1080/22797254.2026.2762241)
-- 2026-12-03　[为Bepi Colombo激光测高仪模拟汞问题激光旅行时间](https://doi.org/10.1186/s40623-026-02581-x)
-- 2026-12-02　[激光雷达与测高 · 星载测高、飞行时间](https://doi.org/10.1080/15481603.2026.2764386)
-- 2026-11-30　[结合空间载光光子光载光光量计成的空间特征空间特征空间光谱光谱光度测量激光雷达](https://doi.org/10.1364/oe.611859)
-- 2026-11-25　[LiDAR-种子海洋颜色利用船舶载运的单光子次后向测量,为沿海水域进行海洋颜色转换](https://doi.org/10.3390/rs18234048)
-- 2026-11-24　[1.55- μm 单光子差分吸收 Lidar用于水蒸气测量](https://doi.org/10.1364/oe.621031)
-- 2026-11-22　[激光雷达与测高 · 单光子探测、弱回波、单光子](https://doi.org/10.3390/f17121409)
+- 2026-12-03　[ICESat-2 浅水测深研究用密度峰插值找回微弱海底信号](https://doi.org/10.1080/22797254.2026.2762241)
+- 2026-12-03　[BepiColombo 激光测高仪如何模拟水星表面的回波光行时？](https://doi.org/10.1186/s40623-026-02581-x)
+- 2026-12-02　[ERA5 驱动的星载多波束光子计数测高大气时延模型](https://doi.org/10.1080/15481603.2026.2764386)
+- 2026-11-30　[星载光子计数激光雷达结合空间与光谱信息反演水深](https://doi.org/10.1364/oe.611859)
+- 2026-11-25　[用船载单光子激光雷达约束海南近岸海色反演](https://doi.org/10.3390/rs18234048)
+- 2026-11-24　[1.55 μm 单光子差分吸收激光雷达开展 12 小时水汽观测](https://doi.org/10.1364/oe.621031)
 - 2026-11-12　[ICESat-2 近岸测深第 3 版更新光子分类和粗差检测](https://nsidc.org/data/user-resources/data-announcements/new-version-release-atlasicesat-2-l3a-along-track-coastal-and-nearshore-bathymetry-version-3)
 - 2026-11-12　[米兰理工大学实测 32 通道单光子计时模块](https://doi.org/10.3390/s26227147)
 - 2026-11-11　[高光子通量下，如何加快单光子测距直方图校正？](https://doi.org/10.3390/photonics13111067)
@@ -372,7 +370,7 @@ Hera 探测器利用相机图像自行计算并执行了变轨。欧空局同时
 
 <details><summary>高能激光与激光武器</summary>
 
-- 2026-12-14　[Bloomberg:澳大利亚航天公司EOS Pitches移动激光武器,运往德国](https://eos-aus.com/news/eos-brings-ai-enabled-autonomy-to-the-counter-uas-fight-copy/?utm_source=rss&utm_medium=rss&utm_campaign=eos-brings-ai-enabled-autonomy-to-the-counter-uas-fight-copy)
+- 2026-12-14　[EOS 介绍面向德国市场的移动式激光系统提案](https://eos-aus.com/news/eos-brings-ai-enabled-autonomy-to-the-counter-uas-fight-copy/)
 - 2026-11-02　[英国披露含 DragonFire 在内的定向能项目经费安排](https://questions-statements.parliament.uk/written-questions/detail/2026-10-27/38690/)
 - 2026-09-25　[荷兰国防部与 EOS 就 Apollo 高能激光项目签署意向书](https://eos-aus.com/news/eos-signs-letter-of-intent-with-netherlands-ministry-of-defence-for-high-energy-laser-weapon-technology/)
 - 2026-07-09　[德国海军舰载高能激光项目签署研制合同](https://newsroom.mbda-systems.com/baainbw-commissions-mbda-and-rheinmetall-to-develop-a-laser-weapon-system-for-the-german-navy/?lang=en)
