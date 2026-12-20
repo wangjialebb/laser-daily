@@ -26,7 +26,7 @@ KEYWORDS={
 }
 NAMES={"NASA 新闻":"美国航天局新闻","ESA":"欧洲空间局","ESA Earth Observation":"欧空局地球观测","ESA Human Spaceflight":"欧空局载人航天","ESA NAVISP":"欧空局导航创新计划","NASA Science":"美国航天局科学任务部","NASA JPL":"美国喷气推进实验室","NASA NTRS":"美国航天局技术报告库","NASA ILRS":"国际激光测距服务组织","EUSPA":"欧盟空间计划署","NIST":"美国国家标准与技术研究院","JAXA":"日本宇宙航空研究开发机构","CSA":"加拿大航天局","EUROLAS SLR-Mail":"欧洲激光测距数据中心 · 通报","EUROLAS SLR-Report":"欧洲激光测距数据中心 · 报告"}
 DOCS=ROOT/"docs"
-EDITIONS=("applications.ipynb","atlas.ipynb","illustrated.ipynb","zh.ipynb","daily.ipynb")
+EDITIONS=("briefing.ipynb","applications.ipynb","atlas.ipynb","illustrated.ipynb","zh.ipynb","daily.ipynb")
 CC="https://creativecommons.org/licenses/by/4.0/"
 
 def note(s):
@@ -202,7 +202,7 @@ def check_one(url,expected,expected_images=None):
         with urlopen(req,timeout=30) as response:
             body=response.read().decode("utf-8","replace")
             print("Public reader",response.status,response.geturl(),response.headers.get_content_type())
-            if expected_images is None:expected_images=(ROOT/"applications.ipynb").read_bytes().count(b"data:image/")
+            if expected_images is None:expected_images=(ROOT/"briefing.ipynb").read_bytes().count(b"data:image/")
             images=body.count("data:image/")
             valid=images>=expected_images and all(t in body for t in ["空间激光研究日报","研究时间线","分类索引","测站档案","研究专题","按机构浏览","例行观测报告",expected])
             print("Read-only digest",valid,"images",images,"expected",expected_images,"source links",body.count("阅读原文"),"date",re.findall(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}.{1,6}:[0-9]{2} 北京时间",body)[:1])
@@ -215,8 +215,8 @@ def check_one(url,expected,expected_images=None):
 
 def check():
     repo=os.environ["GITHUB_REPOSITORY"]
-    expected_images=(ROOT/"applications.ipynb").read_bytes().count(b"data:image/")
-    expected=re.search(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}　[0-9]{2}:[0-9]{2} 北京时间",(ROOT/"applications.ipynb").read_text("utf-8"))[0]
+    expected_images=(ROOT/"briefing.ipynb").read_bytes().count(b"data:image/")
+    expected=re.search(r"20[0-9]{2}-[0-9]{2}-[0-9]{2}　[0-9]{2}:[0-9]{2} 北京时间",(ROOT/"briefing.ipynb").read_text("utf-8"))[0]
     # Wait for the new revision to be visible before asking the public viewer to cache it.
     def fetch_stamp(path):
         try:

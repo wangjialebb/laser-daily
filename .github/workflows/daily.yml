@@ -6,6 +6,7 @@ on:
     paths:
       - '*.py'
       - 'scripts/reading.py'
+      - 'scripts/check-ui.mjs'
       - 'scripts/translate.mjs'
       - 'initial.json'
       - 'applications.json'
@@ -80,7 +81,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -d docs/figures ]; then git add docs/figures; fi
-          git add archive.json README.md docs/index.html docs/latest.json docs/applications.json applications.ipynb atlas.ipynb daily.ipynb zh.ipynb illustrated.ipynb
+          git add archive.json README.md docs/index.html docs/latest.json docs/applications.json briefing.ipynb applications.ipynb atlas.ipynb daily.ipynb zh.ipynb illustrated.ipynb
           if ! git diff --cached --quiet; then
             git commit -m "更新空间激光研究日报 $(TZ=Asia/Shanghai date +'%F %R')"
             git push
