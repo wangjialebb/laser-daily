@@ -1,5 +1,5 @@
 """Check today's script-free reading pages and the plain image fallback."""
-from phone import mark,BASE,PATHS,DOCS,ROOT,FILES,group
+from phone import mark,BASE,JOURNAL,PATHS,DOCS,ROOT,FILES,group
 from urllib.request import urlopen,Request
 import concurrent.futures, time, re, json
 from collections import Counter
@@ -30,9 +30,10 @@ def read(name,base=BASE):
             source=html.count("阅读原文")
             embedded=len(re.findall(r'<img[^>]*src="data:image/',html))
             fresh=expected in html and '空间激光研究日报' in html and 'rawcdn.githack.com' not in html and source>=count
-            valid=kind=='text/html' and fresh and embedded>=count
+            navigation=all(BASE+path in html for path in PATHS[1:]) if name==PATHS[0] else JOURNAL in html
+            valid=kind=='text/html' and fresh and embedded>=count and navigation
             if suffix=='' and valid:break
-        print('Mobile page',url,len(raw),kind,'release',expected in html,'embedded',embedded,'articles',source,'links',html.count("/mobile/"),'ok',valid)
+        print('Mobile page',url,len(raw),kind,'release',expected in html,'embedded',embedded,'articles',source,'nav',navigation,'links',html.count("/mobile/"),'ok',valid)
         if name==PATHS[0]:
             print('Mobile static resources',re.findall(r'<(?:script|link) [^>]*?(?:src|href)="(https?://[^/"]+)',html)[:15])
         return valid
@@ -48,9 +49,5 @@ with concurrent.futures.ThreadPoolExecutor(4) as p:
     checks=list(p.map(read,PATHS))
     image('cdn.jsdmirror.cn')
     if not checks[0]:
-        alternatives=['https://nbviewer.org/urls/'+s for s in (
-            'raw.githubusercontent.com/wangjialebb/laser-daily/main/',
-            'cdn.jsdelivr.net/gh/wangjialebb/laser-daily/')]
-        list(p.map(lambda b:read(PATHS[0],b),alternatives))
-    read('today.ipynb')
+        read(PATHS[0],'https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/')
 if not all(checks): print('::warning::部分手机缓存可能尚未同步，请以页内日期为准')

@@ -7,7 +7,7 @@ from collections import Counter,defaultdict
 import base64, json, sys, re, time, concurrent.futures
 from reading import TOPICS, ROOT, DOCS, CC, reference, web
 
-BASE='https://nbviewer.org/github/wangjialebb/laser-daily/blob/main/'
+BASE='https://nbviewer.org/github/wangjialebb/laser-daily/blob/HEAD/'
 JOURNAL=BASE+'mobile/home.ipynb'
 FILES={'SLR':'slr','SDLR':'debris','LTT':'time','LIDAR':'lidar','OPTICAL':'optical','HEL':'energy','OBS':'observations'}
 NAMES={**TOPICS,'OBS':'例行观测报告'}
