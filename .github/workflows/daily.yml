@@ -48,7 +48,7 @@ jobs:
           key: opus-en-zh-q8-v1
       - name: 准备英中翻译工具
         continue-on-error: true
-        run: npm install --no-save --no-package-lock --no-audit --no-fund --ignore-scripts @huggingface/transformers@3.8.1 sharp@0.34.3
+        run: npm install --no-save --no-package-lock --no-audit --no-fund --ignore-scripts @huggingface/transformers@3.8.1 sharp@0.34.3 world-atlas@2.0.2 topojson-client@3.1.0
       - name: 构建带出处的论文配图
         continue-on-error: true
         run: node scripts/figures.mjs
@@ -66,6 +66,9 @@ jobs:
             git commit -m "更新空间激光研究日报 $(TZ=Asia/Shanghai date +'%F %R')"
             git push
           fi
+      - name: 检查公开网页与跨域读取
+        continue-on-error: true
+        run: python3 scripts/check_edition.py
       - name: 核对公开阅读页
         continue-on-error: true
         run: python3 scripts/reading.py --check

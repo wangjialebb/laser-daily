@@ -88,5 +88,257 @@
     "credit": "J. Najder、T. Kur、K. Sośnica，2026，图 2",
     "source": "https://doi.org/10.1007/s00190-026-02053-w",
     "license": "CC BY 4.0"
+  },
+  {
+    "name": "mdpi-geometry",
+    "key": "https://doi.org/10.3390/timespace2040013",
+    "image": "https://mdpi-res.com/timespace/timespace-02-00013/article_deploy/html/images/timespace-02-00013-g002-550.jpg",
+    "caption": "上合期间的信号传播几何关系。光路与太阳中心的最近距离会影响传播时延。",
+    "credit": "Ali Nayeri，2026，图 2",
+    "source": "https://www.mdpi.com/2813-9526/2/4/13",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "mdpi-bds",
+    "key": "https://doi.org/10.3390/aerospace13111077",
+    "image": "https://mdpi-res.com/aerospace/aerospace-13-01077/article_deploy/html/images/aerospace-13-01077-g003-550.jpg",
+    "caption": "2025 年四套 MGEX 轨道产品的北斗卫星激光测距残差均值与标准差。",
+    "credit": "Jing Qiao 等，2026，图 3",
+    "source": "https://www.mdpi.com/2226-4310/13/11/1077",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "mdpi-clusters",
+    "key": "https://doi.org/10.3390/aerospace13110987",
+    "image": "https://mdpi-res.com/aerospace/aerospace-13-00987/article_deploy/html/images/aerospace-13-00987-g001-550.jpg",
+    "caption": "多个目标共用光学视场时的联合观测与逐一测距方案。蓝色表示光学捕获，橙色表示激光测距。",
+    "credit": "Jiapeng Feng 等，2026，图 1",
+    "source": "https://www.mdpi.com/2226-4310/13/11/987",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "mdpi-signal",
+    "key": "https://www.mdpi.com/2072-4292/18/14/2410",
+    "image": "https://mdpi-res.com/remotesensing/remotesensing-18-02410/article_deploy/html/images/remotesensing-18-02410-g001-550.jpg",
+    "caption": "地面站记录激光脉冲往返飞行时间，结合目标运动轨迹和光子分布提取回波。",
+    "credit": "Yi Chen 等，2026，图 1",
+    "source": "https://www.mdpi.com/2072-4292/18/14/2410",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "mdpi-kalman",
+    "key": "https://www.mdpi.com/1424-8220/26/11/3524",
+    "image": "https://mdpi-res.com/sensors/sensors-26-03524/article_deploy/html/images/sensors-26-03524-g005-550.jpg",
+    "caption": "双向激光时频同步实验现场与自由空间链路布设。",
+    "credit": "Boao Sun 等，2026，图 5",
+    "source": "https://www.mdpi.com/1424-8220/26/11/3524",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "mdpi-redshift",
+    "key": "https://www.mdpi.com/2218-1997/12/3/82",
+    "image": "https://mdpi-res.com/universe/universe-12-00082/article_deploy/html/images/universe-12-00082-g001-550.jpg",
+    "caption": "ELT/ACES 时间传递系统示意图，包括地面钟、望远镜、激光器和星上探测器。",
+    "credit": "Abdelrahim Ruby 等，2026，图 1",
+    "source": "https://www.mdpi.com/2218-1997/12/3/82",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "mdpi-opstar",
+    "key": "https://www.mdpi.com/2673-4591/126/1/15",
+    "image": "https://mdpi-res.com/engproc/engproc-126-00015/article_deploy/html/images/engproc-126-00015-g001-550.jpg",
+    "caption": "OpSTAR 双星双站在轨验证构型与双向信号的收发时刻及硬件延迟。",
+    "credit": "Manuele Dassié 等，2026，图 1",
+    "source": "https://www.mdpi.com/2673-4591/126/1/15",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "mdpi-slr-net",
+    "key": "https://doi.org/10.3390/s26020732",
+    "image": "https://mdpi-res.com/sensors/sensors-26-00732/article_deploy/html/images/sensors-26-00732-g007-550.jpg",
+    "caption": "基准模型与 SLR-Net 对激光测距图像中微弱目标的响应热图对比。",
+    "credit": "Wei Zhu 等，2026，图 7",
+    "source": "https://www.mdpi.com/1424-8220/26/2/732",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "mdpi-amazon",
+    "key": "https://doi.org/10.3390/rs18020313",
+    "image": "https://mdpi-res.com/remotesensing/remotesensing-18-00313/article_deploy/html/images/remotesensing-18-00313-g004-550.jpg",
+    "caption": "亚马孙流域等效水高异常。黑线表示 SLR 与 GRACE 的联合估计，红线表示陆地水储量模型结果。",
+    "credit": "Filip Gałdyn 等，2026，图 4",
+    "source": "https://www.mdpi.com/2072-4292/18/2/313",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "mdpi-gmf-net",
+    "key": "https://doi.org/10.3390/s26020407",
+    "image": "https://mdpi-res.com/sensors/sensors-26-00407/article_deploy/html/images/sensors-26-00407-g001-550.jpg",
+    "caption": "测距相机拍摄的暗弱目标样本。左、中两列分别展示低照度和高亮度背景，右列为水平翻转后的训练样本。",
+    "credit": "Wei Zhu 等，2026，图 1",
+    "source": "https://www.mdpi.com/1424-8220/26/2/407",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "spring-leo",
+    "key": "https://doi.org/10.1007/s00190-026-02059-4",
+    "image": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00190-026-02059-4/MediaObjects/190_2026_2059_Fig1_HTML.png",
+    "caption": "低轨卫星一个轨道周期内的星下点轨迹，黑色星号标出用于激光测距检核的地面站。",
+    "credit": "Lukas Müller 等，2026，图 1",
+    "source": "https://link.springer.com/article/10.1007/s00190-026-02059-4",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "spring-css",
+    "key": "https://doi.org/10.1007/s00190-026-02095-0",
+    "image": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00190-026-02095-0/MediaObjects/190_2026_2095_Fig1_HTML.png",
+    "caption": "中国空间站梦天舱的光钟、微波钟和舱外激光时间传递载荷，以及星地同步链路。",
+    "credit": "Renfang Geng 等，2026，图 1",
+    "source": "https://link.springer.com/article/10.1007/s00190-026-02095-0",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "spring-fiber",
+    "key": "https://www.nature.com/articles/s41377-026-02299-1",
+    "image": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41377-026-02299-1/MediaObjects/41377_2026_2299_Fig1_HTML.png",
+    "caption": "长距离光纤频率传递链路中继站的接收与发射模块。",
+    "credit": "Fa-Xi Chen 等，2026，图 1",
+    "source": "https://www.nature.com/articles/s41377-026-02299-1",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "spring-comb",
+    "key": "https://www.nature.com/articles/s41377-026-02283-9",
+    "image": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1038%2Fs41377-026-02283-9/MediaObjects/41377_2026_2283_Fig1_HTML.png",
+    "caption": "天舟九号双光梳测距载荷的在轨照片、测距干涉仪光路与自校准结果。",
+    "credit": "Yuxuan Ma 等，2026，图 1",
+    "source": "https://www.nature.com/articles/s41377-026-02283-9",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "spring-gnss",
+    "key": "https://doi.org/10.1007/s10291-026-02064-2",
+    "image": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs10291-026-02064-2/MediaObjects/10291_2026_2064_Fig1_HTML.png",
+    "caption": "双星之间的双向光链路，集成时间传递、测距与通信功能。",
+    "credit": "Janis Surof 等，2026，图 1",
+    "source": "https://link.springer.com/article/10.1007/s10291-026-02064-2",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "spring-jason",
+    "key": "https://doi.org/10.1007/s10712-026-09942-x",
+    "image": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs10712-026-09942-x/MediaObjects/10712_2026_9942_Fig4_HTML.png",
+    "caption": "采用不同地球重力场模型时，Jason-3 轨道参数估值及激光测距残差统计的变化。",
+    "credit": "Sergei Rudenko 等，2026，图 4",
+    "source": "https://link.springer.com/article/10.1007/s10712-026-09942-x",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "spring-rl",
+    "key": "https://doi.org/10.1007/s00190-026-02040-1",
+    "image": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs00190-026-02040-1/MediaObjects/190_2026_2040_Fig11_HTML.png",
+    "caption": "2002—2023 年 CNES RL05 时变重力场解反映的质量变化趋势，以每年等效水高表示。",
+    "credit": "Jean-Michel Lemoine 等，2026，图 11",
+    "source": "https://link.springer.com/article/10.1007/s00190-026-02040-1",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "spring-lageos",
+    "key": "https://doi.org/10.1007/s12210-025-01395-5",
+    "image": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs12210-025-01395-5/MediaObjects/12210_2025_1395_Fig1_HTML.png",
+    "caption": "LAGEOS 卫星剖面。两块铝制半球壳装有角反射器，内部是黄铜芯和铍铜轴。",
+    "credit": "David Lucchesi，2026，图 1",
+    "source": "https://link.springer.com/article/10.1007/s12210-025-01395-5",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "spring-apophis",
+    "key": "https://doi.org/10.1007/s12567-026-00699-y",
+    "image": "https://media.springernature.com/lw685/springer-static/image/art%3A10.1007%2Fs12567-026-00699-y/MediaObjects/12567_2026_699_Fig8_HTML.png",
+    "caption": "两颗立方星绕阿波菲斯小行星飞行 8 天的轨迹仿真，比较共面与非共面编队。",
+    "credit": "Rashika Jain、Dominic Dirkx、Stefano Speretta，2026，图 8",
+    "source": "https://link.springer.com/article/10.1007/s12567-026-00699-y",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "other-yarra",
+    "key": "https://www.ga.gov.au/about/annual-highlights/world-leading-geodesy-from-the-australian-outback",
+    "image": "https://www.ga.gov.au/__data/assets/image/0010/195643/Yarragadee-Geodetic-Observatory-2023-Satellite-Laser-Ranging-Geoscience-Australia_v2_web.jpg",
+    "caption": "西澳大利亚亚拉加迪大地测量观测站的卫星激光测距系统。",
+    "credit": "© Commonwealth of Australia (Geoscience Australia) 2026",
+    "source": "https://www.ga.gov.au/about/annual-highlights/world-leading-geodesy-from-the-australian-outback",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "other-ccm",
+    "key": "https://doi.org/10.5194/essd-18-5167-2026",
+    "image": "https://essd.copernicus.org/articles/18/5167/2026/essd-18-5167-2026-f04.png",
+    "caption": "1993—2024 年间，联合解与各单项解给出的低阶重力场系数 ΔC₂₀ 和 ΔC₃₀ 变化。",
+    "credit": "L. Zhang 等，2026，图 4",
+    "source": "https://essd.copernicus.org/articles/18/5167/2026/",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "other-twstore",
+    "key": "https://doi.org/10.5194/essd-18-1747-2026",
+    "image": "https://essd.copernicus.org/articles/18/1747/2026/essd-18-1747-2026-f02.png",
+    "caption": "TWSTORE 如何将气候重建结果与卫星大地测量数据结合。",
+    "credit": "C. Hacker 等，2026，图 2",
+    "source": "https://essd.copernicus.org/articles/18/1747/2026/",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "other-nyalesund",
+    "key": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/laser-focus-at-the-top-of-the-world/svalbard_oli2_20260730_lrg.jpg?fit=clip&h=150&w=150",
+    "caption": "新奥勒松大地测量站所在的斯瓦尔巴群岛。影像由 Landsat 9 于 2026 年 7 月 30 日获取。",
+    "credit": "NASA Earth Observatory / Lauren Dauphin，Landsat 数据由美国地质调查局提供",
+    "source": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
+    "license": "NASA"
+  },
+  {
+    "name": "other-opstar",
+    "key": "https://www.esa.int/ro/articles/introducing-opstar",
+    "image": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2025/11/opstar/26979021-1-eng-GB/OpSTAR_pillars.jpg",
+    "caption": "欧空局的 OpSTAR 光学授时与测距任务概念图。",
+    "credit": "©ESA，2025",
+    "source": "https://www.esa.int/ESA_Multimedia/Images/2025/11/OpSTAR",
+    "license": "ESA Standard Licence"
+  },
+  {
+    "name": "other-genesis",
+    "key": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/genesis-mission-upgraded",
+    "image": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2022/10/geodetic_payloads_on_genesis_satellite/24535372-1-eng-GB/Geodetic_payloads_on_GENESIS_satellite_pillars.jpg",
+    "caption": "Genesis 的早期方案图，展示如何在一颗卫星上集成四种大地测量载荷。",
+    "credit": "©ESA，2022",
+    "source": "https://www.esa.int/ESA_Multimedia/Images/2022/10/Geodetic_payloads_on_GENESIS_satellite",
+    "license": "ESA Standard Licence"
+  },
+  {
+    "name": "other-aces",
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=55",
+    "image": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2024/11/the_parts_of_aces/26415931-3-eng-GB/The_parts_of_ACES_pillars.png",
+    "caption": "ACES 的主要组成，包括 PHARAO 铯原子钟与空间氢钟。",
+    "credit": "©ESA – K. Lochtenberg，2024",
+    "source": "https://www.esa.int/ESA_Multimedia/Images/2024/11/The_parts_of_ACES",
+    "license": "ESA Standard Licence"
+  },
+  {
+    "name": "other-columbus",
+    "key": "https://bkg.bund.de/mediacenter/magazin/nicht-nur-text-kontext-1-1-1",
+    "image": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2024/11/aces_on_columbus/26415884-1-eng-GB/ACES_on_Columbus_pillars.jpg",
+    "caption": "ACES 在国际空间站哥伦布实验舱外部的安装位置示意图。",
+    "credit": "©ESA – D. Ducros，2024",
+    "source": "https://www.esa.int/ESA_Multimedia/Images/2024/11/ACES_on_Columbus",
+    "license": "ESA Standard Licence"
+  },
+  {
+    "name": "other-izana",
+    "key": "https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=73",
+    "image": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2022/02/the_izn-1_laser_ranging_station_in_tenerife_is_the_first_of_its_kind/23967105-1-eng-GB/The_IZN-1_laser_ranging_station_in_Tenerife_is_the_first_of_its_kind_pillars.jpg",
+    "caption": "西班牙特内里费岛的 IZN-1 激光测距站。照片摄于扩建前。",
+    "credit": "©ESA，2022",
+    "source": "https://www.esa.int/ESA_Multimedia/Images/2022/02/The_IZN-1_laser_ranging_station_in_Tenerife_is_the_first_of_its_kind",
+    "license": "ESA Standard Licence"
   }
 ]
