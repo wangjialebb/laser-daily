@@ -8,6 +8,9 @@ on:
       - 'scripts/reading.py'
       - 'scripts/translate.mjs'
       - 'initial.json'
+      - 'scripts/figures.mjs'
+      - 'figures.json'
+      - 'docs/observatory.jpg'
       - 'template.html'
       - 'night.svg'
       - '.github/workflows/daily.yml'
@@ -45,7 +48,10 @@ jobs:
           key: opus-en-zh-q8-v1
       - name: 准备英中翻译工具
         continue-on-error: true
-        run: npm install --no-save --no-package-lock --no-audit --no-fund --ignore-scripts @huggingface/transformers@3.8.1
+        run: npm install --no-save --no-package-lock --no-audit --no-fund --ignore-scripts @huggingface/transformers@3.8.1 sharp@0.34.3
+      - name: 构建带出处的论文配图
+        continue-on-error: true
+        run: node scripts/figures.mjs
       - name: 检索、去重并生成网页
         run: |
           python3 publish.py
@@ -54,6 +60,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -d docs/figures ]; then git add docs/figures; fi
           git add archive.json README.md docs/index.html daily.ipynb zh.ipynb
           if ! git diff --cached --quiet; then
             git commit -m "更新空间激光研究日报 $(TZ=Asia/Shanghai date +'%F %R')"

@@ -19,8 +19,8 @@ def classes(r):
     if k=="观测报告": return ["观测报告"]
     cats=[]
     if k in ("机构动态","数据发布","新闻"): cats.append("新闻")
-    if k in ("期刊论文","会议报告","预印本","技术报告","学位论文"): cats.append("论文")
-    if re.search(r"实测|实验室模拟|地面实验|现场实验|外场试验|地面试验|原理实验|在轨试验|实验验证|观测实验",e) or (e=="自动收录" and
+    if k in ("期刊论文","会议报告","预印本","技术报告","学位论文","会议摘要","研究述评"): cats.append("论文")
+    if re.search(r"实测|观测实绩|在轨实验|实验室模拟|地面实验|现场实验|外场试验|地面试验|原理实验|在轨试验|实验验证|观测实验",e) or (e=="自动收录" and
        re.search(r"experimen|demonstrat|field trial|in.orbit test|first results|实测|首次观测|实验|试验",raw,re.I)
        and not re.search("simulation|simulated|仿真",raw,re.I)):
         cats.append("实验")
@@ -183,10 +183,11 @@ def main():
         previous=next((known[key] for key in sorted(ids) if key in known),None)
         if previous is not None:
             if r.get("institutions"): previous["institutions"]=r["institutions"]
-            if r.get("evidence")!="自动收录" and previous.get("evidence")=="自动收录":
+            if (r.get("evidence")!="自动收录" and previous.get("evidence")=="自动收录") or (previous.get("kind")=="预印本" and r.get("kind")=="期刊论文"):
                 added=previous.get("added","")
                 previous.update(r)
                 previous["added"]=added
+                known.update({key:previous for key in ids})
                 for key in ("to_translate","status_zh"):previous.pop(key,None)
         else:
             r["added"]=""

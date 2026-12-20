@@ -191,7 +191,8 @@ def collect_one(name, state, dt, request):
         logging.warning("%s: %s",name,str(exc)[:180])
         error=type(exc).__name__
     slot=None
-    if papers and not error:
+    already_scanned="scan" in state and state.get("checked","")[:10]==str(day)
+    if papers and not error and not already_scanned:
         # Sweep one 28-day slice per edition. Store the cursor only on a complete response.
         number=(int(state.get("scan",-1))+1)%12
         stop=day-timedelta(days=29+28*number)

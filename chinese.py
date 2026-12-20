@@ -92,6 +92,11 @@ def humanize(r):
     return ""
 
 TERMS={
+    "noncooperative space-object clusters":"非合作空间目标群","observation constellations":"观测星座",
+    "noncooperative space objects":"非合作空间目标","tracking accuracy":"跟踪精度","tracking-accuracy-constrained":"跟踪精度约束下的",
+    "gravity field recovery":"重力场反演","gravity field":"重力场","reference frame":"参考框架","geocenter motion":"地心运动",
+    "orbit validation":"轨道检核","laser tracking":"激光跟踪","inter-satellite ranging":"星间测距","laser ranging interferometer":"激光测距干涉仪",
+    "two-way time transfer":"双向时间传递","single-photon":"单光子","optical links":"光链路","global navigation satellite systems":"全球卫星导航系统",
     "optical two-way time-frequency transfer":"双向光学时频传递","optical two-way time and frequency transfer":"双向光学时频传递",
     "two-way optical time transfer":"双向光学时间传递","optical time transfer":"光学时间传递",
     "laser time transfer":"激光时间传递","time and frequency transfer":"时频传递","time-frequency transfer":"时频传递",
