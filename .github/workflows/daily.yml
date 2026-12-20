@@ -6,6 +6,10 @@ on:
     paths:
       - '*.py'
       - 'scripts/reading.py'
+      - 'scripts/phone.py'
+      - 'scripts/phone_images.mjs'
+      - 'scripts/day-sheet.mjs'
+      - 'scripts/check_phone.py'
       - 'scripts/check-ui.mjs'
       - 'scripts/translate.mjs'
       - 'initial.json'
@@ -71,6 +75,18 @@ jobs:
         run: |
           python3 publish.py --render
           python3 scripts/reading.py
+          node scripts/phone_images.mjs || echo "::warning::本期手机图文使用原图"
+          python3 scripts/phone.py
+      - name: 生成纯图片阅读版
+        continue-on-error: true
+        run: |
+          if [ -z "$(fc-list :lang=zh)" ]; then
+            mkdir -p "$HOME/.local/share/fonts"
+            (cd "$RUNNER_TEMP" && apt-get download fonts-noto-cjk && dpkg-deb -x fonts-noto-cjk*.deb cjk && cp cjk/usr/share/fonts/opentype/noto/NotoSansCJK-*.ttc "$HOME/.local/share/fonts/")
+            fc-cache -f "$HOME/.local/share/fonts"
+          fi
+          test -n "$(fc-list :lang=zh)"
+          node scripts/day-sheet.mjs
       - name: 核对文章、收藏、测站和时间线
         if: github.event_name == 'push'
         run: |
@@ -81,6 +97,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -d docs/figures ]; then git add docs/figures; fi
+          git add mobile/*.ipynb today.ipynb
+          if [ -f docs/today.jpg ]; then git add docs/today.jpg; fi
           git add archive.json README.md docs/index.html docs/latest.json docs/applications.json briefing.ipynb applications.ipynb atlas.ipynb daily.ipynb zh.ipynb illustrated.ipynb
           if ! git diff --cached --quiet; then
             git commit -m "更新空间激光研究日报 $(TZ=Asia/Shanghai date +'%F %R')"
@@ -95,6 +113,9 @@ jobs:
             git push origin "refs/tags/$release"
           fi
           python3 scripts/check_edition.py
+      - name: 核对手机入口及内嵌图片
+        continue-on-error: true
+        run: python3 scripts/check_phone.py
       - name: 核对公开阅读页
         continue-on-error: true
         run: python3 scripts/reading.py --check

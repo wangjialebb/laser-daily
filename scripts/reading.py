@@ -131,7 +131,7 @@ def build():
     cover=encoded("figures/cover.jpg") or encoded("observatory.jpg")
     photo=f'<img alt="封面为 AI 生成的测距站示意图" src="{cover}" style="display:block;width:100%;height:auto;margin:0">' if cover else ""
     app=data.get("app") or ""
-    launch=f'<div style="margin:13px 0;font-size:17px">{reference(app,"打开交互版 ↗")}</div>' if web(app) else ""
+    launch='<div style="margin:13px 0;font-size:17px">'+reference('https://nbviewer.org/github/wangjialebb/laser-daily/blob/main/today.ipynb','手机轻量版 ↗')+'</div>'
     navs=nav([("today","速览"),("timeline","时间线"),("applications","激光应用"),("topics","研究方向"),("classes","分类"),("stations","测站"),("keywords","专题"),("orgs","机构"),("reports","观测报告")])
     cell("issue",f'<div id="issue" style="max-width:780px;margin:auto"><div style="background:#0d2841;color:#fff;border-radius:12px;overflow:hidden">'
          f'<div style="padding:17px"><div style="color:#a4d8d4;font-size:14px">{day}　{stamp}</div>'
@@ -190,7 +190,7 @@ def build():
         for image in DOCS.glob("figures/*.jpg"):
             src=encoded("figures/"+image.name)
             if src in slim:
-                slim=slim.replace(src,app.rsplit("/",1)[0]+"/figures/"+image.name)
+                slim=slim.replace(src,"https://cdn.jsdmirror.com/gh/wangjialebb/laser-daily@main/docs/figures/"+image.name)
         slim=slim.encode("utf-8")
     for output in EDITIONS[2:]:(ROOT/output).write_bytes(slim)
     print(day,len(rows),"records",len(orgs),"institutions",out.count(b"data:image/"),"images",len(out),"bytes")

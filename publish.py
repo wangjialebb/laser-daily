@@ -63,7 +63,8 @@ def brief(records,day,stamp,quality):
     lines=["![空间激光研究日报 · 激光测距站示意图（AI 生成）](docs/observatory.jpg)","",f"**{day}**　{stamp}　{quality}","",
            "[新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)",""]
     url="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/applications.ipynb"
-    if (ROOT/"app.txt").exists(): lines+=["[打开互动图册]("+(ROOT/"app.txt").read_text().strip()+")",""]
+    lines+=["[手机阅读 · 本期日报](https://nbviewer.org/github/wangjialebb/laser-daily/blob/main/today.ipynb)",""]
+    if (ROOT/"app.txt").exists(): lines+=["[互动图册（部分网络可能受限）]("+(ROOT/"app.txt").read_text().strip()+")",""]
     if url: lines+=["[打开中文图文版]("+url+")",""]
     used=set()
     def section(label,subset,empty=""):
