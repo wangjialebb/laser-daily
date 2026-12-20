@@ -177,7 +177,8 @@ def check():
     def update(path):
         url="https://nbviewer.org/urls/cdn.jsdelivr.net"+path
         ready=fetch_stamp(path)
-        if not ready:
+        # The viewer and publisher may use different cache locations.
+        if not ready or not check_one(url,expected):
             try:
                 req=Request("https://purge.jsdelivr.net"+path,headers={"User-Agent":"LaserDaily/1.0 (public notebook cache update)"})
                 with urlopen(req,timeout=12) as response:
@@ -185,7 +186,7 @@ def check():
                     print("Notebook cache refresh",response.status,path,result.get("status"),result.get("paths",{}).get(path,{}).get("throttled"))
             except Exception as e:
                 print("Cache update deferred",path,str(e)[:100])
-            time.sleep(23)
+            time.sleep(20)
             ready=fetch_stamp(path)
         if ready:
             check_one(url+"?flush_cache=true",expected)
@@ -193,8 +194,12 @@ def check():
         if not live and ready:
             check_one(url+"?flush_cache=true&edition="+expected[:10].replace("-","")+expected[11:16].replace(":",""),expected)
         print("Public reader current",path,live)
-    for filename in ("daily.ipynb","zh.ipynb"):
-        update("/gh/"+repo+"/"+filename)
+        return live
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        results=list(pool.map(update,["/gh/"+repo+"/"+f for f in ("daily.ipynb","zh.ipynb")]))
+    if not any(results):
+        print("::warning::阅读页尚未同步本次更新，已保留最新存档")
 
 if __name__=="__main__":
     check() if "--check" in sys.argv else build()

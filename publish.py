@@ -117,7 +117,18 @@ def review(data):
     accepted = []
     for row in data["items"]:
         doi = row.get("doi", "").lower()
-        if doi in {"10.5281/zenodo.24798909","10.5281/zenodo.25247054","10.5281/zenodo.25246932",
+        if row.get("channel")=="DataCite":
+            raw=row["original"].casefold()
+            if raw.startswith(("temporal equivalence principle: lunar laser ranging","jvgphysicsprover:")):
+                continue
+            if raw.startswith("global time echoes: optical-domain consistency test via satellite laser ranging"):
+                row.update(title="五颗卫星的激光测距残差中有哪些低频信号？",
+                           summary="这份开放资料比较了 LAGEOS-1/2、Etalon-1/2 和 LARES 的测距残差，列出了各星的残差均方根，并将低频信号与白噪声模拟结果对照。",
+                           topic="SLR",kind="研究资料",evidence="开放资料",tags=["测距残差","频谱分析","LAGEOS","LARES"])
+                for key in ("to_translate","status_zh"): row.pop(key,None)
+                accepted.append(row)
+                continue
+        if doi in {"10.5281/zenodo.24798909","10.5281/zenodo.25247054",
                    "10.1002/adma.75870","10.21203/rs.3.rs-11679004/v1","10.1186/s43020-026-00233-9","10.48620/103414"}:
             continue
         if row.get("channel")=="NASA NTRS" and row["url"].rsplit("/",1)[-1] in {
