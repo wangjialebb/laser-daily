@@ -1,11 +1,5 @@
 name: 独立网站发布
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/website.yml'
-      - 'scripts/website.py'
-      - 'scripts/website_check.py'
   workflow_run:
     workflows: ['空间激光研究日报']
     types: [completed]

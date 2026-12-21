@@ -63,7 +63,7 @@ def brief(records,day,stamp,quality):
     lines=["![空间激光研究日报 · 激光测距站示意图（AI 生成）](docs/observatory.jpg)","",f"**{day}**　{stamp}　{quality}","",
            "[新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)",""]
     url="https://nbviewer.org/urls/cdn.jsdelivr.net/gh/wangjialebb/laser-daily/applications.ipynb"
-    lines+=["[手机阅读 · 本期日报](https://nbviewer.org/github/wangjialebb/laser-daily/blob/HEAD/mobile/home.ipynb)",""]
+    lines+=["[打开空间激光研究日报网站](https://wangjialebb.w7s.io/laser-daily/)",""]
     if (ROOT/"app.txt").exists(): lines+=["[互动图册（部分网络可能受限）]("+(ROOT/"app.txt").read_text().strip()+")",""]
     if url: lines+=["[打开中文图文版]("+url+")",""]
     used=set()
@@ -125,11 +125,33 @@ def build(data,dt,preview=False):
     (ROOT/"docs"/"index.html").write_text(html,encoding="utf-8")
     (ROOT/"README.md").write_text(brief(records,day,stamp,quality),encoding="utf-8")
 
+# Chinese editorial copy for records previously indexed with literal machine translations.
+REVIEWED_TITLES={
+    "10.1080/15481603.2026.2772153": ["ICESat-2 测高结合淹没频率校正，重建潮滩地形变化","研究用物理约束处理 ICESat-2 测高数据，结合淹没频率校正重建潮滩地形，并用 SWOT 数据验证结果。"],
+    "10.3390/photonics13111000": ["从自由空间光链路观测反演海洋大气边界层的光波导参数","研究将物理约束引入深度学习，利用自由空间光链路的观测数据估计海上大气边界层的光波导参数。"],
+    "10.1364/oe.611590": ["星地单程激光授时与定位中的大气折射偏差自补偿","大气折射会同时影响光信号传播时间和定位结果。论文针对星地单程激光链路提出偏差自补偿方法，并通过仿真分析其效果。"],
+    "10.1088/1674-4527/aeb6ad": ["用马尔可夫决策过程优化空间碎片白天激光测距","研究将白天的空间碎片激光测距建模为序贯决策问题，讨论如何根据观测状态自适应调整测距策略。"],
+    "10.1364/jocn.600337": ["千公里光纤链路实现亚纳秒级时间传递稳定度","该研究通过 1000 公里光纤链路传递意大利国家时间基准 UTC(IT)，报告了亚纳秒级稳定度。"],
+    "10.5194/gstm2026-63": ["用卫星激光测距检验全球水文模型，评估时段延伸至上世纪 90 年代","报告采用卫星激光测距资料评估全球水文模型，将模型检验的时间范围延伸到 GRACE 任务开始之前。"],
+    "10.3390/electronics15204753": ["光频辅助的微波双向时差测量链路","研究将光频参考引入微波双向时差测量，面向高精度时间同步与钟性能评估。"],
+    "10.5194/gstm2026-53": ["用 GRACE-FO 星间激光测距检验格陵兰和南极质量变化产品","报告使用 GRACE-FO 星间激光测距仪观测，从时间和空间两个维度检验两大冰盖的质量变化产品。"],
+    "10.5194/gstm2026-81": ["面向未来多星对星座的小卫星激光测距仪","报告讨论如何让星间激光测距仪适配小卫星平台，以服务于未来由多对卫星组成的观测星座。"],
+    "10.1117/12.3113227": ["大气湍流下的直接探测时间同步方法与性能评估","研究分析大气湍流环境下直接探测式时间同步的性能，并介绍紧凑型收发设备的设计。"],
+    "10.1103/94kl-p7dd": ["不同星历下的激光测月残差如何影响等效原理检验","研究比较采用不同行星和月球星历得到的激光测月残差，考察星历选择对等效原理检验的影响。"],
+    "https://arxiv.org/abs/2610.01206": ["分离单光子激光雷达混合回波，重建前景和遮挡场景","这项预印本研究从混合回波中区分前景与被遮挡场景的信号，并用实测数据评估重建效果。"],
+}
+
 def review(data):
     # Keep the same editorial choices when an index returns a record again.
     accepted = []
     for row in data["items"]:
         doi = row.get("doi", "").lower()
+        polished=REVIEWED_TITLES.get(doi or row["url"])
+        if polished:
+            row['title'],row['summary']=polished
+            if doi=='10.3390/photonics13111000':
+                row['topic']='OPTICAL'
+            for key in ('to_translate','status_zh'): row.pop(key,None)
         if row.get("channel")=="DataCite":
             raw=row["original"].casefold()
             if raw.startswith(("temporal equivalence principle: lunar laser ranging","jvgphysicsprover:")):
