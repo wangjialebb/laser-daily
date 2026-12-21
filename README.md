@@ -4,7 +4,7 @@
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
-[手机阅读 · 本期日报](https://nbviewer.org/github/wangjialebb/laser-daily/blob/HEAD/mobile/home.ipynb)
+[打开空间激光研究日报网站](https://wangjialebb.w7s.io/laser-daily/)
 
 [互动图册（部分网络可能受限）](https://rawcdn.githack.com/wangjialebb/laser-daily/atlas-3/docs/index.html)
 
@@ -23,39 +23,45 @@
 
 ## 当日补录
 
-### [通过物理约束ICESat-2测高和沉积频率校正,经SWOT证实的潮平地形动态动态重建与演化机制](https://doi.org/10.1080/15481603.2026.2772153)
+### [ICESat-2 测高结合淹没频率校正，重建潮滩地形变化](https://doi.org/10.1080/15481603.2026.2772153)
 2026-12-10　·　激光雷达与测高　·　期刊论文　·　GIScience &amp; Remote Sensing
 
-### [从自由空间光链接测量中产生的海洋大气边界-激光光导杜立参数的深学习反转](https://doi.org/10.3390/photonics13111000)
-2026-10-23　·　激光时频传递　·　期刊论文　·　Photonics
+研究用物理约束处理 ICESat-2 测高数据，结合淹没频率校正重建潮滩地形，并用 SWOT 数据验证结果。
 
-修订后的限制减少了虚假的电线检测(参考种子从102个到57个),提高了分类的平衡准确性。
+### [从自由空间光链路观测反演海洋大气边界层的光波导参数](https://doi.org/10.3390/photonics13111000)
+2026-10-23　·　空间光通信与跟踪　·　期刊论文　·　Photonics
 
-### [卫星对地单程激光测距和定位中大气折射引起偏差的自补偿方法](https://doi.org/10.1364/oe.611590)
+研究将物理约束引入深度学习，利用自由空间光链路的观测数据估计海上大气边界层的光波导参数。
+
+### [星地单程激光授时与定位中的大气折射偏差自补偿](https://doi.org/10.1364/oe.611590)
 2026-10-22　·　激光时频传递　·　期刊论文　·　Optics Express
 
-根据精确的短距和实时测量大气数据进行的模拟表明,时间偏差可达到飞秒水平,而定位偏差可达到微米水平。
+大气折射会同时影响光信号传播时间和定位结果。论文针对星地单程激光链路提出偏差自补偿方法，并通过仿真分析其效果。
 
-### [根据Markov决定程序,对空间碎片日间激光测距的适应性控制战略进行研究](https://doi.org/10.1088/1674-4527/aeb6ad)
+### [用马尔可夫决策过程优化空间碎片白天激光测距](https://doi.org/10.1088/1674-4527/aeb6ad)
 2026-10-20　·　碎片激光测距　·　期刊论文　·　Research in Astronomy and Astrophysics
 
-电表望远镜技术:杂项 -- -- 天体测量
+研究将白天的空间碎片激光测距建模为序贯决策问题，讨论如何根据观测状态自适应调整测距策略。
 
-### [UTC(IT)可追踪性光导纤维链,以1000公里为亚nano二毫亚稳定度](https://doi.org/10.1364/jocn.600337)
+### [千公里光纤链路实现亚纳秒级时间传递稳定度](https://doi.org/10.1364/jocn.600337)
 2026-10-19　·　激光时频传递　·　期刊论文　·　Journal of Optical Communications and Networking
 
-### [GRACE之后:将全球水文模型基准与卫星激光测距对照,追溯到1990年代](https://doi.org/10.5194/gstm2026-63)
+该研究通过 1000 公里光纤链路传递意大利国家时间基准 UTC(IT)，报告了亚纳秒级稳定度。
+
+### [用卫星激光测距检验全球水文模型，评估时段延伸至上世纪 90 年代](https://doi.org/10.5194/gstm2026-63)
 2026-10-15　·　卫星激光测距　·　会议报告　·　GRACE/GRACE-FO Science Team Meeting 2026
 
-### [光频辅助微波双时时差异测量链接](https://doi.org/10.3390/electronics15204753)
+报告采用卫星激光测距资料评估全球水文模型，将模型检验的时间范围延伸到 GRACE 任务开始之前。
+
+### [光频辅助的微波双向时差测量链路](https://doi.org/10.3390/electronics15204753)
 2026-10-15　·　激光时频传递　·　期刊论文　·　Electronics
 
-高精度卫星-地面微波时频率比较连接对于时间同步和时钟性能评价至关重要。
+研究将光频参考引入微波双向时差测量，面向高精度时间同步与钟性能评估。
 
-### [卫星激光测距 · GRACE-FO、激光测距](https://doi.org/10.5194/gstm2026-53)
+### [用 GRACE-FO 星间激光测距检验格陵兰和南极质量变化产品](https://doi.org/10.5194/gstm2026-53)
 2026-10-14　·　卫星激光测距　·　会议报告　·　GRACE/GRACE-FO Science Team Meeting 2026
 
-LRI测距精度的提高使得对短波重力信号的视重重差异观测比KBR和一系列时间尺度上可能达到的敏感度大得多。
+报告使用 GRACE-FO 星间激光测距仪观测，从时间和空间两个维度检验两大冰盖的质量变化产品。
 
 ## 近期新闻
 
@@ -169,10 +175,10 @@ LRI测距精度的提高使得对短波重力信号的视重重差异观测比KB
 - 2026-10-21　[日本石冈站实测验证小型 Omni-SLR 计时系统](https://doi.org/10.1186/s40623-026-02560-2)
 - 2026-10-21　[ILRS 将 LARES-2 纳入测站坐标和地球定向参数日解与周解](https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2952/)
 - 2026-10-20　[意大利马泰拉双波长激光测距新站完成验收](https://www.asi.it/2026/10/una-nuova-stazione-laser-per-il-centro-spaziale-asi-di-matera/)
-- 2026-10-15　[GRACE之后:将全球水文模型基准与卫星激光测距对照,追溯到1990年代](https://doi.org/10.5194/gstm2026-63)
-- 2026-10-14　[卫星激光测距 · GRACE-FO、激光测距](https://doi.org/10.5194/gstm2026-53)
-- 2026-10-13　[争取为未来的多层公平安排制订一份小型和符合激光测距号标准小型的](https://doi.org/10.5194/gstm2026-81)
-- 2026-10-02　[卫星激光测距 · 地月空间、激光测月、残差](https://doi.org/10.1103/94kl-p7dd)
+- 2026-10-15　[用卫星激光测距检验全球水文模型，评估时段延伸至上世纪 90 年代](https://doi.org/10.5194/gstm2026-63)
+- 2026-10-14　[用 GRACE-FO 星间激光测距检验格陵兰和南极质量变化产品](https://doi.org/10.5194/gstm2026-53)
+- 2026-10-13　[面向未来多星对星座的小卫星激光测距仪](https://doi.org/10.5194/gstm2026-81)
+- 2026-10-02　[不同星历下的激光测月残差如何影响等效原理检验](https://doi.org/10.1103/94kl-p7dd)
 - 2026-09-17　[激光与无线电联合定轨改善 DRO-A 和天都一号轨道一致性](https://shao.cas.cn/2020Ver/xwdt/kyjz/202609/t20260917_8283944.html)
 - 2026-09-14　[扣除测站弹性形变，改进地球形心相对质心的周年运动估计](https://doi.org/10.1093/gji/ggag314)
 - 2026-09-03　[GPS III SV10 获准开展不受限的卫星激光跟踪](https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2947/)
@@ -230,7 +236,7 @@ LRI测距精度的提高使得对短波重力信号的视重重差异观测比KB
 - 2026-11-01　[紫金山天文台将光学测角与多站激光测距分步用于碎片定轨](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=77)
 - 2026-11-01　[韦策尔站试验先展宽再压缩激光脉冲，提高放大效率](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=86)
 - 2026-10-28　[多颗非合作目标进入同一视场时，如何安排激光逐一测距？](https://doi.org/10.3390/aerospace13110987)
-- 2026-10-20　[根据Markov决定程序,对空间碎片日间激光测距的适应性控制战略进行研究](https://doi.org/10.1088/1674-4527/aeb6ad)
+- 2026-10-20　[用马尔可夫决策过程优化空间碎片白天激光测距](https://doi.org/10.1088/1674-4527/aeb6ad)
 - 2026-10-08　[意大利航天局公布马泰拉碎片激光测距站建设监理安排](https://trasparenza.asi.it/page/106/details/8769/servizi-professionali-di-direzione-lavori-e-coordinamento-sicurezza-in-fase-diesecuzione-per-la-realizzazione-della-stazione-di-space-debris-laser-ranging-sdlr-pressola-base-nazionale-di-matera-centro-spaziale-g-colombo-istruttoria-n-1392026-cupf83c22002460005-cig-bc71cb322fpnrr-fc-attivit-finanziate-dal-pnrr-fc-in-attuazione-del-piano-operativo-del-subinvestimentom1c2i44-relativo-a-in-orbit-economy-sst-flyeye.html)
 - 2026-10-01　[用近实时测距数据修正碎片过站预报](https://doi.org/10.1016/j.asr.2026.07.110)
 - 2026-09-16　[欧盟征集碎片激光测距观测服务，用于更新轨道目录](https://www.avaruustilanne.fi/index.php/2026/09/16/eu-sst-hakee-laseretaisyysmittauskyvykkyytta-avaruusromun-seurantaan/)
@@ -263,13 +269,12 @@ LRI测距精度的提高使得对短波重力信号的视重重差异观测比KB
 - 2026-11-01　[上海天文台介绍月球近直线晕轨道激光时传载荷升级计划](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=93)
 - 2026-11-01　[波茨坦测站接入 266 km 光纤时频基准，支撑 ACES 激光授时](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=58)
 - 2026-11-01　[韦策尔测距系统为 ACES 星地钟差比对做了哪些改造？](https://bkg.bund.de/fileadmin/user_upload/01_BKG/02_BKG_Das_BKG/05_Veranstaltungen/ILRS2026/Abstracts.pdf#page=57)
-- 2026-10-23　[从自由空间光链接测量中产生的海洋大气边界-激光光导杜立参数的深学习反转](https://doi.org/10.3390/photonics13111000)
-- 2026-10-22　[卫星对地单程激光测距和定位中大气折射引起偏差的自补偿方法](https://doi.org/10.1364/oe.611590)
+- 2026-10-22　[星地单程激光授时与定位中的大气折射偏差自补偿](https://doi.org/10.1364/oe.611590)
 - 2026-10-22　[美国 R2P2 团队在高山与平原间比对两台镱光钟](https://www.colorado.edu/2026/10/22/quantum-technology-elevated)
 - 2026-10-22　[长春理工大学量化大气闪烁对 1 km 自由空间同步测距的影响](https://www.mdpi.com/2304-6732/13/11/992)
-- 2026-10-19　[UTC(IT)可追踪性光导纤维链,以1000公里为亚nano二毫亚稳定度](https://doi.org/10.1364/jocn.600337)
-- 2026-10-15　[光频辅助微波双时时差异测量链接](https://doi.org/10.3390/electronics15204753)
-- 2026-10-09　[大气湍流中直接探测时间同步方法和性能特征描述](https://doi.org/10.1117/12.3113227)
+- 2026-10-19　[千公里光纤链路实现亚纳秒级时间传递稳定度](https://doi.org/10.1364/jocn.600337)
+- 2026-10-15　[光频辅助的微波双向时差测量链路](https://doi.org/10.3390/electronics15204753)
+- 2026-10-09　[大气湍流下的直接探测时间同步方法与性能评估](https://doi.org/10.1117/12.3113227)
 - 2026-09-18　[双集成微腔光频梳在背靠背实验中实现 11 fs 时间偏差](https://www.mdpi.com/2079-9292/15/18/4265)
 - 2026-09-17　[DRO-A 单程激光链路实现地月空间 50 ps 时间传递](https://doi.org/10.1016/j.asr.2026.09.011)
 - 2026-09-11　[国家授时中心提出兼顾时频比对与高速通信的光学调制方案](https://ntsc.cas.cn/xwzx_/kyjz/202609/t20260911_8280718.html)
@@ -304,7 +309,7 @@ LRI测距精度的提高使得对短波重力信号的视重重差异观测比KB
 - 2026-12-13　[桂林理工大学用四处森林数据检验 ICESat-2 昼夜光子去噪](https://doi.org/10.3390/rs18244300)
 - 2026-12-11　[高分七号 02 星搭载多波束单光子测高试验模块入轨](https://www.sitp.cas.cn/xwzx/kydt/202612/t20261211_8324400.html)
 - 2026-12-11　[计算全息让单光子激光雷达同时测得距离和相位](https://doi.org/10.1364/optica.613716)
-- 2026-12-10　[通过物理约束ICESat-2测高和沉积频率校正,经SWOT证实的潮平地形动态动态重建与演化机制](https://doi.org/10.1080/15481603.2026.2772153)
+- 2026-12-10　[ICESat-2 测高结合淹没频率校正，重建潮滩地形变化](https://doi.org/10.1080/15481603.2026.2772153)
 - 2026-12-10　[低光子通量下，如何同时估计运动场景的深度和反射率？](https://doi.org/10.1364/oe.618976)
 - 2026-12-10　[安徽光机所等将模拟采样与光子计数集成到同一块激光雷达采集板](https://doi.org/10.1364/ao.619438)
 - 2026-12-10　[标定数据有限时，如何从散射光子重建三维图像？](https://doi.org/10.1364/ao.612624)
@@ -330,7 +335,7 @@ LRI测距精度的提高使得对短波重力信号的视重重差异观测比KB
 - 2026-10-13　[浙江团队用连续光源标定硅单光子探测器计数非线性](https://doi.org/10.3390/photonics13100958)
 - 2026-10-12　[云南天文台预告用反射层析激光雷达估计空间碎片尺度的报告](https://www.ynao.cas.cn/xwzx/xshd/202610/t20261012_8291720.html)
 - 2026-10-09　[连续扫描单光子激光雷达在约 3 km 外辨认建筑立面](https://doi.org/10.3390/photonics13100945)
-- 2026-10-01　[解决用于前景观察和隐藏场景重建的单光子激光雷达个返回](https://arxiv.org/abs/2610.01206)
+- 2026-10-01　[分离单光子激光雷达混合回波，重建前景和遮挡场景](https://arxiv.org/abs/2610.01206)
 - 2026-10-01　[EarthCARE 用激光雷达和云雷达分辨火山羽流的垂直分层](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/earthcare-s-view-of-volcanic-plume-boosts-air-safety)
 - 2026-09-29　[上海微系统所百通道超导单光子接收系统连续运行七天](https://sim.cas.cn/kybm2016/sklmic/kxyj/kyjz/202610/t20261010_8290765.html)
 - 2026-09-24　[空天院联合地形和地面回波校正 GEDI 光斑位置](https://www.aircas.cas.cn/dtxw/kydt/202609/t20260924_8286797.html)
@@ -363,6 +368,7 @@ LRI测距精度的提高使得对短波重力信号的视重重差异观测比KB
 - 2026-12-18　[伊萨尼亚测距站完成 2.5 Gbit/s 双向星地激光通信试验](https://www.esa.int/articles/about-us/directorates/operations/laser-links-esa-s-scylight-and-ops-join-forces-to-advance-space-communications)
 - 2026-12-03　[密云站在强湍流下完成 1 Tbps 激光通信地面试验](https://www.cas.cn/yx/202612/t20261203_5125596.shtml)
 - 2026-11-02　[希腊 ERMIS-3 立方星与地面光学站建立激光链路](https://www.esa.int/articles/cubesat-achieves-challenging-laser-link-to-ground)
+- 2026-10-23　[从自由空间光链路观测反演海洋大气边界层的光波导参数](https://doi.org/10.3390/photonics13111000)
 - 2026-07-13　[低轨激光通信研究将大气相干长度预报提前到 30 分钟](https://doi.org/10.1364/OE.589372)
 - 2026-07-13　[双星实测验证光强信息可改善超前指向角上的波前估计](https://doi.org/10.1364/OE.601796)
 - 2026-04-28　[Artemis II 绕月飞行期间通过激光链路交换 484 GB 数据](https://www.nasa.gov/missions/artemis/artemis-2/nasa-laser-terminal-enhances-views-during-artemis-ii-mission/)
