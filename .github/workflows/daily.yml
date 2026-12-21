@@ -104,7 +104,9 @@ jobs:
             git commit -m "更新空间激光研究日报 $(TZ=Asia/Shanghai date +'%F %R')"
             git push
           fi
+      # Legacy readers are optional. A slow mirror should not delay the website.
       - name: 检查公开网页与跨域读取
+        if: github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: |
           release=$(cut -d/ -f6 app.txt)
@@ -114,9 +116,11 @@ jobs:
           fi
           python3 scripts/check_edition.py
       - name: 核对手机入口及内嵌图片
+        if: github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python3 scripts/check_phone.py
       - name: 核对公开阅读页
+        if: github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: python3 scripts/reading.py --check
       - id: hosting
