@@ -1,0 +1,37 @@
+name: 独立网站发布
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/website.yml'
+      - 'scripts/website.py'
+      - 'scripts/website_check.py'
+  workflow_run:
+    workflows: ['空间激光研究日报']
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: laser-web-publish
+  cancel-in-progress: false
+jobs:
+  website:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.event != 'pull_request')
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: |
+            docs
+            scripts
+      - name: 发布独立网站
+        run: python3 scripts/website.py
+      - name: 核对手机首页及配图
+        run: python3 scripts/website_check.py
