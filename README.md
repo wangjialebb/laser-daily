@@ -1,6 +1,6 @@
 ![空间激光研究日报 · 激光测距站示意图（AI 生成）](docs/observatory.jpg)
 
-**2026-12-23**　11:23 北京时间　今日已检查 33/36 个来源
+**2026-12-24**　04:10 北京时间　今日已检查 31/36 个来源
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
@@ -12,49 +12,50 @@
 
 ## 当日发布
 
-### [空间光通信与跟踪 · 星地光链路、光学跟踪](https://doi.org/10.1515/joc-2026-0539)
-2026-12-23　·　空间光通信与跟踪　·　期刊论文　·　Journal of Optical Communications
-
-用于中继和超大型星座主干网的光学卫星间摘要连接必须载有成千上万公里的100千兆b/沙级通信,而每个链接的预算分贝都决定其到达。
+本期暂未收录当天发布的新闻、论文或实验项目进展。
 
 ## 最近一期观测报告
 
-### [CODE 导航卫星激光测距残差快报 · 第 29706 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29706/)
-2026-12-22　·　卫星激光测距　·　观测报告　·　欧洲激光测距数据中心 · 观测报告
+### [CODE 导航卫星激光测距残差快报 · 第 29709 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29709/)
+2026-12-23　·　卫星激光测距　·　观测报告　·　欧洲激光测距数据中心 · 观测报告
 
 欧洲定轨中心对照微波定轨结果，按站列出导航卫星激光测距残差的均值和标准差。
 
 ## 当日补录
 
-### [利用卫星激光测距号卫星改进多星石轨道和站点协调确定,同时进行全球-地方机械估算](https://doi.org/10.3390/aerospace0004708410)
-2026-12-22　·　卫星激光测距　·　期刊论文　·　Aerospace
+### [空间光通信与跟踪 · 星地光链路、光学跟踪、自由空间、GNSS](https://doi.org/10.1364/oe.619030)
+2026-12-23　·　空间光通信与跟踪　·　期刊论文　·　Optics Express
 
-由此得出的观测结果在数据量、空间分布和测量精确度方面日益多样化,这挑战依靠固定先验权重的传统处理办法。
+当全球导航卫星系统(GNSS)位置数据无法用于初始点时,获取自由空间个光学卫星(FSO)的空载数据具有挑战性。
 
-### [单光子根据物理前科通过雾成像](https://doi.org/10.1364/oe.622514)
-2026-12-22　·　激光雷达与测高　·　期刊论文　·　Optics Express
+### [演示多普勒-分班压制到单光子在光频传播协助下移动量子节点之间的干扰](https://doi.org/10.1364/oe.615212)
+2026-12-23　·　激光时频传递　·　期刊论文　·　Optics Express
 
-### [四个一致性扩展标准法律的四大统一性扩展,将单一物流流程上的三个组合体减少为三个组合体:牛顿在月球激光范围内的连接运行的布兰斯-迪克型,吸引和稳定固定,没有固定费率,正常的域墙与正常的一样流动,正失效](https://doi.org/10.5281/zenodo.23629666)
-2026-12-22　·　卫星激光测距　·　预印本　·　DataCite
+在这项工作中,我们实验性地证明光频传播(OFD)能够减少模拟多普勒在长长纤维链路上移动所引发的阶段性颤动,从而有可能增加交织物生成的可使用值周期。
 
-### [卫星激光测距 · 地月空间、星地钟差、激光测月](https://doi.org/10.5281/zenodo.25517387)
-2026-12-22　·　卫星激光测距　·　预印本　·　DataCite
+### [大气湍流以下低地轨道和中地轨道卫星光下链式光学下线模型,并有量子状态摄影学使用案例](https://doi.org/10.1103/z9rv-yl1w)
+2026-08-03　·　空间光通信与跟踪　·　期刊论文　·　Physical Review A
 
-### [卫星激光测距 · 地月空间、星地钟差、激光测月](https://doi.org/10.5281/zenodo.25522240)
-2026-12-22　·　卫星激光测距　·　预印本　·　DataCite
+### [中性原子中中中性原子的中性光电讯带内壳壳式弹道轨道时钟转换](https://doi.org/10.1063/5.0301129)
+2026-07-31　·　激光时频传递　·　期刊论文　·　Applied Physics Reviews
 
-### [卫星激光测距 · 地月空间、星地钟差、激光测月](https://doi.org/10.5281/zenodo.25517388)
-2026-12-22　·　卫星激光测距　·　预印本　·　DataCite
+我们的工作为实现更精确的光学原子频率标准铺平了道路,使直接接入电信波段的内壳转换成为中壳。
 
-### [利用海底电信电缆建立全球光钟基础科学网络](https://arxiv.org/abs/2612.33306)
-2026-12-20　·　激光时频传递　·　预印本　·　arXiv
+### [Lorentz 本地操作LAGEOS和LAGEOSII卫星中的激光跟踪](https://doi.org/10.1103/v88p-965w)
+2026-07-27　·　卫星激光测距　·　期刊论文　·　Physical Review Letters
 
-要充分发挥其潜力,就必须在卫星连接能力以外的精确度上进行洲际比较。
+我们通过在LAGEOS和LAGEOS号卫星的轨道上寻找这一签字,对Lorentz本地的惯性进行新的测试。
 
-### [利用月球和卫星激光测距号卫星进行二进制合并参数重建](https://arxiv.org/abs/2608.28753)
-2026-08-28　·　卫星激光测距　·　预印本　·　arXiv
+### [LAGEOS号卫星对Lorentz本地自变试验](https://doi.org/10.1103/hj6p-bfyr)
+2026-07-27　·　卫星激光测距　·　期刊论文　·　Physical Review D
 
-地球月球和地球卫星测距的精确跟踪为探测来自喷气中大规模黑洞二进制系统的引力波提供了一个新的低频途径,是对天基干涉仪的补充。
+从实验的角度来看,重要的是要更精确地和在所有情况下测试当地的Lorentz的不作为,而不论可能违反的理论动机如何。
+
+### [适应性顺序Kalman过滤器,与时间相关GNSS噪音模型,用于GNSS/IMU/激光雷达城市环境综合导航](https://doi.org/10.1088/1361-6501/ae8617)
+2026-07-24　·　激光雷达与测高　·　期刊论文　·　Measurement Science and Technology
+
+### [以动态演示三空航天器激光测距干涉仪进行天基引力波探测](https://doi.org/10.1103/7snx-wtly)
+2026-07-23　·　卫星激光测距　·　期刊论文　·　Physical Review Applied
 
 ## 近期新闻
 
@@ -75,18 +76,18 @@
 
 ## 近期论文
 
-### [通过替代二元光子检测改善单光子激光雷达性能](https://doi.org/10.1364/oe.620067)
-2026-12-20　·　激光雷达与测高　·　期刊论文　·　Optics Express
+### [空间光通信与跟踪 · 星地光链路、光学跟踪](https://doi.org/10.1515/joc-2026-0539)
+2026-12-23　·　空间光通信与跟踪　·　期刊论文　·　Journal of Optical Communications
 
-### [地心运动根据采用最佳序列估计法对全球定位系统阵列进行观测的估计](https://arxiv.org/abs/2612.30396)
-2026-12-18　·　卫星激光测距　·　预印本　·　arXiv
+用于中继和超大型星座主干网的光学卫星间摘要连接必须载有成千上万公里的100千兆b/沙级通信,而每个链接的预算分贝都决定其到达。
 
-这些结果表明,利用OSE产生的全球定位系统-GCM为监测全球地心运动提供了稳定、长期的解决办法。
+### [利用卫星激光测距号卫星改进多星石轨道和站点协调确定,同时进行全球-地方机械估算](https://doi.org/10.3390/aerospace0004708410)
+2026-12-22　·　卫星激光测距　·　期刊论文　·　Aerospace
 
-### [EarthCARE 激光雷达如何检验气溶胶预报？](https://doi.org/10.5194/egusphere-2026-7813)
-2026-12-17　·　激光雷达与测高　·　预印本　·　Copernicus GmbH
+由此得出的观测结果在数据量、空间分布和测量精确度方面日益多样化,这挑战依靠固定先验权重的传统处理办法。
 
-团队将 ATLID 的气溶胶光学厚度产品与 AERONET 日、月观测对照，检验时段为 2024 年 12 月至 2025 年 11 月。研究还用加拿大野火等案例评估 CAMS 的近实时预报。
+### [单光子根据物理前科通过雾成像](https://doi.org/10.1364/oe.622514)
+2026-12-22　·　激光雷达与测高　·　期刊论文　·　Optics Express
 
 ## 近期实验进展
 
@@ -189,8 +190,12 @@
 - 2026-08-07　[激光检核显示，低轨卫星双差组网从三颗扩至八颗后定位精度提高](https://doi.org/10.1007/s00190-026-02059-4)
 - 2026-08-01　[用阿帕奇点与韦策尔两站数据定位月面 NGLR-1，天琴站独立检核](https://doi.org/10.1016/j.measurement.2026.122094)
 - 2026-07-29　[北斗三号联合定轨使三维轨道日界不连续量降低 7%](https://doi.org/10.1016/j.asr.2026.07.104)
+- 2026-07-27　[Lorentz 本地操作LAGEOS和LAGEOSII卫星中的激光跟踪](https://doi.org/10.1103/v88p-965w)
+- 2026-07-27　[LAGEOS号卫星对Lorentz本地自变试验](https://doi.org/10.1103/hj6p-bfyr)
 - 2026-07-24　[NanoFF 双星近距编队期间，柏林工大请求继续激光跟踪 A 星](https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2939/)
+- 2026-07-23　[以动态演示三空航天器激光测距干涉仪进行天基引力波探测](https://doi.org/10.1103/7snx-wtly)
 - 2026-07-21　[同济大学等融合激光测距和重力卫星数据，重建连续 32 年月重力场](https://doi.org/10.5194/essd-18-5167-2026)
+- 2026-07-20　[GUEST: 卫星跟踪引力宇宙探索。](https://arxiv.org/abs/2607.18390)
 - 2026-07-09　[NASA 发射 GRITSS 立方星，拟验证三种空间大地测量技术的在轨联测](https://www.nasa.gov/blogs/smallsatellites/2026/07/09/nasa-small-satellite-could-make-global-positioning-more-precise/)
 - 2026-07-08　[LARES-2 联合观测将地球参考系拖曳效应的测量不确定度降至千分之一量级](https://www.nature.com/articles/s41586-026-10715-0)
 - 2026-06-23　[武汉大学把风场影响纳入激光测距对流层改正，缩小参考架尺度差异](https://doi.org/10.1007/s00190-026-02076-3)
@@ -248,6 +253,8 @@
 - 2026-08-15　[双站同步激光测距可反演带角反射器失效卫星的自转轴与周期](https://doi.org/10.1016/j.asr.2026.06.038)
 - 2026-07-27　[西安光机所用单光子回波联合估计碎片距离与速度](https://doi.org/10.3390/electronics15153302)
 - 2026-07-20　[云南团队利用回波轨迹与光子密度自动筛选碎片测距信号](https://www.mdpi.com/2072-4292/18/14/2410)
+- 2026-07-14　[空间碎片激光测距 · 精密定轨、单光子](https://doi.org/10.1364/opticaopen.32974454)
+- 2026-07-10　[激光测距回声特性的多维研究,空间碎片探测性能](https://doi.org/10.1117/12.3117023)
 - 2026-06-30　[云南团队从激光测距背景光中提取碎片状态信息](https://www.cas.cn/xzfc/202606/t20260630_5113993.shtml)
 - 2026-05-07　[云南天文台模拟碎片轨道误差传播，辅助设置距离门和指向搜索范围](https://www.sciengine.com/ATI/doi/10.3724/ati2026018)
 - 2026-04-25　[云南天文台总结分布式碎片激光测距与快速定轨进展](https://kmb.cas.cn/yxdt/202604/t20260426_8191476.html)
@@ -260,6 +267,7 @@
 
 <details><summary>激光时频传递</summary>
 
+- 2026-12-23　[演示多普勒-分班压制到单光子在光频传播协助下移动量子节点之间的干扰](https://doi.org/10.1364/oe.615212)
 - 2026-12-20　[利用海底电信电缆建立全球光钟基础科学网络](https://arxiv.org/abs/2612.33306)
 - 2026-12-16　[日本团队用两对锶光钟追踪半日潮引起的重力位变化](https://arxiv.org/abs/2612.26534)
 - 2026-12-15　[欧空局启动 OpSTAR 光学授时与测距在轨验证任务采购](https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/esa-s-navigation-and-connectivity-programmes-one-year-after-the-ministerial-council)
@@ -287,6 +295,7 @@
 - 2026-09-11　[国家授时中心提出兼顾时频比对与高速通信的光学调制方案](https://ntsc.cas.cn/xwzx_/kyjz/202609/t20260911_8280718.html)
 - 2026-09-08　[上海天文台披露梦天舱激光时频载荷设计与回波识别方法](https://shao.cas.cn/2020Ver/xwdt/kyjz/202609/t20260908_8279613.html)
 - 2026-09-06　[韦策尔站首次成功让 ACES 星载探测器记录地面激光脉冲](https://bkg.bund.de/mediacenter/magazin/nicht-nur-text-kontext-1-1-1)
+- 2026-07-31　[中性原子中中中性原子的中性光电讯带内壳壳式弹道轨道时钟转换](https://doi.org/10.1063/5.0301129)
 - 2026-07-16　[中国空间站梦天舱实现皮秒级星地激光时间传递](https://doi.org/10.1007/s00190-026-02095-0)
 - 2026-07-15　[中国空间站激光链路引力红移检验的理论精度评估](https://doi.org/10.1140/epjc/s10052-026-15885-9)
 - 2026-07-06　[欧空局公布 OpSTAR 双星双站激光授时与测距方案](https://www.esa.int/ro/articles/introducing-opstar)
@@ -353,6 +362,7 @@
 - 2026-09-04　[哈尔滨工业大学按距离随时间的变化轨迹累积弱回波](https://doi.org/10.3390/rs18173007)
 - 2026-08-18　[东海观测塔激光雷达以秒级分辨率记录台风垂直风场](https://news.ouc.edu.cn/2026/0818/c555a122543/page.htm)
 - 2026-08-13　[CALIOP 实测揭示太阳背景对 532 nm 偏振标定的影响](https://doi.org/10.5194/amt-19-5325-2026)
+- 2026-07-24　[适应性顺序Kalman过滤器,与时间相关GNSS噪音模型,用于GNSS/IMU/激光雷达城市环境综合导航](https://doi.org/10.1088/1361-6501/ae8617)
 - 2026-07-03　[中国中南部 18 个站点检验 ICESat-2 地面高程产品](https://doi.org/10.3390/rs18132160)
 - 2026-07-02　[欧空局授权启动 Aeolus-2 星载多普勒测风激光雷达研制](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/authorisation-paves-the-way-for-aeolus-2-wind-mission)
 - 2026-07-01　[空间站 GEDI 全波形激光雷达发布第 3 版数据产品](https://forum.earthdata.nasa.gov/viewtopic.php?t=8026)
@@ -374,6 +384,7 @@
 
 <details><summary>空间光通信与跟踪</summary>
 
+- 2026-12-23　[空间光通信与跟踪 · 星地光链路、光学跟踪、自由空间、GNSS](https://doi.org/10.1364/oe.619030)
 - 2026-12-23　[空间光通信与跟踪 · 星地光链路、光学跟踪](https://doi.org/10.1515/joc-2026-0539)
 - 2026-12-18　[伊萨尼亚测距站完成 2.5 Gbit/s 双向星地激光通信试验](https://www.esa.int/articles/about-us/directorates/operations/laser-links-esa-s-scylight-and-ops-join-forces-to-advance-space-communications)
 - 2026-12-03　[密云站在强湍流下完成 1 Tbps 激光通信地面试验](https://www.cas.cn/yx/202612/t20261203_5125596.shtml)
@@ -382,6 +393,7 @@
 - 2026-09-17　[空间激光通信和研究避免最佳观测点研究中模拟日出事故的分析](https://doi.org/10.1364/ao.611801)
 - 2026-08-24　[空间光通信与跟踪 · 星地光链路、光学跟踪、激光通信](https://doi.org/10.3390/aerospace13090755)
 - 2026-08-05　[地球静止卫星光学进食器与物理、链接和网络图层扰动减缓连接的能力](https://doi.org/10.1364/opticaopen.33155951.v1)
+- 2026-08-03　[大气湍流以下低地轨道和中地轨道卫星光下链式光学下线模型,并有量子状态摄影学使用案例](https://doi.org/10.1103/z9rv-yl1w)
 - 2026-07-13　[低轨激光通信研究将大气相干长度预报提前到 30 分钟](https://doi.org/10.1364/OE.589372)
 - 2026-07-13　[双星实测验证光强信息可改善超前指向角上的波前估计](https://doi.org/10.1364/OE.601796)
 - 2026-04-28　[Artemis II 绕月飞行期间通过激光链路交换 484 GB 数据](https://www.nasa.gov/missions/artemis/artemis-2/nasa-laser-terminal-enhances-views-during-artemis-ii-mission/)
@@ -411,6 +423,9 @@
 
 <details><summary>例行观测报告</summary>
 
+- 2026-12-23　[CODE 导航卫星激光测距残差快报 · 第 29709 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29709/)
+- 2026-12-23　[ILRS 测距偏差联合报告 · 第 29708 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29708/)
+- 2026-12-23　[一桥大学测距与时间偏差报告 · 第 29707 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29707/)
 - 2026-12-22　[CODE 导航卫星激光测距残差快报 · 第 29706 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29706/)
 - 2026-12-21　[CODE 导航卫星激光测距残差快报 · 第 29705 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29705/)
 - 2026-12-21　[上海天文台 LAGEOS-2 残差报告 · 第 29704 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29704/)
