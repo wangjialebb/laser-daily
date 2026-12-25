@@ -1,6 +1,6 @@
 ![空间激光研究日报 · 激光测距站示意图（AI 生成）](docs/observatory.jpg)
 
-**2026-12-25**　04:13 北京时间　今日已检查 32/36 个来源
+**2026-12-25**　11:12 北京时间　今日已检查 33/36 个来源
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
@@ -14,12 +14,17 @@
 
 本期暂未收录当天发布的新闻、论文或实验项目进展。
 
-## 最近一期观测报告
+## 当日观测报告
 
-### [CODE 导航卫星激光测距残差快报 · 第 29710 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29710/)
-2026-12-24　·　卫星激光测距　·　观测报告　·　欧洲激光测距数据中心 · 观测报告
+### [上海天文台 LAGEOS-2 残差报告 · 第 29712 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29712/)
+2026-12-25　·　卫星激光测距　·　观测报告　·　欧洲激光测距数据中心 · 观测报告
 
-欧洲定轨中心对照微波定轨结果，按站列出导航卫星激光测距残差的均值和标准差。
+上海天文台汇总 LAGEOS-2 卫星的激光测距残差及各观测弧段的统计结果。
+
+### [上海天文台 LAGEOS-1 残差报告 · 第 29711 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29711/)
+2026-12-25　·　卫星激光测距　·　观测报告　·　欧洲激光测距数据中心 · 观测报告
+
+上海天文台汇总 LAGEOS-1 卫星的激光测距残差及各观测弧段的统计结果。
 
 ## 当日补录
 
@@ -417,6 +422,8 @@
 
 <details><summary>例行观测报告</summary>
 
+- 2026-12-25　[上海天文台 LAGEOS-2 残差报告 · 第 29712 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29712/)
+- 2026-12-25　[上海天文台 LAGEOS-1 残差报告 · 第 29711 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29711/)
 - 2026-12-24　[CODE 导航卫星激光测距残差快报 · 第 29710 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29710/)
 - 2026-12-23　[CODE 导航卫星激光测距残差快报 · 第 29709 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29709/)
 - 2026-12-23　[ILRS 测距偏差联合报告 · 第 29708 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29708/)
