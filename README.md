@@ -1,6 +1,6 @@
 ![空间激光研究日报 · 激光测距站示意图（AI 生成）](docs/observatory.jpg)
 
-**2026-12-26**　11:07 北京时间　今日已检查 32/36 个来源
+**2026-12-27**　03:05 北京时间　今日已检查 33/36 个来源
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
@@ -16,41 +16,48 @@
 
 ## 最近一期观测报告
 
-### [CODE 导航卫星激光测距残差快报 · 第 29713 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29713/)
-2026-12-25　·　卫星激光测距　·　观测报告　·　欧洲激光测距数据中心 · 观测报告
+### [CODE 导航卫星激光测距残差快报 · 第 29714 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29714/)
+2026-12-26　·　卫星激光测距　·　观测报告　·　欧洲激光测距数据中心 · 观测报告
 
 欧洲定轨中心对照微波定轨结果，按站列出导航卫星激光测距残差的均值和标准差。
 
 ## 当日补录
 
-### [结合长程激光测距与电磁测量和通信,通过混合移动实现激光雷达](https://doi.org/10.1109/jlt.2026.3674498)
-2026-06-01　·　激光雷达与测高　·　期刊论文　·　Journal of Lightwave Technology
+### [“从卫星激光测高和立声摄影测量,2000-2026的海洋解决全球冰川数量变化”的分析脚本](https://doi.org/10.5281/zenodo.25636199)
+2026-12-25　·　激光雷达与测高　·　软件发布　·　DataCite
 
-### [激光通信号卫星受到多机动机动灵活天线干扰的微振动行为](https://doi.org/10.1088/1742-6596/3256/1/012010)
-2026-06-01　·　激光时频传递　·　期刊论文　·　Journal of Physics: Conference Series
+每一个数字、表格和数字背后的脚本和日志
 
-激光通信号卫星要求使用超常的点点精确度,但机载旋转装置的微振动干扰严重地降低了调整稳定性和可靠性。
+### [光子计数探测卫星对地球的自由空间光下下行链路:光子限制条件下的分析框架](https://doi.org/10.3390/photonics13111078)
+2026-11-13　·　空间光通信与跟踪　·　期刊论文　·　Photonics
 
-### [地球图像轴从50-yr SLR数据和极地运动的](https://doi.org/10.1093/gji/ggag206)
-2026-05-30　·　卫星激光测距　·　期刊论文　·　Geophysical Journal International
+自由空间光学通信提供高数据率和固有安全,但在使用常规直接探测接收器时,低信号和高损失环境中的性能严重退化。
 
-地球的图轴是变形(表面)地球的最大惯性轴,以C21和S21级的一、一、二等地位系数为说明。
+### [D2ToF: 轻量度单光子激光雷达波形的超分辨率深度超分辨率单粒分集](https://arxiv.org/abs/2611.18243)
+2026-11-13　·　激光雷达与测高　·　预印本　·　arXiv
 
-### [自由空间号光学卫星下行链路无云光线评估全天象框架](https://doi.org/10.3390/photonics13060515)
-2026-05-25　·　空间光通信与跟踪　·　期刊论文　·　Photonics
+### [地球静止卫星光学支线连接与光学、编码和网络级扰动减缓的同步卫星光学支线连接能力](https://doi.org/10.1364/jocn.606258)
+2026-11-12　·　空间光通信与跟踪　·　期刊论文　·　Journal of Optical Communications and Networking
 
-我们为光学地面站提供了一个综合的全天空成像框架,将地面地面观测站的地面观测转换成在预测卫星连接上提供定向和周期性无云视线决定支持。
+我们证明,联合优化物理、联系和网络层,能够通过大气光学动荡,大大提高地面卫星和地球静止卫星之间光链路号双向卫星的能力和/或可用性。
 
-### [卫星激光测距 · 激光跟踪](https://doi.org/10.1109/fasta70174.2026.11548768)
-2026-05-22　·　卫星激光测距　·　会议报告　·　2026 5th Conference on Fully Actuated System Theory and Applications (FASTA)
+### [关于空间钟式-模拟激光通信终端点特征的研究](https://doi.org/10.1117/12.3123082)
+2026-11-06　·　空间光通信与跟踪　·　会议报告　·　Twenty-First National Conference on Laser Technology and Optoelectronics
 
-### [死时受训练事件探测基本轨迹和高效估计,应用至单光子激光雷达](https://arxiv.org/abs/2605.23210)
-2026-05-22　·　激光雷达与测高　·　预印本　·　arXiv
+与潜望镜型终端不同,钟摆-光场终端通过在两个正轴周围旋转一面的单平面镜子,达到射线指向。
 
-我们开发了一种无症状统计理论,用于从非i.d.d.定期二元事件检测过程中估算参数,这一过程必须经过不可分断的死时和加热,我们称之为“死亡时间事件探测”(DED)过程。
+### [ALIG: 立方Sat 自由空间光学间星际链接976纳米信标和1550纳米数据激光器的实验室特性](https://doi.org/10.1109/menacomm69507.2026.11532830)
+2026-05-12　·　空间光通信与跟踪　·　会议报告　·　2026 6th Middle East and North Africa Communications Conference (MENACOMM)
 
-### [Gaofen-7号卫星激光测高数据在大规模绘图应用中的精确性和适用性分析](https://doi.org/10.1117/12.3113585)
-2026-05-19　·　激光雷达与测高　·　会议报告　·　International Conference on Remote Sensing, Surveying, and Mapping (RSSM 2026)
+### [通过大气雷追踪技术,在卫星激光测距中完善了对流层延迟模型模型](https://doi.org/10.1029/2025jb032527)
+2026-05-05　·　卫星激光测距　·　期刊论文　·　Journal of Geophysical Research: Solid Earth
+
+根据几何光学学原则对射线追踪进行了广泛研究,在全球卫星导航系统(GNSS)和很长基线干涉测量(VLBI)中进行了广泛研究,结果表明,在对流层延迟估计值中,射线追踪的精确度更高。
+
+### [利用光载卫星导航信号,对分布式相相联的分布式相级同步网络进行时间频率同步同步](https://doi.org/10.1364/oe.587131)
+2026-05-05　·　激光时频传递　·　期刊论文　·　Optics Express
+
+使用假随机噪音编码阶段协助承运人阶段,从而实现高度精确时间-频率同步,从而计算和同步分布式一致接收网络中两个节点之间的时间差异。
 
 ## 近期新闻
 
@@ -201,10 +208,12 @@
 - 2026-05-22　[卫星激光测距 · 激光跟踪](https://doi.org/10.1109/fasta70174.2026.11548768)
 - 2026-05-15　[太极计划完成全功能星间激光干涉仪光学平台地面测试](https://www.imech.cas.cn/research/kyjz/202605/t20260515_8202644.html)
 - 2026-05-06　[长春站更换皮秒激光器，首日单次测距精度约 10 mm](https://www.cho.cas.cn/dtxw/kydt_01/202605/t20260506_8195883.html)
+- 2026-05-05　[通过大气雷追踪技术,在卫星激光测距中完善了对流层延迟模型模型](https://doi.org/10.1029/2025jb032527)
 - 2026-05-05　[偏心轨道大地测量卫星能否改进低阶重力场解算？](https://doi.org/10.1007/s00190-026-02053-w)
 - 2026-05-04　[LAGEOS-1 在轨五十年，激光回波记录地球的长期变化](https://www.nasa.gov/missions/lageos/lageos-an-earth-science-mission-built-for-enduring-precision/)
 - 2026-04-29　[柏林工大开放 TechnoSat 和 TUBIN 的反射器参数与姿态遥测](https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2926/)
 - 2026-04-29　[德国团队初估 GPS III 激光反射器阵列偏移，测距残差约 4 cm](https://edc.dgfi.tum.de/en/mailing-lists/slr-mail/no2925/)
+- 2026-04-28　[希望-2 Pina微型卫星激光反射器设计和激光测距分析](https://doi.org/10.1364/optcon.585465)
 - 2026-04-20　[中国空间站舱外双光梳载荷以 1 kHz 频率测距，精度达 13 μm](https://www.nature.com/articles/s41377-026-02283-9)
 - 2026-04-16　[河南理工大学开建 60 cm 可移动方舱卫星激光测距站](https://chxy.hpu.edu.cn/info/1055/7297.htm)
 - 2026-04-15　[长安大学用激光测距检核三颗低轨卫星近实时轨道](https://castjournals.cast.org.cn/joweb/ddcl/CN/1322567028251148575)
@@ -304,6 +313,7 @@
 - 2026-06-02　[改进卡尔曼滤波降低双向自由空间激光同步抖动](https://www.mdpi.com/1424-8220/26/11/3524)
 - 2026-06-01　[激光通信号卫星受到多机动机动灵活天线干扰的微振动行为](https://doi.org/10.1088/1742-6596/3256/1/012010)
 - 2026-05-12　[ACES 如何组合单程与往返激光观测求解星地钟差](https://doi.org/10.1007/1345_2026_330)
+- 2026-05-05　[利用光载卫星导航信号,对分布式相相联的分布式相级同步网络进行时间频率同步同步](https://doi.org/10.1364/oe.587131)
 - 2026-05-02　[北京邮电大学用自适应功率控制抑制自由空间光频传递中的光强起伏](https://doi.org/10.1364/CLEO_AT.2026.JW1.178)
 - 2026-03-25　[德国 DLR 验证下一代导航卫星同步测距与时间传递方案](https://doi.org/10.1007/s10291-026-02064-2)
 - 2026-03-15　[武汉大学等团队用 33 个模拟过站弧段评估 ACES 引力红移检验](https://www.mdpi.com/2218-1997/12/3/82)
@@ -316,6 +326,7 @@
 
 <details><summary>激光雷达与测高</summary>
 
+- 2026-12-25　[“从卫星激光测高和立声摄影测量,2000-2026的海洋解决全球冰川数量变化”的分析脚本](https://doi.org/10.5281/zenodo.25636199)
 - 2026-12-24　[评价ECALOT期间EarthCARE产品产生的云基高度检索](https://doi.org/10.5194/egusphere-2026-7895)
 - 2026-12-22　[单光子根据物理前科通过雾成像](https://doi.org/10.1364/oe.622514)
 - 2026-12-20　[通过替代二元光子检测改善单光子激光雷达性能](https://doi.org/10.1364/oe.620067)
@@ -343,6 +354,7 @@
 - 2026-11-30　[星载光子计数激光雷达结合空间与光谱信息反演水深](https://doi.org/10.1364/oe.611859)
 - 2026-11-25　[用船载单光子激光雷达约束海南近岸海色反演](https://doi.org/10.3390/rs18234048)
 - 2026-11-24　[1.55 μm 单光子差分吸收激光雷达开展 12 小时水汽观测](https://doi.org/10.1364/oe.621031)
+- 2026-11-13　[D2ToF: 轻量度单光子激光雷达波形的超分辨率深度超分辨率单粒分集](https://arxiv.org/abs/2611.18243)
 - 2026-11-12　[ICESat-2 近岸测深第 3 版更新光子分类和粗差检测](https://nsidc.org/data/user-resources/data-announcements/new-version-release-atlasicesat-2-l3a-along-track-coastal-and-nearshore-bathymetry-version-3)
 - 2026-11-12　[米兰理工大学实测 32 通道单光子计时模块](https://doi.org/10.3390/s26227147)
 - 2026-11-11　[高光子通量下，如何加快单光子测距直方图校正？](https://doi.org/10.3390/photonics13111067)
@@ -392,6 +404,9 @@
 - 2026-12-23　[接收的有限功率,指示对112千兆b/秒DSP协助的DP-QPSK光学卫星间连接的可容忍度](https://doi.org/10.1515/joc-2026-0539)
 - 2026-12-18　[伊萨尼亚测距站完成 2.5 Gbit/s 双向星地激光通信试验](https://www.esa.int/articles/about-us/directorates/operations/laser-links-esa-s-scylight-and-ops-join-forces-to-advance-space-communications)
 - 2026-12-03　[密云站在强湍流下完成 1 Tbps 激光通信地面试验](https://www.cas.cn/yx/202612/t20261203_5125596.shtml)
+- 2026-11-13　[光子计数探测卫星对地球的自由空间光下下行链路:光子限制条件下的分析框架](https://doi.org/10.3390/photonics13111078)
+- 2026-11-12　[地球静止卫星光学支线连接与光学、编码和网络级扰动减缓的同步卫星光学支线连接能力](https://doi.org/10.1364/jocn.606258)
+- 2026-11-06　[关于空间钟式-模拟激光通信终端点特征的研究](https://doi.org/10.1117/12.3123082)
 - 2026-11-02　[希腊 ERMIS-3 立方星与地面光学站建立激光链路](https://www.esa.int/articles/cubesat-achieves-challenging-laser-link-to-ground)
 - 2026-10-23　[从自由空间光链路观测反演海洋大气边界层的光波导参数](https://doi.org/10.3390/photonics13111000)
 - 2026-09-17　[空间激光通信和研究避免最佳观测点研究中模拟日出事故的分析](https://doi.org/10.1364/ao.611801)
@@ -401,7 +416,9 @@
 - 2026-07-13　[低轨激光通信研究将大气相干长度预报提前到 30 分钟](https://doi.org/10.1364/OE.589372)
 - 2026-07-13　[双星实测验证光强信息可改善超前指向角上的波前估计](https://doi.org/10.1364/OE.601796)
 - 2026-05-25　[自由空间号光学卫星下行链路无云光线评估全天象框架](https://doi.org/10.3390/photonics13060515)
+- 2026-05-12　[ALIG: 立方Sat 自由空间光学间星际链接976纳米信标和1550纳米数据激光器的实验室特性](https://doi.org/10.1109/menacomm69507.2026.11532830)
 - 2026-04-28　[Artemis II 绕月飞行期间通过激光链路交换 484 GB 数据](https://www.nasa.gov/missions/artemis/artemis-2/nasa-laser-terminal-enhances-views-during-artemis-ii-mission/)
+- 2026-04-26　[审查自由空间个光信道模型的结构:物理含义、假设和大气条件](https://doi.org/10.3390/photonics13050425)
 - 2026-04-20　[单台波前传感器提取卫星下行视线上的湍流和风场剖面](https://doi.org/10.1364/OE.584339)
 - 2026-04-15　[欧洲空间局启动 HydRON 光通信网络的多载荷在轨验证阶段](https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/secure-connectivity/artes/optical-and-quantum-communications-scylight/esa-begins-next-phase-of-fibre-in-the-sky-optical-communications-project-with-canada)
 - 2026-03-10　[智利圣地亚哥激光通信地面站通过验收](https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Ground_station_in_Chile_ready_to_connect_to_space_via_laser)
@@ -428,6 +445,7 @@
 
 <details><summary>例行观测报告</summary>
 
+- 2026-12-26　[CODE 导航卫星激光测距残差快报 · 第 29714 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29714/)
 - 2026-12-25　[CODE 导航卫星激光测距残差快报 · 第 29713 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29713/)
 - 2026-12-25　[上海天文台 LAGEOS-2 残差报告 · 第 29712 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29712/)
 - 2026-12-25　[上海天文台 LAGEOS-1 残差报告 · 第 29711 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29711/)
