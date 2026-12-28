@@ -1,6 +1,6 @@
 ![空间激光研究日报 · 激光测距站示意图（AI 生成）](docs/observatory.jpg)
 
-**2026-12-28**　10:54 北京时间　今日已检查 33/36 个来源
+**2026-12-29**　07:56 北京时间　今日已检查 33/36 个来源
 
 [新闻](#近期新闻)　 [论文](#近期论文)　 [实验](#近期实验进展)　 [项目](#近期项目进展)　 [索引](#近一年索引)
 
@@ -12,49 +12,52 @@
 
 ## 当日发布
 
-### [月球南边登陆-地形重建的现场可行性:LOLA 激光测高和LROC 源自Shane的形状模型比较评价](https://doi.org/10.5281/zenodo.25702190)
-2026-12-28　·　激光雷达与测高　·　预印本　·　DataCite
-
-精密月球大地测量:极地南极地地形反向变化,导致极低数字圆足误差。
+本期暂未收录当天发布的新闻、论文或实验项目进展。
 
 ## 最近一期观测报告
 
-### [CODE 导航卫星激光测距残差快报 · 第 29715 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29715/)
-2026-12-27　·　卫星激光测距　·　观测报告　·　欧洲激光测距数据中心 · 观测报告
+### [CODE 导航卫星激光测距残差快报 · 第 29716 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29716/)
+2026-12-28　·　卫星激光测距　·　观测报告　·　欧洲激光测距数据中心 · 观测报告
 
 欧洲定轨中心对照微波定轨结果，按站列出导航卫星激光测距残差的均值和标准差。
 
 ## 当日补录
 
-### [深学习重建,同时在LEO光链路为自适应光学人进行强化学习](https://doi.org/10.1117/1.oe.65.12.128106)
-2026-12-27　·　空间光通信与跟踪　·　期刊论文　·　Optical Engineering
+### [运行GENESIS飞行任务ILRS 卫星激光测距观察产量的知情模拟模拟](https://doi.org/10.5194/egusphere-egu26-16868)
+2026-03-14　·　卫星激光测距　·　预印本　·　Copernicus GmbH
 
-地面站与低地轨道卫星之间的光链路点,将强闪烁与卫星跟踪引起的快速波动动态结合起来。
+### [可行性研究:根据对地球辐射压力的卫星激光测距测量得出时间平均地球能源不平衡估计值](https://doi.org/10.5194/egusphere-egu26-19862)
+2026-03-14　·　卫星激光测距　·　预印本　·　Copernicus GmbH
 
-### [频率传递: 改善不稳定性和扩大单层扩展](https://arxiv.org/abs/2605.05642)
-2026-05-07　·　激光时频传递　·　预印本　·　arXiv
+预计这种方法将大大提高中子辐射浓度观测的准确性,使十年时间尺度下的2.5 W.m-2目前的准确性降低到每年0.1 W.m-2的目标精确度。
 
-相协调的分级光学频率传递对于光学时钟联网、相对大地测量和分布式精确度量度学至关重要。
+### [模拟未来重力飞行任务中的激光测距仪器数据](https://doi.org/10.5194/egusphere-egu26-11538)
+2026-03-14　·　卫星激光测距　·　预印本　·　Copernicus GmbH
 
-### [卫星激光测距 · 地月空间、激光测月](https://arxiv.org/abs/2605.04110)
-2026-05-04　·　卫星激光测距　·　预印本　·　arXiv
+自2002年以来,GRACE和GRACE-FO记录了有关地球质量分布变化的宝贵数据,表明冰盖正在融化、海平面上升和地下水的再分配。
 
-### [实验演示用于未来重力飞行任务的对轴激光测距干涉仪](https://doi.org/10.1103/5r3c-9n8z)
-2026-04-15　·　卫星激光测距　·　期刊论文　·　Physical Review Applied
+### [国际激光测距服务(ILRS)](https://doi.org/10.5194/egusphere-egu26-16896)
+2026-03-14　·　碎片激光测距　·　预印本　·　Copernicus GmbH
 
-我们实验性地展示了下一代重力飞行任务的干涉测量结构,其特点是激光测距干涉仪(LRI),使两张光学长椅之间能够进行单轴传输和接收激光束,两张光学长椅的频率为7.3兆赫。
+基本物理应用继续得到专门活动的支持,时间传递实验和激光测月(LLR)应用以及新的月球飞行任务的支助。 本介绍的目的是报告国际激光测距服务(ILRS)在过去几年中取得的进展。
 
-### [在一个非最不最小结合的曲率-物质重力模型中,宇宙和激光测月对不断演变的暗能量的限制](https://doi.org/10.1103/g7h8-dzp1)
-2026-04-09　·　卫星激光测距　·　期刊论文　·　Physical Review D
+### [GRACE-FO至GGM的激光测距数据分析](https://doi.org/10.5194/egusphere-egu26-18023)
+2026-03-14　·　卫星激光测距　·　预印本　·　Copernicus GmbH
 
-### [月中继通信自由空间光学链接的购置建模和优化](https://doi.org/10.34133/space.0566)
-2026-04-06　·　空间光通信与跟踪　·　期刊论文　·　Space: Science &amp; Technology
+两颗卫星星座GRACE-FO飞行任务上的技术演示仪器激光测距干涉仪(LRI)在测量航天器之间变化范围方面非常成功。
 
-### [大气湍流对自由空间频率传递的系统不易系统分析的影响](https://doi.org/10.1103/1b59-cqg2)
-2026-04-01　·　激光时频传递　·　期刊论文　·　Physical Review Applied
+### [精密定轨得到BDS-3支持,并配有激光卫星间联线:模拟研究](https://doi.org/10.5194/egusphere-egu26-16615)
+2026-03-14　·　激光时频传递　·　预印本　·　Copernicus GmbH
 
-### [美国航天局资助的激光测高仪号轨道器Swath测绘卫星,用于2031-2040年地表损益情况认识的地球地面升华轨道器的投资和经济回报率和经济影响](https://doi.org/10.1177/21680256261434504)
-2026-03-26　·　激光雷达与测高　·　期刊论文　·　New Space
+激光星际链接(LISL)对于下一代GNSS越来越重要,提供高精度、低功率和高方向的测距,同时减少对全球地面跟踪分布的依赖。
+
+### [利用再分析仪和卫星激光雷达-雷达观测,核查气溶胶 - 圆柱云相互作用](https://doi.org/10.5194/egusphere-egu26-14778)
+2026-03-14　·　激光雷达与测高　·　预印本　·　Copernicus GmbH
+
+云层因其高度高、只有冰的构成以及与长波和短波辐射的相互作用,在地球辐射预算中发挥着关键作用。
+
+### [ELT:用激光脉冲测算时间传递](https://doi.org/10.5194/egusphere-egu26-19282)
+2026-03-14　·　激光时频传递　·　预印本　·　Copernicus GmbH
 
 ## 近期新闻
 
@@ -75,16 +78,18 @@
 
 ## 近期论文
 
+### [月球南边登陆-地形重建的现场可行性:LOLA 激光测高和LROC 源自Shane的形状模型比较评价](https://doi.org/10.5281/zenodo.25702190)
+2026-12-28　·　激光雷达与测高　·　预印本　·　DataCite
+
+精密月球大地测量:极地南极地地形反向变化,导致极低数字圆足误差。
+
+### [深学习重建,同时在LEO光链路为自适应光学人进行强化学习](https://doi.org/10.1117/1.oe.65.12.128106)
+2026-12-27　·　空间光通信与跟踪　·　期刊论文　·　Optical Engineering
+
+地面站与低地轨道卫星之间的光链路点,将强闪烁与卫星跟踪引起的快速波动动态结合起来。
+
 ### [卫星激光测距 · 地月空间、星地钟差、激光测月](https://doi.org/10.5281/zenodo.25602663)
 2026-12-24　·　卫星激光测距　·　预印本　·　DataCite
-
-### [四个一致性扩展标准法律的四步一致延伸,将一次物流流动减少为三次组合:牛顿在月球激光范围内的连接运行的布兰斯-迪克型牛顿,吸引和稳定固定且没有固定利率,流量本身深度标尺两侧初水平的测量阈值,以及同一流动的正常域墙,正断](https://doi.org/10.5281/zenodo.25599781)
-2026-12-24　·　卫星激光测距　·　预印本　·　DataCite
-
-### [评价ECALOT期间EarthCARE产品产生的云基高度检索](https://doi.org/10.5194/egusphere-2026-7895)
-2026-12-24　·　激光雷达与测高　·　预印本　·　Copernicus GmbH
-
-这些结果表明,EarthCARE人有可能在清楚、多云和降水条件下估计距航道数十公里的海牛体内,对诸如目前限制距离航道15公里以内的观测作业辐射封闭等应用产生影响。
 
 ## 近期实验进展
 
@@ -224,7 +229,21 @@
 - 2026-03-20　[长春站一分钟内取得日本 HTV-X 货运飞船 516 个测距点](https://www.cho.cas.cn/dtxw/kydt_01/202603/t20260320_8166870.html)
 - 2026-03-19　[GPS III SV-09 开始常规激光测距](https://science.nasa.gov/centers-and-facilities/goddard/nasa-laser-reflecting-instrument-makes-gps-satellite-more-accurate/)
 - 2026-03-17　[更新重力场模型后，Jason-3 的激光测距残差降至 1.48 cm](https://doi.org/10.1007/s10712-026-09942-x)
+- 2026-03-14　[运行GENESIS飞行任务ILRS 卫星激光测距观察产量的知情模拟模拟](https://doi.org/10.5194/egusphere-egu26-16868)
+- 2026-03-14　[可行性研究:根据对地球辐射压力的卫星激光测距测量得出时间平均地球能源不平衡估计值](https://doi.org/10.5194/egusphere-egu26-19862)
+- 2026-03-14　[模拟未来重力飞行任务中的激光测距仪器数据](https://doi.org/10.5194/egusphere-egu26-11538)
+- 2026-03-14　[GRACE-FO至GGM的激光测距数据分析](https://doi.org/10.5194/egusphere-egu26-18023)
+- 2026-03-14　[卫星激光测距 · 精密定轨、GNSS、星地钟差、SLR](https://doi.org/10.5194/egusphere-egu26-17918)
+- 2026-03-14　[卫星激光测距 · LAGEOS、GNSS、SLR](https://doi.org/10.5194/egusphere-egu26-18349)
+- 2026-03-14　[根据混合SLR+DORIS重力溶液产生的C21和S21系数](https://doi.org/10.5194/egusphere-egu26-9738)
+- 2026-03-14　[卫星激光测距 · GNSS、GRACE-FO、SLR、重力场](https://doi.org/10.5194/egusphere-egu26-17243)
+- 2026-03-13　[BDS-3-仅精密定轨没有外部初始轨道和时钟校正](https://doi.org/10.5194/egusphere-egu26-1355)
+- 2026-03-13　[定轨和从GRACE-FO全球定位系统阶段-轨道数据中回收的重力:使用数字差异全球定位系统数据的新处理办法的初步结果](https://doi.org/10.5194/egusphere-egu26-4057)
+- 2026-03-13　[太平洋区域SLR和GNSS站的垂直流离失所](https://doi.org/10.5194/egusphere-egu26-3990)
+- 2026-03-13　[确定SLR陆地参考框架和地球旋转参数,从SLR观测到测高和球地大地测量卫星](https://doi.org/10.5194/egusphere-egu26-5480)
 - 2026-03-11　[用 51 个两天弧段的激光观测独立检验 GOCE 加速度计标定](https://doi.org/10.1007/s00190-026-02046-9)
+- 2026-03-09　[数据驱动模型,通过窗口增量林系统推迟卫星激光测距年实时估计](https://doi.org/10.3724/ati2025089)
+- 2026-03-09　[激光测月信号探测计算机视像法](https://doi.org/10.3724/ati2025075)
 - 2026-03-09　[卫星激光测距与多普勒观测将陆地水储量重建延伸到 1984 年](https://doi.org/10.5194/essd-18-1747-2026)
 - 2026-03-08　[华中科大开放五年 GRACE-FO 星间激光测距数据](https://ngl.hust.edu.cn/info/1494/7157.htm)
 - 2026-02-27　[法国 RL05 重力场解在法方程层面融合激光测距与 GRACE 观测](https://doi.org/10.1007/s00190-026-02040-1)
@@ -265,6 +284,8 @@
 - 2026-06-30　[云南团队从激光测距背景光中提取碎片状态信息](https://www.cas.cn/xzfc/202606/t20260630_5113993.shtml)
 - 2026-05-07　[云南天文台模拟碎片轨道误差传播，辅助设置距离门和指向搜索范围](https://www.sciengine.com/ATI/doi/10.3724/ati2026018)
 - 2026-04-25　[云南天文台总结分布式碎片激光测距与快速定轨进展](https://kmb.cas.cn/yxdt/202604/t20260426_8191476.html)
+- 2026-03-14　[国际激光测距服务(ILRS)](https://doi.org/10.5194/egusphere-egu26-16896)
+- 2026-03-13　[空间碎片激光测距 · SLR](https://doi.org/10.5194/egusphere-egu26-2834)
 - 2026-02-19　[德国拟在欧洲以外部署三座兼顾卫星与碎片的激光测距站](https://oeffentlichevergabe.de/api/notices/2d0d3070-2e53-4c15-908b-9c1852c4fc56?format=pdf#page=1)
 - 2026-02-14　[利用前一圈时间偏差缩短失控卫星的初始捕获时间](https://doi.org/10.3390/aerospace13020186)
 - 2026-01-25　[用阵列光纤识别地影中火箭残骸的偏移方向](https://doi.org/10.3788/gzxb20265501.0106002)
@@ -319,10 +340,15 @@
 - 2026-04-01　[大气湍流对自由空间频率传递的系统不易系统分析的影响](https://doi.org/10.1103/1b59-cqg2)
 - 2026-03-25　[德国 DLR 验证下一代导航卫星同步测距与时间传递方案](https://doi.org/10.1007/s10291-026-02064-2)
 - 2026-03-15　[武汉大学等团队用 33 个模拟过站弧段评估 ACES 引力红移检验](https://www.mdpi.com/2218-1997/12/3/82)
+- 2026-03-14　[精密定轨得到BDS-3支持,并配有激光卫星间联线:模拟研究](https://doi.org/10.5194/egusphere-egu26-16615)
+- 2026-03-14　[ELT:用激光脉冲测算时间传递](https://doi.org/10.5194/egusphere-egu26-19282)
+- 2026-03-14　[A GNSS - 确定地理潜力差异及其光钟的展望的基于单一时表方法](https://doi.org/10.5194/egusphere-egu26-15794)
+- 2026-03-13　[由大气折射引起的卫星对地光学单程时间传递误差计算模型和分析](https://doi.org/10.1088/1361-6501/ae4cb8)
+- 2026-03-13　[激光时频传递 · 自由空间、引力红移、ACES、ELT](https://doi.org/10.5194/egusphere-egu26-3237)
+- 2026-03-05　[光学时间传递卫星的相对速度模拟](https://doi.org/10.1117/12.3081490)
 - 2026-02-14　[OpSTAR 双星双站闭合检验揭示皮秒级时传的主要误差源](https://www.mdpi.com/2673-4591/126/1/15)
 - 2026-01-27　[德国 COMPASSO 空间激光钟通过关键设计评审](https://www.dlr.de/de/gk/aktuelles/nachrichten/uhr-laser-iss-critical-design-review-im-projekt-compasso-erfolgreich-abgeschlossen)
 - 2026-01-20　[德国团队在 5 Gbit/s 光通信样机中加入实时双向时间传递](https://elib.dlr.de/223486/)
-- 2025-12-29　[高多普勒模拟器将双向光学时频传递测试扩展至 620 m/s](https://doi.org/10.1088/2515-7647/ae2daa)
 
 </details>
 
@@ -393,6 +419,8 @@
 - 2026-04-17　[DQ-2 卫星搭载上海光机所大气探测激光雷达升空](https://www.shb.cas.cn/kydt2024/kjjz2024/202604/t20260421_8189459.html)
 - 2026-04-03　[郑州大学从 ICESat-2 光子回波提取青藏高原 350 个湖泊的水深](https://www7.zzu.edu.cn/geoscience/info/1109/3239.htm)
 - 2026-03-26　[美国航天局资助的激光测高仪号轨道器Swath测绘卫星,用于2031-2040年地表损益情况认识的地球地面升华轨道器的投资和经济回报率和经济影响](https://doi.org/10.1177/21680256261434504)
+- 2026-03-14　[利用再分析仪和卫星激光雷达-雷达观测,核查气溶胶 - 圆柱云相互作用](https://doi.org/10.5194/egusphere-egu26-14778)
+- 2026-03-14　[激光雷达与测高 · 星载测高、飞行时间、精密定轨、水星](https://doi.org/10.5194/egusphere-egu26-18606)
 - 2026-03-09　[厦门大学单光子差分吸收激光雷达取得近 8 km 二氧化碳廓线](https://cocc.xmu.edu.cn/info/1036/3883.htm)
 - 2026-03-09　[NASA 展示 ICESat-2 六波束光子计数测高的全球观测成果](https://science.nasa.gov/svs/global-views-of-icesat-2-data/)
 - 2026-01-29　[日本团队评估从星载激光回波区分气溶胶层与云层的方法](https://doi.org/10.5194/amt-19-729-2026)
@@ -428,6 +456,9 @@
 - 2026-04-15　[欧洲空间局启动 HydRON 光通信网络的多载荷在轨验证阶段](https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/secure-connectivity/artes/optical-and-quantum-communications-scylight/esa-begins-next-phase-of-fibre-in-the-sky-optical-communications-project-with-canada)
 - 2026-04-06　[月中继通信自由空间光学链接的购置建模和优化](https://doi.org/10.34133/space.0566)
 - 2026-03-10　[智利圣地亚哥激光通信地面站通过验收](https://www.esa.int/Applications/Connectivity_and_Secure_Communications/Ground_station_in_Chile_ready_to_connect_to_space_via_laser)
+- 2026-03-05　[卫星对地激光通信号卫星信标光点的代令办法](https://doi.org/10.1364/ao.582123)
+- 2026-03-05　[通过适应性辐照驱动控制,卫星向地球光学下线链连接的光束显示性性能增强](https://doi.org/10.1117/12.3078219)
+- 2026-03-05　[使用单一的QPD用于远程卫星间光学通信的假平衡一致探测获得和跟踪传感器](https://doi.org/10.1117/12.3075862)
 - 2026-03-03　[丽江 1.8 米站与地球同步轨道卫星保持三小时以上双向光链路](https://www.cas.cn/yx/202603/t20260303_5103140.shtml)
 - 2026-02-26　[欧洲团队完成飞机与地球静止卫星之间的高速激光通信试验](https://www.esa.int/Applications/Connectivity_and_Secure_Communications/World-first_gigabit-per-second_laser_link_between_aircraft_and_geostationary_satellite)
 - 2026-02-09　[地球静止轨道上行光链路中，瑞利导星与钠导星的表现有何差异？](https://doi.org/10.1364/OE.580167)
@@ -450,6 +481,7 @@
 
 <details><summary>例行观测报告</summary>
 
+- 2026-12-28　[CODE 导航卫星激光测距残差快报 · 第 29716 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29716/)
 - 2026-12-27　[CODE 导航卫星激光测距残差快报 · 第 29715 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29715/)
 - 2026-12-26　[CODE 导航卫星激光测距残差快报 · 第 29714 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29714/)
 - 2026-12-25　[CODE 导航卫星激光测距残差快报 · 第 29713 号](https://edc.dgfi.tum.de/en/mailing-lists/slr-report/no29713/)
